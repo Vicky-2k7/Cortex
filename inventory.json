@@ -1,0 +1,6764 @@
+{
+ "domains": [
+  {
+   "id": "hardware",
+   "name": "Computing & Hardware",
+   "symbol": "▣",
+   "color": "#66e3eb",
+   "topics": [
+    "Computer fundamentals",
+    "Bits",
+    "Bytes",
+    "Binary",
+    "Hexadecimal",
+    "Files",
+    "Folders",
+    "Instructions",
+    "Input/output",
+    "Laptop",
+    "CPU",
+    "GPU",
+    "RAM",
+    "ROM",
+    "SSD",
+    "HDD",
+    "Motherboard",
+    "Cache",
+    "Registers",
+    "ALU",
+    "CPU cores",
+    "Threads",
+    "Clock speed",
+    "CPU generations",
+    "x86",
+    "ARM",
+    "32-bit",
+    "64-bit",
+    "Intel HX",
+    "RTX",
+    "NPU",
+    "Keyboard",
+    "Battery",
+    "Cooling",
+    "BIOS",
+    "UEFI",
+    "Operating systems",
+    "Buses",
+    "Transistor",
+    "Logic gates",
+    "Integrated circuits",
+    "Microprocessors",
+    "Microcontrollers",
+    "Sensors",
+    "Windows",
+    "Linux",
+    "macOS",
+    "Kernels",
+    "Processes",
+    "Scheduling",
+    "Memory management",
+    "Drivers",
+    "File systems",
+    "Virtual machines",
+    "Hypervisors",
+    "Emulation",
+    "Dual boot",
+    "WSL",
+    "Virtual memory",
+    "Semiconductor physics",
+    "System calls"
+   ]
+  },
+  {
+   "id": "software",
+   "name": "Programming & Software",
+   "symbol": "⟐",
+   "color": "#ac9aff",
+   "topics": [
+    "Programming languages",
+    "C",
+    "C++",
+    "Python",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "Rust",
+    "Go",
+    "Kotlin",
+    "Swift",
+    "PHP",
+    "C#",
+    "SQL",
+    "Machine code",
+    "Assembly",
+    "Compiler",
+    "Interpreter",
+    "Bytecode",
+    "Runtime",
+    "JIT",
+    "Garbage collection",
+    "OOP",
+    "Functional programming",
+    "Procedural programming",
+    "Algorithms",
+    "Data structures",
+    "IDE",
+    "VS Code",
+    "Terminal",
+    "Shell",
+    "Debugger",
+    "SDK",
+    "CLI",
+    "Package managers",
+    "Libraries",
+    "Frameworks",
+    "Dependencies",
+    "Modules",
+    "Packages",
+    "npm",
+    "pip",
+    "Software architecture",
+    "Requirements",
+    "Design patterns",
+    "Debugging",
+    "Refactoring",
+    "Documentation",
+    "Technical debt"
+   ]
+  },
+  {
+   "id": "web",
+   "name": "Internet & Web",
+   "symbol": "◉",
+   "color": "#55afff",
+   "topics": [
+    "Internet",
+    "ISP",
+    "Packets",
+    "Routing",
+    "IP address",
+    "Router",
+    "Bandwidth",
+    "Latency",
+    "TCP",
+    "UDP",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Ports",
+    "Sockets",
+    "VPN",
+    "Proxy",
+    "Firewall",
+    "NAT",
+    "OSI model",
+    "Website",
+    "Web application",
+    "Browser",
+    "Domain name",
+    "URL",
+    "Rendering",
+    "Cookies",
+    "Sessions",
+    "Frontend",
+    "HTML",
+    "CSS",
+    "React",
+    "Vue",
+    "Angular",
+    "Next.js",
+    "DOM",
+    "State management",
+    "Responsive design",
+    "Backend",
+    "Server",
+    "Business logic",
+    "FastAPI",
+    "Django",
+    "Flask",
+    "Node.js",
+    "Express",
+    "Spring Boot",
+    "API",
+    "REST",
+    "GraphQL",
+    "RPC",
+    "gRPC",
+    "WebSockets",
+    "Webhooks",
+    "JSON",
+    "Request",
+    "Response",
+    "Endpoint",
+    "Status codes",
+    "API keys",
+    "Browser extensions",
+    "Web scraping",
+    "Local storage",
+    "Service workers",
+    "Caching",
+    "PWA",
+    "Developer tools",
+    "Mobile apps",
+    "Flutter",
+    "React Native",
+    "APK",
+    "App distribution",
+    "Electron",
+    "Tauri",
+    "GUI",
+    "CLI",
+    "Network switch"
+   ]
+  },
+  {
+   "id": "data",
+   "name": "Data & Databases",
+   "symbol": "▤",
+   "color": "#72e3ad",
+   "topics": [
+    "Database",
+    "SQL",
+    "NoSQL",
+    "PostgreSQL",
+    "SQLite",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "Supabase",
+    "Tables",
+    "Schemas",
+    "Queries",
+    "Joins",
+    "Indexing",
+    "Normalization",
+    "Transactions",
+    "ACID",
+    "CRUD",
+    "Backups",
+    "Replication",
+    "Sharding",
+    "Migrations",
+    "Data integrity",
+    "ETL",
+    "ELT",
+    "Data pipelines",
+    "Data warehouses",
+    "Data lakes",
+    "Streaming",
+    "Batch processing",
+    "Search engine",
+    "Crawling",
+    "Ranking",
+    "Information retrieval",
+    "Elasticsearch",
+    "Semantic search",
+    "Data science",
+    "Data cleaning",
+    "Dashboards",
+    "Financial dashboards",
+    "Visualization",
+    "Statistics",
+    "NumPy",
+    "Pandas",
+    "Matplotlib"
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "symbol": "⌘",
+   "color": "#ac8bff",
+   "topics": [
+    "Artificial intelligence",
+    "Machine learning",
+    "Deep learning",
+    "Training",
+    "Inference",
+    "Datasets",
+    "Features",
+    "Labels",
+    "Supervised learning",
+    "Unsupervised learning",
+    "Reinforcement learning",
+    "Classification",
+    "Regression",
+    "Clustering",
+    "Neural network",
+    "Activation functions",
+    "Backpropagation",
+    "CNN",
+    "RNN",
+    "Transformer",
+    "Generative AI",
+    "LLM",
+    "Diffusion models",
+    "Image generation",
+    "Speech generation",
+    "Hallucinations",
+    "Tokens",
+    "Tokenization",
+    "Attention",
+    "Context windows",
+    "Parameters",
+    "Embeddings",
+    "Temperature",
+    "RAG",
+    "Document ingestion",
+    "Chunking",
+    "Embedding model",
+    "Vector database",
+    "Retrieval",
+    "Reranking",
+    "Generation",
+    "AI agents",
+    "Tool calling",
+    "Planning",
+    "Agent memory",
+    "Multi-agent systems",
+    "Automation",
+    "MCP",
+    "Ollama",
+    "Model weights",
+    "Quantization",
+    "GGUF",
+    "VRAM",
+    "Local inference",
+    "Speech AI",
+    "PyTorch",
+    "TensorFlow",
+    "Hugging Face",
+    "AI APIs",
+    "LangChain",
+    "Codex",
+    "Claude Code",
+    "Antigravity",
+    "Agent workflows",
+    "Permissions",
+    "Context management",
+    "MLOps",
+    "Fine-tuning",
+    "Model deployment",
+    "Evaluation",
+    "Model monitoring",
+    "Drift",
+    "GPU computing",
+    "Computer vision",
+    "NLP",
+    "OCR",
+    "Speech recognition",
+    "Recommendation systems"
+   ]
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud & Infrastructure",
+   "symbol": "☁",
+   "color": "#73a9ff",
+   "topics": [
+    "Cloud computing",
+    "AWS",
+    "Azure",
+    "GCP",
+    "IaaS",
+    "PaaS",
+    "SaaS",
+    "Data centers",
+    "Web hosting",
+    "VPS",
+    "Dedicated servers",
+    "Serverless",
+    "Self-hosting",
+    "Deployment",
+    "Development",
+    "Staging",
+    "Production",
+    "Environment variables",
+    "Builds",
+    "Vercel",
+    "Rollbacks",
+    "Docker",
+    "Container images",
+    "Containers",
+    "Registries",
+    "Volumes",
+    "Docker Compose",
+    "Kubernetes",
+    "Pods",
+    "Clusters",
+    "Nodes",
+    "Service discovery",
+    "DevOps",
+    "CI/CD",
+    "GitHub Actions",
+    "Infrastructure as code",
+    "Terraform",
+    "Distributed systems",
+    "Load balancing",
+    "CDN",
+    "Caching",
+    "Message queues",
+    "Microservices",
+    "Event-driven architecture",
+    "Monitoring",
+    "Logs",
+    "Metrics",
+    "Tracing",
+    "Uptime",
+    "Scaling",
+    "Fault tolerance",
+    "Disaster recovery"
+   ]
+  },
+  {
+   "id": "security",
+   "name": "Cybersecurity",
+   "symbol": "⬡",
+   "color": "#ffb66b",
+   "topics": [
+    "Encryption",
+    "Hashing",
+    "Digital signatures",
+    "Certificates",
+    "TLS",
+    "Authentication",
+    "Password hashing",
+    "Sessions",
+    "JWT",
+    "OAuth",
+    "MFA",
+    "SSO",
+    "Authorization",
+    "RBAC",
+    "Permissions",
+    "RLS",
+    "Access control",
+    "SQL injection",
+    "XSS",
+    "CSRF",
+    "HTTPS",
+    "Input validation",
+    "OWASP",
+    "Firewalls",
+    "VPN",
+    "IDS",
+    "IPS",
+    "Zero trust",
+    "Threat modeling",
+    "Vulnerability management",
+    "Incident response",
+    "Ethical hacking",
+    "CTFs",
+    "Data protection",
+    "Tracking",
+    "Cookies",
+    "Consent",
+    "Secure storage"
+   ]
+  },
+  {
+   "id": "engineering",
+   "name": "Professional Engineering",
+   "symbol": "⌘",
+   "color": "#f9b873",
+   "topics": [
+    "Git",
+    "GitHub",
+    "Repositories",
+    "Commits",
+    "Branches",
+    "Merge conflicts",
+    "Pull requests",
+    "Releases",
+    "Unit testing",
+    "Integration testing",
+    "End-to-end testing",
+    "Regression testing",
+    "Load testing",
+    "Mocking",
+    "Issues",
+    "Code review",
+    "Agile",
+    "Scrum",
+    "Open source",
+    "System design",
+    "Scalability",
+    "Reliability",
+    "Availability",
+    "Consistency",
+    "Monoliths",
+    "Microservices",
+    "Wireframes",
+    "Prototypes",
+    "Accessibility",
+    "Design systems",
+    "Usability",
+    "Lazy loading",
+    "Compression",
+    "Optimization",
+    "Profiling",
+    "Caching",
+    "Cron jobs",
+    "Scripts",
+    "Workflow engines",
+    "Task scheduling",
+    "RPA"
+   ]
+  },
+  {
+   "id": "emerging",
+   "name": "Emerging Technologies",
+   "symbol": "✧",
+   "color": "#ed87d4",
+   "topics": [
+    "Blockchain",
+    "Distributed ledgers",
+    "Consensus",
+    "Wallets",
+    "Smart contracts",
+    "IoT",
+    "MQTT",
+    "Arduino",
+    "Raspberry Pi",
+    "Edge computing",
+    "Robotics",
+    "Actuators",
+    "Controllers",
+    "ROS",
+    "Perception",
+    "Autonomous systems",
+    "Game engines",
+    "Physics engines",
+    "Rendering",
+    "Shaders",
+    "Multiplayer architecture",
+    "3D models",
+    "Meshes",
+    "Textures",
+    "Lighting",
+    "Rasterization",
+    "Ray tracing",
+    "WebGL",
+    "WebGPU",
+    "AR",
+    "VR",
+    "Spatial computing",
+    "Tracking",
+    "Mixed reality",
+    "Wi-Fi",
+    "Bluetooth",
+    "Fiber optics",
+    "4G",
+    "5G",
+    "Satellite communication",
+    "Quantum computing",
+    "Qubits",
+    "Superposition",
+    "Quantum gates",
+    "Responsible AI",
+    "Digital rights",
+    "Sustainability",
+    "Software licensing"
+   ]
+  }
+ ],
+ "playground": [
+  [
+   "Local AI with Ollama",
+   "llm"
+  ],
+  [
+   "AI APIs",
+   "api"
+  ],
+  [
+   "Local AI application",
+   "ai-agents"
+  ],
+  [
+   "Retrieval-augmented generation",
+   "rag"
+  ],
+  [
+   "AI agent",
+   "ai-agents"
+  ],
+  [
+   "Python automation",
+   "python"
+  ],
+  [
+   "CLI application",
+   "programming-languages"
+  ],
+  [
+   "Browser extension — QuickSave",
+   "frontend"
+  ],
+  [
+   "Pandas data analysis",
+   null
+  ],
+  [
+   "Interactive dashboard",
+   "frontend"
+  ],
+  [
+   "SQL and databases",
+   "database"
+  ],
+  [
+   "Docker containers",
+   "docker"
+  ],
+  [
+   "Self-hosting",
+   "deployment"
+  ],
+  [
+   "Linux and system automation",
+   "operating-systems"
+  ],
+  [
+   "Networking",
+   "internet"
+  ],
+  [
+   "Defensive cybersecurity and CTFs",
+   "authentication"
+  ],
+  [
+   "Web scraper",
+   null
+  ],
+  [
+   "Computer vision",
+   "neural-network"
+  ],
+  [
+   "Speech AI",
+   null
+  ],
+  [
+   "Practical machine learning",
+   "neural-network"
+  ],
+  [
+   "Cloud computing",
+   "cloud-computing"
+  ],
+  [
+   "Real-time apps and WebSockets",
+   null
+  ],
+  [
+   "IoT and physical computing",
+   "iot"
+  ],
+  [
+   "Virtual machines and operating systems",
+   "operating-systems"
+  ],
+  [
+   "Open-source contributions",
+   "git"
+  ],
+  [
+   "How the internet works",
+   "internet"
+  ],
+  [
+   "Personal knowledge search engine",
+   "vector-database"
+  ],
+  [
+   "Hardware and GPU computing",
+   "gpu"
+  ],
+  [
+   "Financial dashboard",
+   null
+  ],
+  [
+   "Mini search engine",
+   "database"
+  ],
+  [
+   "Automation workflows",
+   "ai-agents"
+  ],
+  [
+   "Blockchain fundamentals",
+   "blockchain"
+  ],
+  [
+   "Web performance",
+   null
+  ],
+  [
+   "Software testing",
+   null
+  ],
+  [
+   "Deployment and production",
+   "deployment"
+  ],
+  [
+   "AI coding agents laboratory",
+   "ai-agents"
+  ]
+ ],
+ "navigation": [
+  "Explorer",
+  "Universe",
+  "Catalogue",
+  "Progress",
+  "command search",
+  "voice",
+  "breadcrumbs"
+ ],
+ "features": [
+  "orbital projection",
+  "solid/glass/x-ray/section",
+  "timeline",
+  "three depths",
+  "speech",
+  "quiz",
+  "local progress"
+ ],
+ "experiments": [
+  "boot faults",
+  "binary",
+  "AND",
+  "API failure",
+  "linear neuron",
+  "softmax",
+  "toy XOR",
+  "firewall"
+ ],
+ "lessons": [
+  {
+   "id": "laptop",
+   "name": "Laptop",
+   "domain": "hardware",
+   "model": "laptop",
+   "definition": "A portable computer. Inside it, many different parts work together to turn your instructions into useful results.",
+   "depth": [
+    "Think of a laptop as a tiny team. Your keyboard tells the team what you want, the processor makes decisions, memory holds the current work, and storage keeps things for later.",
+    "The CPU runs instructions, RAM supplies working space, storage retains files, the GPU draws images, and the motherboard lets these parts communicate.",
+    "A laptop connects processors, memory, storage, displays and peripherals over electrical interconnects. Power delivery and thermal management keep the system operating."
+   ],
+   "example": "When you open a game, the SSD loads its files, the CPU prepares instructions, RAM stores temporary data, and the GPU draws each frame.",
+   "failure": "A broken component may prevent one function, slow the system, or stop it from starting. The symptom depends on which component fails.",
+   "parts": [
+    {
+     "name": "Keyboard",
+     "id": "keyboard",
+     "icon": "⌨"
+    },
+    {
+     "name": "Motherboard",
+     "id": "motherboard",
+     "icon": "▣"
+    },
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    },
+    {
+     "name": "GPU",
+     "id": "gpu",
+     "icon": "▥"
+    },
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▤"
+    },
+    {
+     "name": "SSD",
+     "id": "ssd",
+     "icon": "▱"
+    },
+    {
+     "name": "Battery",
+     "id": "battery",
+     "icon": "▰"
+    },
+    {
+     "name": "Cooling",
+     "id": "cooling",
+     "icon": "◉"
+    }
+   ],
+   "quiz": {
+    "q": "Which part holds your files after the laptop is turned off?",
+    "answers": [
+     "RAM",
+     "SSD",
+     "CPU"
+    ],
+    "correct": 1,
+    "feedback": "Storage retains data without power."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Power",
+     "name": "Power request",
+     "note": "Pressing the button sends a signal to the embedded controller. The battery or adapter already supplies standby power.",
+     "detail": "On this example x86 laptop the embedded controller (EC) listens on an always-on supply even while the main CPU is off."
+    },
+    {
+     "target": "Power manager",
+     "name": "Sequence the rails",
+     "note": "The controller asks power circuits to switch on groups of supply lines called rails.",
+     "detail": "Regulators supply the required voltages. Power-good signals and stable clocks let reset be released in the appropriate order."
+    },
+    {
+     "target": "CPU",
+     "name": "First instruction",
+     "note": "Once released from reset, the processor starts running firmware stored on the board.",
+     "detail": "A reset vector leads into early platform firmware. UEFI is the modern firmware interface, while BIOS describes an older approach."
+    },
+    {
+     "target": "RAM",
+     "name": "Prepare memory",
+     "note": "Firmware prepares working memory and checks that essential hardware can start. These checks are often called POST.",
+     "detail": "Memory training adjusts timing. Power-on self-test coverage varies. Fast boot can skip some checks."
+    },
+    {
+     "target": "SSD",
+     "name": "Find the loader",
+     "note": "Firmware looks up a boot entry and starts the chosen loader from storage.",
+     "detail": "Here the UEFI boot manager follows a boot entry to an EFI program on the system partition. Secure Boot may check signatures."
+    },
+    {
+     "target": "RAM",
+     "name": "Load the kernel",
+     "note": "The loader reads the heart of the operating system, called the kernel, into RAM.",
+     "detail": "A loader may also prepare early drivers and an initial file system. The storage controller can transfer data directly into memory."
+    },
+    {
+     "target": "CPU",
+     "name": "Hand over control",
+     "note": "The processor now runs the kernel. It sets up memory, schedules tasks and starts device drivers.",
+     "detail": "The kernel takes control of resources and starts the first user-space processes. Driver initialization can overlap other work."
+    },
+    {
+     "target": "GPU",
+     "name": "Start the interface",
+     "note": "System services start and graphics software prepares the sign-in screen.",
+     "detail": "A display driver and graphics stack present frames. Basic firmware graphics may already have shown an earlier logo."
+    },
+    {
+     "target": "Display",
+     "name": "Ready to sign in",
+     "note": "The display shows the sign-in screen. Input devices and software are ready to respond.",
+     "detail": "This is a cold boot example. ARM systems may begin in on-chip ROM. Boot managers, checks and services vary by device and operating system. Waking from sleep skips much of this path."
+    }
+   ],
+   "geometry": [
+    [
+     "Laptop chassis",
+     null,
+     2
+    ],
+    [
+     "Display",
+     null,
+     11
+    ],
+    [
+     "Motherboard",
+     "motherboard",
+     94
+    ],
+    [
+     "CPU",
+     "cpu",
+     11
+    ],
+    [
+     "GPU",
+     "gpu",
+     62
+    ],
+    [
+     "RAM",
+     "ram",
+     93
+    ],
+    [
+     "SSD",
+     "ssd",
+     46
+    ],
+    [
+     "Battery",
+     "battery",
+     5
+    ],
+    [
+     "Cooling",
+     "cooling",
+     19
+    ],
+    [
+     "Keyboard",
+     "keyboard",
+     63
+    ],
+    [
+     "Power",
+     null,
+     1
+    ],
+    [
+     "EC",
+     null,
+     12
+    ],
+    [
+     "Power manager",
+     null,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "cpu",
+   "name": "CPU",
+   "domain": "hardware",
+   "model": "cpu",
+   "definition": "The central processing unit is the part of a computer that executes instructions and coordinates many tasks.",
+   "depth": [
+    "Imagine a worker following instructions on a recipe card. The CPU reads each instruction, understands it, then does the action.",
+    "The CPU repeatedly fetches, decodes and executes instructions. Cores perform work, registers hold tiny pieces of immediate data, and caches reduce waiting.",
+    "Instruction sets describe the operations a CPU can run. Control logic, arithmetic units, register files, cache levels, pipelines and memory interfaces implement them."
+   ],
+   "example": "Adding two numbers in a calculator eventually becomes machine instructions executed by a CPU.",
+   "failure": "A CPU that overheats may slow down to protect itself. A faulty processor or its power supply may prevent a system from booting.",
+   "parts": [
+    {
+     "name": "CPU cores",
+     "id": "cpu-cores",
+     "icon": "▣"
+    },
+    {
+     "name": "ALU",
+     "id": "alu",
+     "icon": "＋"
+    },
+    {
+     "name": "Registers",
+     "id": "registers",
+     "icon": "▤"
+    },
+    {
+     "name": "Cache",
+     "id": "cache",
+     "icon": "▧"
+    },
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "◇"
+    }
+   ],
+   "quiz": {
+    "q": "What does the CPU do?",
+    "answers": [
+     "Permanently stores all your files",
+     "Executes instructions",
+     "Supplies electricity"
+    ],
+    "correct": 1,
+    "feedback": "The CPU performs operations specified by instructions."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Registers",
+     "name": "Fetch",
+     "note": "Use the instruction address to request the next instruction."
+    },
+    {
+     "target": "Cache",
+     "name": "Read",
+     "note": "Look for the instruction close to the core. A miss needs another memory access."
+    },
+    {
+     "target": "CPU cores",
+     "name": "Decode",
+     "note": "The core identifies the operation and its inputs."
+    },
+    {
+     "target": "ALU",
+     "name": "Execute",
+     "note": "For an addition, the arithmetic unit combines two values."
+    },
+    {
+     "target": "Registers",
+     "name": "Write back",
+     "note": "Save the result for a later instruction."
+    }
+   ],
+   "geometry": [
+    [
+     "CPU substrate",
+     null,
+     9
+    ],
+    [
+     "Heat spreader",
+     null,
+     1
+    ],
+    [
+     "CPU cores",
+     "cpu-cores",
+     19
+    ],
+    [
+     "ALU",
+     "alu",
+     7
+    ],
+    [
+     "Registers",
+     "registers",
+     4
+    ],
+    [
+     "Cache",
+     "cache",
+     3
+    ],
+    [
+     "Transistor",
+     "transistor",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "motherboard",
+   "name": "Motherboard",
+   "domain": "hardware",
+   "model": "motherboard",
+   "definition": "The main circuit board that connects a computer's components and distributes power and signals.",
+   "depth": [
+    "Think of a city's roads. The motherboard provides routes that parts use to send information to one another.",
+    "A motherboard hosts or connects the CPU, RAM, storage, graphics and other devices. Traces are tiny conducting paths carrying signals.",
+    "Chipsets, voltage regulators, firmware and interconnects help coordinate power, initialization and data movement; exact layouts differ across devices."
+   ],
+   "example": "A CPU can request information from storage through controllers and connections on the motherboard.",
+   "failure": "Damage to a connector can disable its device. More severe motherboard failures may prevent booting.",
+   "parts": [
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    },
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▣"
+    },
+    {
+     "name": "GPU",
+     "id": "gpu",
+     "icon": "▣"
+    },
+    {
+     "name": "SSD",
+     "id": "ssd",
+     "icon": "▣"
+    },
+    {
+     "name": "Cooling",
+     "id": "cooling",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "The motherboard mainly acts as:",
+    "answers": [
+     "A connecting platform",
+     "A permanent cooling fan",
+     "A programming language"
+    ],
+    "correct": 0,
+    "feedback": "The motherboard physically and electrically connects components."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "SSD",
+     "name": "Request",
+     "note": "A program needs a file. The processor asks the storage controller for its data."
+    },
+    {
+     "target": "RAM",
+     "name": "Transfer",
+     "note": "The controller moves data over board connections into working memory."
+    },
+    {
+     "target": "CPU",
+     "name": "Consume",
+     "note": "The CPU reads the bytes through the memory system."
+    },
+    {
+     "target": "GPU",
+     "name": "Present",
+     "note": "Graphics hardware can use the prepared data to draw a frame."
+    }
+   ],
+   "geometry": [
+    [
+     "Board",
+     null,
+     94
+    ],
+    [
+     "CPU",
+     "cpu",
+     11
+    ],
+    [
+     "GPU",
+     "gpu",
+     62
+    ],
+    [
+     "RAM",
+     "ram",
+     93
+    ],
+    [
+     "SSD",
+     "ssd",
+     46
+    ],
+    [
+     "Cooling",
+     "cooling",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "keyboard",
+   "name": "Keyboard",
+   "domain": "hardware",
+   "model": "keyboard",
+   "definition": "A keyboard turns physical key presses into signals a computer can understand.",
+   "depth": [
+    "Pressing a key closes or changes a tiny switch. Electronics detect that change and tell the computer which key you pressed.",
+    "Keys are arranged in a scanning matrix. A controller detects the key, filters unintended bouncing, then sends an input report.",
+    "Keyboard designs use different switches or membrane layers, scan controllers and communication protocols. The operating system maps the input to keys and actions."
+   ],
+   "example": "Press A in a document and the computer turns the input event into an on-screen character.",
+   "failure": "A damaged switch can stop a single key working; controller or connection failures can affect the entire keyboard.",
+   "parts": [
+    {
+     "name": "Logic gates",
+     "id": "logic-gates",
+     "icon": "◇"
+    },
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is the first event when you press a key?",
+    "answers": [
+     "A web server responds",
+     "A switch changes state",
+     "A file is deleted"
+    ],
+    "correct": 1,
+    "feedback": "The key's electronic state is detected by its controller."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Keycaps",
+     "name": "Press",
+     "note": "A finger pushes the key down."
+    },
+    {
+     "target": "Key switches",
+     "name": "Contact",
+     "note": "The switch changes an electrical connection."
+    },
+    {
+     "target": "Scan matrix",
+     "name": "Detect",
+     "note": "The controller scans rows and columns, filters bounce and sends the key event to the operating system."
+    }
+   ],
+   "geometry": [
+    [
+     "Keyboard base",
+     null,
+     1
+    ],
+    [
+     "Scan matrix",
+     "logic-gates",
+     15
+    ],
+    [
+     "Key switches",
+     "transistor",
+     55
+    ],
+    [
+     "Keycaps",
+     null,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU",
+   "domain": "hardware",
+   "model": "gpu",
+   "definition": "A graphics processing unit performs many similar calculations in parallel, especially for graphics and AI.",
+   "depth": [
+    "Imagine hundreds of workers painting different pixels at the same time. A GPU is designed to do many calculations together.",
+    "The GPU runs many arithmetic operations across parallel processing units. Graphics memory holds textures, geometry and other working data.",
+    "Parallel execution units, scheduling hardware, memory hierarchy and specialized circuits handle graphics and compute workloads."
+   ],
+   "example": "A 3D game uses graphics processing to turn shapes, lights and textures into a screen image.",
+   "failure": "Overheating may cause lower performance or visual artifacts. Hardware or driver failures may interrupt rendering.",
+   "parts": [
+    {
+     "name": "CPU cores",
+     "id": "cpu-cores",
+     "icon": "▣"
+    },
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▣"
+    },
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "◇"
+    }
+   ],
+   "quiz": {
+    "q": "Why is a GPU useful for images and neural networks?",
+    "answers": [
+     "It performs many calculations in parallel",
+     "It replaces all storage",
+     "It is an operating system"
+    ],
+    "correct": 0,
+    "feedback": "Parallel execution is well suited to many graphics and ML operations."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Graphics memory",
+     "name": "Input",
+     "note": "Place image data in graphics memory."
+    },
+    {
+     "target": "GPU compute units",
+     "name": "Parallel work",
+     "note": "Many lanes calculate different pixels or values in parallel."
+    },
+    {
+     "target": "Graphics memory",
+     "name": "Output",
+     "note": "Store results in a buffer so the display system can read the image."
+    }
+   ],
+   "geometry": [
+    [
+     "Graphics board",
+     null,
+     15
+    ],
+    [
+     "GPU compute units",
+     null,
+     35
+    ],
+    [
+     "Graphics memory",
+     "ram",
+     36
+    ],
+    [
+     "Transistors",
+     "transistor",
+     12
+    ],
+    [
+     "Cooler",
+     "cooling",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "ram",
+   "name": "RAM",
+   "domain": "hardware",
+   "model": "ram",
+   "definition": "Random-access memory is temporary working space for instructions and data that a computer is using right now.",
+   "depth": [
+    "Imagine a desk where you place the books you are currently studying. Bigger desks can hold more open work.",
+    "The computer copies active instructions and data into RAM so the processor can access them quickly. Most ordinary RAM loses stored information when power is removed.",
+    "DRAM stores bits through physical cell states that require refreshing while powered. Memory controllers map and access rows, columns and channels."
+   ],
+   "example": "Opening many applications generally increases the amount of RAM in use.",
+   "failure": "When RAM is scarce, the system may use slower storage-backed memory or close applications. Faulty RAM can cause errors.",
+   "parts": [
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "01"
+    },
+    {
+     "name": "Cache",
+     "id": "cache",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What usually happens to ordinary RAM when power is removed?",
+    "answers": [
+     "It retains every file",
+     "It loses its contents",
+     "It becomes a CPU"
+    ],
+    "correct": 1,
+    "feedback": "Ordinary volatile memory requires power to retain its state."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Memory chip",
+     "name": "Select",
+     "note": "The memory controller chooses a bank and row."
+    },
+    {
+     "target": "Data bits",
+     "name": "Write",
+     "note": "Write circuits set the electrical state of cells to represent bits."
+    },
+    {
+     "target": "Memory chip",
+     "name": "Read",
+     "note": "Sense amplifiers detect small differences and restore the row."
+    },
+    {
+     "target": "Data bits",
+     "name": "Return",
+     "note": "The requested burst travels back to the processor. DRAM also needs periodic refresh."
+    }
+   ],
+   "geometry": [
+    [
+     "RAM module",
+     null,
+     93
+    ],
+    [
+     "Memory chip",
+     "transistor",
+     27
+    ],
+    [
+     "Data bits",
+     "binary",
+     4
+    ],
+    [
+     "Cache",
+     "cache",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ssd",
+   "name": "SSD",
+   "domain": "hardware",
+   "model": "ssd",
+   "definition": "A solid-state drive stores files and programs using electronic memory that persists when power is removed.",
+   "depth": [
+    "Think of a filing cabinet. Even if you leave and turn off the lights, your papers remain there.",
+    "A controller reads and writes data in flash memory chips. Unlike RAM, NAND flash retains information without constant power.",
+    "NAND stores data as charge states. The controller manages error correction, wear leveling, logical address mapping and flash block operations."
+   ],
+   "example": "Your operating system, photos and downloaded games remain on an SSD after shutdown.",
+   "failure": "An SSD failure can make files inaccessible. Backups protect important data against this risk.",
+   "parts": [
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "01"
+    }
+   ],
+   "quiz": {
+    "q": "What makes SSD storage different from ordinary RAM?",
+    "answers": [
+     "SSD retains files without power",
+     "SSD runs every instruction",
+     "SSD is always faster than CPU cache"
+    ],
+    "correct": 0,
+    "feedback": "Nonvolatile storage persists when the device is off."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Data bits",
+     "name": "Request",
+     "note": "The operating system requests a block by its logical address."
+    },
+    {
+     "target": "Memory chip",
+     "name": "Locate",
+     "note": "The drive controller maps the address to flash pages."
+    },
+    {
+     "target": "Memory chip",
+     "name": "Sense",
+     "note": "The chip reads threshold voltages representing stored values."
+    },
+    {
+     "target": "Data bits",
+     "name": "Deliver",
+     "note": "The controller checks for errors and returns the data. Writes use fresh pages and erases operate on larger blocks."
+    }
+   ],
+   "geometry": [
+    [
+     "SSD module",
+     null,
+     46
+    ],
+    [
+     "Memory chip",
+     "transistor",
+     27
+    ],
+    [
+     "Data bits",
+     "binary",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "battery",
+   "name": "Battery",
+   "domain": "hardware",
+   "model": "battery",
+   "definition": "A rechargeable battery supplies electrical energy to a portable computer.",
+   "depth": [
+    "A battery stores energy like a rechargeable tank. It delivers electrical power while the laptop is unplugged.",
+    "Cells convert chemical energy into electrical energy. A battery management circuit monitors voltage, temperature and charging behavior.",
+    "Lithium-ion packs combine cells, protection circuitry and power management. Charging and discharge characteristics depend on the cell design."
+   ],
+   "example": "When you unplug your laptop, its battery supplies power to the motherboard.",
+   "failure": "Degraded capacity reduces runtime. A damaged or unsafe battery must not be dismantled or used.",
+   "parts": [
+    {
+     "name": "Motherboard",
+     "id": "motherboard",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "The main function of a laptop battery is to:",
+    "answers": [
+     "Store installed apps",
+     "Supply electrical energy",
+     "Draw graphics"
+    ],
+    "correct": 1,
+    "feedback": "Battery energy powers the portable computer."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Battery cell 1",
+     "name": "Discharge",
+     "note": "Chemical reactions create a potential difference across the cell."
+    },
+    {
+     "target": "Battery cell 2",
+     "name": "Combine",
+     "note": "Cells are connected to deliver the required voltage and capacity."
+    },
+    {
+     "target": "Power connection",
+     "name": "Supply",
+     "note": "Protection and power circuits deliver energy to the computer through a closed circuit."
+    }
+   ],
+   "geometry": [
+    [
+     "Battery pack",
+     null,
+     5
+    ],
+    [
+     "Battery cell 1",
+     null,
+     2
+    ],
+    [
+     "Battery cell 2",
+     null,
+     2
+    ],
+    [
+     "Battery cell 3",
+     null,
+     2
+    ],
+    [
+     "Battery cell 4",
+     null,
+     2
+    ],
+    [
+     "Power connection",
+     "motherboard",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cooling",
+   "name": "Cooling",
+   "domain": "hardware",
+   "model": "cooling",
+   "definition": "Cooling hardware moves heat away from electronic components to keep them within safe operating temperatures.",
+   "depth": [
+    "Computers generate heat while working. A fan and metal heat sink help move that heat out of the device.",
+    "Heat moves from chips into thermal interfaces and heat sinks; fans move air across surfaces to carry the heat away.",
+    "Thermal resistance, heat pipes, fin area and airflow affect cooling. Sensors and firmware adjust performance and fan speeds."
+   ],
+   "example": "Gaming makes the CPU and GPU work harder, often causing the fans to speed up.",
+   "failure": "Excess heat can cause throttling, shutdown or long-term hardware damage.",
+   "parts": [
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    },
+    {
+     "name": "GPU",
+     "id": "gpu",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Why might a laptop fan speed up?",
+    "answers": [
+     "To cool hotter components",
+     "To store data",
+     "To change the screen resolution"
+    ],
+    "correct": 0,
+    "feedback": "Airflow helps carry heat away."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Processor",
+     "name": "Generate",
+     "note": "Active circuits release heat."
+    },
+    {
+     "target": "Heat sink",
+     "name": "Conduct",
+     "note": "Heat passes through the thermal interface and into metal fins."
+    },
+    {
+     "target": "Fan",
+     "name": "Move air",
+     "note": "A fan carries warm air away. Temperature sensors guide its speed."
+    }
+   ],
+   "geometry": [
+    [
+     "Processor",
+     "cpu",
+     11
+    ],
+    [
+     "Graphics processor",
+     "gpu",
+     12
+    ],
+    [
+     "Heat sink",
+     null,
+     10
+    ],
+    [
+     "Fan",
+     null,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "cpu-cores",
+   "name": "CPU cores",
+   "domain": "hardware",
+   "model": "cores",
+   "definition": "A core is a processing unit inside a CPU that can execute instructions.",
+   "depth": [
+    "Think of workers in a workshop. More workers can perform different jobs at the same time if the jobs can be shared.",
+    "Each core has execution logic and registers; cores may share cache and other resources. Applications need parallelizable work to benefit.",
+    "Processors can execute independent instruction streams across cores and sometimes hardware threads. Shared resources and synchronization affect scaling."
+   ],
+   "example": "A computer may run a browser and music player on different cores.",
+   "failure": "A damaged core may affect processor reliability, while software using only one core may run slower than expected despite many cores.",
+   "parts": [
+    {
+     "name": "ALU",
+     "id": "alu",
+     "icon": "▣"
+    },
+    {
+     "name": "Registers",
+     "id": "registers",
+     "icon": "▣"
+    },
+    {
+     "name": "Cache",
+     "id": "cache",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Multiple CPU cores are most helpful when:",
+    "answers": [
+     "Work can run in parallel",
+     "Files must survive shutdown",
+     "A USB cable is longer"
+    ],
+    "correct": 0,
+    "feedback": "Independent tasks can execute across cores."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Shared cache",
+     "name": "Fetch",
+     "note": "Cores request instructions and data from the memory system."
+    },
+    {
+     "target": "Core 1",
+     "name": "Run",
+     "note": "One core decodes and runs a task."
+    },
+    {
+     "target": "Core 2",
+     "name": "Parallel task",
+     "note": "Another core can run an independent task at the same time."
+    },
+    {
+     "target": "Registers",
+     "name": "Save",
+     "note": "Registers hold each running task’s immediate values."
+    }
+   ],
+   "geometry": [
+    [
+     "Core die",
+     null,
+     15
+    ],
+    [
+     "Core 1",
+     "alu",
+     7
+    ],
+    [
+     "Core 2",
+     "alu",
+     7
+    ],
+    [
+     "Core 3",
+     "alu",
+     7
+    ],
+    [
+     "Core 4",
+     "alu",
+     7
+    ],
+    [
+     "Shared cache",
+     "cache",
+     1
+    ],
+    [
+     "Registers",
+     "registers",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "alu",
+   "name": "ALU",
+   "domain": "hardware",
+   "model": "alu",
+   "definition": "An arithmetic logic unit performs mathematical and logical operations inside a processor.",
+   "depth": [
+    "The ALU is the CPU's calculation desk. It adds numbers and answers simple logical questions.",
+    "Inputs reach arithmetic and logic circuits. Control signals select an operation, and the result returns to a register or another processor stage.",
+    "Adders, logic gates and multiplexers implement operations on bit patterns. Flags may represent results such as zero or carry."
+   ],
+   "example": "Checking whether two numbers are equal or adding two numbers uses arithmetic or logic operations.",
+   "failure": "Wrong arithmetic output can corrupt results and cause incorrect program behavior.",
+   "parts": [
+    {
+     "name": "Logic gates",
+     "id": "logic-gates",
+     "icon": "▣"
+    },
+    {
+     "name": "Registers",
+     "id": "registers",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which is an ALU task?",
+    "answers": [
+     "Adding two numbers",
+     "Charging a battery",
+     "Sending email over Wi-Fi"
+    ],
+    "correct": 0,
+    "feedback": "The ALU operates on numbers and bit patterns."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Input A",
+     "name": "Operand A",
+     "note": "A register supplies the first number."
+    },
+    {
+     "target": "Input B",
+     "name": "Operand B",
+     "note": "Another register supplies the second number."
+    },
+    {
+     "target": "ALU logic",
+     "name": "Add",
+     "note": "Logic gates combine each pair of bits and propagate carries."
+    },
+    {
+     "target": "Result",
+     "name": "Output",
+     "note": "The result and relevant flags are available for the next operation."
+    }
+   ],
+   "geometry": [
+    [
+     "Circuit platform",
+     null,
+     15
+    ],
+    [
+     "Input A",
+     "registers",
+     7
+    ],
+    [
+     "Input B",
+     "registers",
+     7
+    ],
+    [
+     "ALU logic",
+     "logic-gates",
+     7
+    ],
+    [
+     "Result",
+     "registers",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "registers",
+   "name": "Registers",
+   "domain": "hardware",
+   "model": "registers",
+   "definition": "Registers are very small, very fast storage locations used within a processor.",
+   "depth": [
+    "Imagine holding a number in your hand while you perform a calculation instead of going back to a cupboard.",
+    "Instructions read values from registers, perform operations, and may write results into registers. Registers keep active values close to execution logic.",
+    "Architecture defines visible registers; implementation may include physical register files and renaming. Registers serve data, addresses and control state."
+   ],
+   "example": "A CPU might load two numbers into registers before adding them.",
+   "failure": "A corrupted register value can cause an instruction to use incorrect data.",
+   "parts": [
+    {
+     "name": "ALU",
+     "id": "alu",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "▣"
+    },
+    {
+     "name": "Cache",
+     "id": "cache",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Why use registers?",
+    "answers": [
+     "They keep immediate values near the CPU",
+     "They store every photo forever",
+     "They connect a laptop to Wi-Fi"
+    ],
+    "correct": 0,
+    "feedback": "Registers provide quick access to the values used by instructions."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Register 1",
+     "name": "Read",
+     "note": "Read a value from a small location inside the core."
+    },
+    {
+     "target": "Register 2",
+     "name": "Combine",
+     "note": "An instruction can use another register as a second operand."
+    },
+    {
+     "target": "Register 3",
+     "name": "Write",
+     "note": "Save the computed result in a destination register."
+    }
+   ],
+   "geometry": [
+    [
+     "Circuit platform",
+     null,
+     15
+    ],
+    [
+     "Register 1",
+     null,
+     7
+    ],
+    [
+     "Register 2",
+     null,
+     7
+    ],
+    [
+     "Register 3",
+     null,
+     7
+    ],
+    [
+     "Register 4",
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "cache",
+   "name": "Cache",
+   "domain": "hardware",
+   "model": "cache",
+   "definition": "A cache keeps copies of recently or frequently needed information close to where it is used.",
+   "depth": [
+    "Keep your favorite books on the desk, instead of walking to the shelf every time.",
+    "CPU caches hold copies of memory locations. On a hit, data is supplied quickly; on a miss, the CPU fetches from a lower level.",
+    "Cache levels trade size for speed. Cache lines, mapping, replacement and coherence policies manage copies and sharing."
+   ],
+   "example": "Reusing the same game data can benefit from cache hits.",
+   "failure": "Cache misses can increase waiting time; software caches can also contain stale data if invalidation is incorrect.",
+   "parts": [
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▣"
+    },
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "A cache hit means:",
+    "answers": [
+     "Requested data is already in the cache",
+     "The drive is full",
+     "The battery is charging"
+    ],
+    "correct": 0,
+    "feedback": "A hit avoids a slower fetch from farther away."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Cache level 1",
+     "name": "Check L1",
+     "note": "Look in the nearest cache for the requested memory line."
+    },
+    {
+     "target": "Cache level 2",
+     "name": "Check L2",
+     "note": "After a miss, try a larger cache."
+    },
+    {
+     "target": "Cache level 3",
+     "name": "Check L3",
+     "note": "This example has another level. A further miss may require RAM."
+    },
+    {
+     "target": "Cache level 1",
+     "name": "Refill",
+     "note": "A fetched copy can make the next request faster."
+    }
+   ],
+   "geometry": [
+    [
+     "Circuit platform",
+     null,
+     15
+    ],
+    [
+     "Cache level 1",
+     null,
+     7
+    ],
+    [
+     "Cache level 2",
+     null,
+     7
+    ],
+    [
+     "Cache level 3",
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "transistor",
+   "name": "Transistor",
+   "domain": "hardware",
+   "model": "transistor",
+   "definition": "A transistor is a tiny semiconductor device that can control electrical current.",
+   "depth": [
+    "Imagine a switch controlled by another tiny signal. Computers combine vast numbers of these switches.",
+    "In a field-effect transistor, gate voltage influences a channel between source and drain. Circuits combine devices to represent and transform signals.",
+    "MOSFET behavior depends on electric fields, threshold voltage and semiconductor properties. CMOS logic combines complementary transistor types."
+   ],
+   "example": "Logic circuits inside a CPU use integrated transistors to operate on bits.",
+   "failure": "Device defects may prevent a circuit from switching reliably.",
+   "parts": [
+    {
+     "name": "Logic gates",
+     "id": "logic-gates",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "▣"
+    },
+    {
+     "id": "semiconductor",
+     "name": "Semiconductor physics",
+     "icon": "◇"
+    }
+   ],
+   "quiz": {
+    "q": "A transistor can act like:",
+    "answers": [
+     "An electronically controlled switch",
+     "A software file",
+     "A mechanical hard drive"
+    ],
+    "correct": 0,
+    "feedback": "Transistors control current in electronic circuits."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Gate",
+     "name": "Apply voltage",
+     "note": "A voltage at the insulated gate creates an electric field."
+    },
+    {
+     "target": "Channel",
+     "name": "Form a channel",
+     "note": "In this n-channel example the field attracts enough electrons to create a conducting path."
+    },
+    {
+     "target": "Source",
+     "name": "Connect",
+     "note": "With a voltage difference, charge carriers can move through the channel."
+    },
+    {
+     "target": "Drain",
+     "name": "Conduct",
+     "note": "The device conducts between source and drain. Lowering gate voltage suppresses conduction."
+    }
+   ],
+   "geometry": [
+    [
+     "Substrate",
+     null,
+     1
+    ],
+    [
+     "Source",
+     null,
+     1
+    ],
+    [
+     "Drain",
+     null,
+     1
+    ],
+    [
+     "Channel",
+     null,
+     1
+    ],
+    [
+     "Gate",
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "logic-gates",
+   "name": "Logic gates",
+   "domain": "hardware",
+   "model": "logic",
+   "definition": "A logic gate transforms one or more binary inputs into a binary output.",
+   "depth": [
+    "An AND gate lights up only if both its switches are on. An OR gate lights up if at least one is on.",
+    "Gates combine signals. AND, OR, NOT and other gates can be connected to build arithmetic circuits and memory elements.",
+    "Digital logic networks implement Boolean expressions. Real gates have propagation delays, power constraints and voltage thresholds."
+   ],
+   "example": "The CPU uses gates together to compare bits or build an adder.",
+   "failure": "If an input or gate gives the wrong value, later circuit outputs may be incorrect.",
+   "parts": [
+    {
+     "name": "Transistor",
+     "id": "transistor",
+     "icon": "▣"
+    },
+    {
+     "name": "ALU",
+     "id": "alu",
+     "icon": "▣"
+    },
+    {
+     "name": "Binary",
+     "id": "binary",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "An AND gate with inputs 1 and 0 outputs:",
+    "answers": [
+     "1",
+     "0",
+     "2"
+    ],
+    "correct": 1,
+    "feedback": "AND is 1 only when both inputs are 1."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Input A",
+     "name": "Read A",
+     "note": "Select the state of the first input."
+    },
+    {
+     "target": "Input B",
+     "name": "Read B",
+     "note": "Select the second input."
+    },
+    {
+     "target": "AND gate",
+     "name": "Combine",
+     "note": "Transistor circuits implement a rule that needs both inputs high."
+    },
+    {
+     "target": "Output",
+     "name": "Observe",
+     "note": "Only two high inputs produce a high output. Try changing either switch."
+    }
+   ],
+   "geometry": [
+    [
+     "Circuit platform",
+     null,
+     15
+    ],
+    [
+     "Input A",
+     "binary",
+     1
+    ],
+    [
+     "Input B",
+     "binary",
+     1
+    ],
+    [
+     "AND gate",
+     "transistor",
+     7
+    ],
+    [
+     "Output",
+     "binary",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "binary",
+   "name": "Binary",
+   "domain": "hardware",
+   "model": "binary",
+   "definition": "Binary represents information using only two digits: 0 and 1.",
+   "depth": [
+    "Imagine a row of light switches. Each switch is off (0) or on (1). Different patterns can stand for different things.",
+    "Each position in a binary number represents a power of two. Circuits use bits to encode numbers, text, images and instructions.",
+    "Bit patterns have meaning only through a chosen encoding or interpretation. Hardware stores and processes physical signals mapped to digital states."
+   ],
+   "example": "The binary number 101 represents 4 + 0 + 1 = 5.",
+   "failure": "Misreading even one important bit can change a value or corrupt data.",
+   "parts": [
+    {
+     "name": "Logic gates",
+     "id": "logic-gates",
+     "icon": "▣"
+    },
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "The binary number 101 is equal to:",
+    "answers": [
+     "3",
+     "5",
+     "101"
+    ],
+    "correct": 1,
+    "feedback": "Binary positions have values 4, 2 and 1."
+   },
+   "steps": null,
+   "path": [
+    {
+     "target": "Bit 3",
+     "name": "Eights",
+     "note": "Set the left switch to add eight."
+    },
+    {
+     "target": "Bit 2",
+     "name": "Fours",
+     "note": "The next bit contributes four when it is on."
+    },
+    {
+     "target": "Bit 1",
+     "name": "Twos",
+     "note": "This position contributes two."
+    },
+    {
+     "target": "Bit 0",
+     "name": "Ones",
+     "note": "Add the selected weights to read the number."
+    }
+   ],
+   "geometry": [
+    [
+     "Circuit platform",
+     null,
+     15
+    ],
+    [
+     "Bit 3",
+     null,
+     1
+    ],
+    [
+     "Bit 2",
+     null,
+     1
+    ],
+    [
+     "Bit 1",
+     null,
+     1
+    ],
+    [
+     "Bit 0",
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "programming-languages",
+   "name": "Programming languages",
+   "domain": "software",
+   "model": "flow",
+   "definition": "Programming languages give people a structured way to describe instructions that computers can execute.",
+   "depth": [
+    "You speak a language to tell another person what to do. Programming languages let humans describe tasks precisely for computers.",
+    "Source code is processed by a compiler or interpreter, often alongside a runtime. Different languages provide different features and abstractions.",
+    "Language rules define syntax and semantics. Implementations translate or execute those semantics, potentially mixing compilation, interpretation and runtime optimization."
+   ],
+   "example": "Python is often used for data analysis; JavaScript and TypeScript are common in web applications; C is widely used in systems.",
+   "failure": "Syntax errors prevent translation; logic errors may execute successfully but produce incorrect results.",
+   "parts": [
+    {
+     "name": "Compiler",
+     "id": "compiler",
+     "icon": "▣"
+    },
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "A programming language is used to:",
+    "answers": [
+     "Describe instructions and operations",
+     "Physically cool chips",
+     "Permanently replace the CPU"
+    ],
+    "correct": 0,
+    "feedback": "Programming languages express operations that computer systems can perform."
+   },
+   "steps": [
+    {
+     "name": "Source code",
+     "note": "A person describes a task using language rules."
+    },
+    {
+     "name": "Language tool",
+     "note": "A compiler or interpreter processes the instructions."
+    },
+    {
+     "name": "Runtime",
+     "note": "An execution environment manages the program as needed."
+    },
+    {
+     "name": "CPU",
+     "note": "Machine instructions execute on the computer."
+    }
+   ],
+   "path": [
+    {
+     "name": "Source code",
+     "note": "A person describes a task using language rules."
+    },
+    {
+     "name": "Language tool",
+     "note": "A compiler or interpreter processes the instructions."
+    },
+    {
+     "name": "Runtime",
+     "note": "An execution environment manages the program as needed."
+    },
+    {
+     "name": "CPU",
+     "note": "Machine instructions execute on the computer."
+    }
+   ],
+   "geometry": [
+    [
+     "Source code",
+     null,
+     20
+    ],
+    [
+     "Language tool",
+     null,
+     7
+    ],
+    [
+     "Runtime",
+     null,
+     7
+    ],
+    [
+     "CPU",
+     "cpu",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "compiler",
+   "name": "Compiler",
+   "domain": "software",
+   "model": "flow",
+   "definition": "A compiler translates a program from one representation into another, often into lower-level instructions.",
+   "depth": [
+    "A compiler is a translator that turns instructions into a form another system can understand.",
+    "It reads source code, checks language rules, builds internal representations, transforms them and produces output code.",
+    "Typical stages include lexical analysis, parsing, semantic analysis, intermediate representation, optimization and target code generation."
+   ],
+   "example": "TypeScript tooling commonly translates TypeScript into JavaScript; C compilers often generate machine code via assembly or object files.",
+   "failure": "A compiler can reject invalid code. A program can still contain logic errors even after successful compilation.",
+   "parts": [
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    },
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which can a compiler do?",
+    "answers": [
+     "Translate source code",
+     "Generate electricity",
+     "Store every user password"
+    ],
+    "correct": 0,
+    "feedback": "It translates code between representations."
+   },
+   "steps": [
+    {
+     "name": "Source",
+     "note": "Human-readable program enters the compiler."
+    },
+    {
+     "name": "Parse",
+     "note": "The compiler understands structure and validates syntax."
+    },
+    {
+     "name": "Transform",
+     "note": "Internal representations are checked and optimized."
+    },
+    {
+     "name": "Target code",
+     "note": "The output is used by a runtime or machine."
+    }
+   ],
+   "path": [
+    {
+     "name": "Source",
+     "note": "Human-readable program enters the compiler."
+    },
+    {
+     "name": "Parse",
+     "note": "The compiler understands structure and validates syntax."
+    },
+    {
+     "name": "Transform",
+     "note": "Internal representations are checked and optimized."
+    },
+    {
+     "name": "Target code",
+     "note": "The output is used by a runtime or machine."
+    }
+   ],
+   "geometry": [
+    [
+     "Source",
+     null,
+     20
+    ],
+    [
+     "Parse",
+     null,
+     7
+    ],
+    [
+     "Transform",
+     null,
+     7
+    ],
+    [
+     "Target code",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "internet",
+   "name": "Internet",
+   "domain": "web",
+   "model": "network",
+   "definition": "The internet connects networks around the world, letting devices exchange data using agreed protocols.",
+   "depth": [
+    "Imagine a huge postal system. Your laptop places information into digital envelopes, and networks help carry them to the right destination.",
+    "Packets carry addresses and data. Routers forward them between networks. Protocols define how devices communicate.",
+    "IP handles addressing and packet forwarding across networks; transport and application protocols provide behavior such as delivery, naming and web requests."
+   ],
+   "example": "Loading a website sends requests over networks and receives resources such as images and text.",
+   "failure": "Unreachable routes, overloaded links or faulty DNS can prevent a website from loading.",
+   "parts": [
+    {
+     "name": "DNS",
+     "id": "dns",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "Frontend",
+     "id": "frontend",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What do routers do?",
+    "answers": [
+     "Direct packets toward destinations",
+     "Translate Python syntax",
+     "Store all websites"
+    ],
+    "correct": 0,
+    "feedback": "Routers forward network packets based on routing information."
+   },
+   "steps": [
+    {
+     "name": "Device",
+     "note": "Your browser begins a request."
+    },
+    {
+     "name": "Router",
+     "note": "The local router forwards packets."
+    },
+    {
+     "name": "Networks",
+     "note": "Different networks carry packets toward the destination."
+    },
+    {
+     "name": "Server",
+     "note": "The destination server processes the data."
+    },
+    {
+     "name": "Response",
+     "note": "Response packets return to your device."
+    }
+   ],
+   "path": [
+    {
+     "name": "Device",
+     "note": "Your browser begins a request."
+    },
+    {
+     "name": "Router",
+     "note": "The local router forwards packets."
+    },
+    {
+     "name": "Networks",
+     "note": "Different networks carry packets toward the destination."
+    },
+    {
+     "name": "Server",
+     "note": "The destination server processes the data."
+    },
+    {
+     "name": "Response",
+     "note": "Response packets return to your device."
+    }
+   ],
+   "geometry": [
+    [
+     "Device",
+     null,
+     3
+    ],
+    [
+     "Router",
+     null,
+     15
+    ],
+    [
+     "Networks",
+     null,
+     15
+    ],
+    [
+     "Server",
+     "backend",
+     15
+    ],
+    [
+     "Response",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "dns",
+   "name": "DNS",
+   "domain": "web",
+   "model": "flow",
+   "definition": "The Domain Name System helps computers find information about domain names, commonly the IP address of a server.",
+   "depth": [
+    "DNS is like a phonebook for the internet: a name can help you find the correct address.",
+    "A resolver requests DNS records and can cache the answer. Names may be resolved through a hierarchy of DNS servers.",
+    "DNS uses distributed authoritative servers, recursive resolvers and record types such as A, AAAA and CNAME. TTLs affect caching."
+   ],
+   "example": "When visiting a domain, your browser or operating system may obtain an appropriate IP address through DNS.",
+   "failure": "A bad or unavailable DNS record can prevent access by name even when the destination server is working.",
+   "parts": [
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is DNS commonly used to find?",
+    "answers": [
+     "An IP address for a domain name",
+     "A CPU clock speed",
+     "An encrypted password"
+    ],
+    "correct": 0,
+    "feedback": "DNS maps domain names to relevant records, including addresses."
+   },
+   "steps": [
+    {
+     "name": "Domain name",
+     "note": "You type a website's name."
+    },
+    {
+     "name": "Resolver",
+     "note": "The resolver checks its cache and queries DNS if needed."
+    },
+    {
+     "name": "DNS servers",
+     "note": "Authoritative records provide information about the name."
+    },
+    {
+     "name": "Address",
+     "note": "Your device can use the address to connect to the server."
+    }
+   ],
+   "path": [
+    {
+     "name": "Domain name",
+     "note": "You type a website's name."
+    },
+    {
+     "name": "Resolver",
+     "note": "The resolver checks its cache and queries DNS if needed."
+    },
+    {
+     "name": "DNS servers",
+     "note": "Authoritative records provide information about the name."
+    },
+    {
+     "name": "Address",
+     "note": "Your device can use the address to connect to the server."
+    }
+   ],
+   "geometry": [
+    [
+     "Domain name",
+     null,
+     3
+    ],
+    [
+     "Resolver",
+     null,
+     7
+    ],
+    [
+     "DNS servers",
+     null,
+     15
+    ],
+    [
+     "Address",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "api",
+   "name": "API",
+   "domain": "web",
+   "model": "flow",
+   "definition": "An application programming interface defines how software components can communicate with one another.",
+   "depth": [
+    "Imagine ordering food from a menu. You make a request in an agreed format and receive a result through the same service.",
+    "A web API exposes endpoints. Clients send requests containing methods, parameters or data; servers return status codes and response data.",
+    "An API is a contract: methods, request/response schemas, authorization and error behavior. REST, GraphQL and RPC use different styles."
+   ],
+   "example": "AtlasPulse-like dashboards can request weather information from a weather API.",
+   "failure": "If a request is invalid, the API may return an error. Network failure or server downtime can mean no response.",
+   "parts": [
+    {
+     "name": "Frontend",
+     "id": "frontend",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "Database",
+     "id": "database",
+     "icon": "▣"
+    },
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is the purpose of an API?",
+    "answers": [
+     "Define how software communicates",
+     "Replace the laptop motherboard",
+     "Write every app automatically"
+    ],
+    "correct": 0,
+    "feedback": "APIs define an agreed interface between components."
+   },
+   "steps": [
+    {
+     "name": "Frontend",
+     "note": "You click to request information."
+    },
+    {
+     "name": "API request",
+     "note": "The client sends a request to an endpoint."
+    },
+    {
+     "name": "Backend",
+     "note": "The server validates the request and performs logic."
+    },
+    {
+     "name": "Database",
+     "note": "The server may fetch or update stored information."
+    },
+    {
+     "name": "Response",
+     "note": "The frontend receives and displays data."
+    }
+   ],
+   "path": [
+    {
+     "name": "Frontend",
+     "note": "You click to request information."
+    },
+    {
+     "name": "API request",
+     "note": "The client sends a request to an endpoint."
+    },
+    {
+     "name": "Backend",
+     "note": "The server validates the request and performs logic."
+    },
+    {
+     "name": "Database",
+     "note": "The server may fetch or update stored information."
+    },
+    {
+     "name": "Response",
+     "note": "The frontend receives and displays data."
+    }
+   ],
+   "geometry": [
+    [
+     "Frontend",
+     "frontend",
+     3
+    ],
+    [
+     "API request",
+     null,
+     7
+    ],
+    [
+     "Backend",
+     "backend",
+     15
+    ],
+    [
+     "Database",
+     "database",
+     3
+    ],
+    [
+     "Response",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "frontend",
+   "name": "Frontend",
+   "domain": "web",
+   "model": "flow",
+   "definition": "The frontend is the part of an application that a user interacts with.",
+   "depth": [
+    "It is like a restaurant's dining area: menus, buttons and things you can see and use.",
+    "In a web app, markup describes structure, styling describes appearance, and scripts manage interactions and requests.",
+    "Browser rendering, application state, event handling and network communication work together. UI frameworks help structure large interfaces."
+   ],
+   "example": "The 3D canvas and buttons you see in Cortex are part of its frontend.",
+   "failure": "A frontend bug can hide information or prevent an interaction even if the backend works.",
+   "parts": [
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which is part of a frontend?",
+    "answers": [
+     "An interactive button",
+     "A server room power supply",
+     "A database's private data files"
+    ],
+    "correct": 0,
+    "feedback": "The frontend provides the user-facing interface."
+   },
+   "steps": [
+    {
+     "name": "User",
+     "note": "The user interacts with an interface."
+    },
+    {
+     "name": "Browser",
+     "note": "Events and application state are processed."
+    },
+    {
+     "name": "API",
+     "note": "If needed, the interface requests data."
+    },
+    {
+     "name": "Render",
+     "note": "The updated visual interface is displayed."
+    }
+   ],
+   "path": [
+    {
+     "name": "User",
+     "note": "The user interacts with an interface."
+    },
+    {
+     "name": "Browser",
+     "note": "Events and application state are processed."
+    },
+    {
+     "name": "API",
+     "note": "If needed, the interface requests data."
+    },
+    {
+     "name": "Render",
+     "note": "The updated visual interface is displayed."
+    }
+   ],
+   "geometry": [
+    [
+     "User",
+     null,
+     3
+    ],
+    [
+     "Browser",
+     null,
+     7
+    ],
+    [
+     "API",
+     null,
+     7
+    ],
+    [
+     "Render",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "backend",
+   "name": "Backend",
+   "domain": "web",
+   "model": "flow",
+   "definition": "The backend is software behind an application that performs business logic, handles data and responds to requests.",
+   "depth": [
+    "Think of a restaurant's kitchen. The customer sees the menu, but the kitchen prepares the order.",
+    "A backend receives requests, validates inputs and access, runs logic and may interact with a database, then sends a response.",
+    "Services use endpoints, middleware, data access layers, authentication, background jobs and monitoring to implement application behavior."
+   ],
+   "example": "A learning app's backend could store progress and create quizzes based on permitted data.",
+   "failure": "A backend error may produce an error response or unavailable features even when the interface loads.",
+   "parts": [
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Database",
+     "id": "database",
+     "icon": "▣"
+    },
+    {
+     "name": "Authentication",
+     "id": "authentication",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which task typically belongs to backend logic?",
+    "answers": [
+     "Validating and storing an order",
+     "Drawing a mouse pointer",
+     "Cooling a CPU"
+    ],
+    "correct": 0,
+    "feedback": "The backend processes requests and manages data."
+   },
+   "steps": [
+    {
+     "name": "Request",
+     "note": "A client asks the backend for an operation."
+    },
+    {
+     "name": "Validation",
+     "note": "The backend checks inputs and access."
+    },
+    {
+     "name": "Logic",
+     "note": "The backend performs the requested operation."
+    },
+    {
+     "name": "Storage",
+     "note": "It can read or write authorized records."
+    },
+    {
+     "name": "Response",
+     "note": "The result is returned to the client."
+    }
+   ],
+   "path": [
+    {
+     "name": "Request",
+     "note": "A client asks the backend for an operation."
+    },
+    {
+     "name": "Validation",
+     "note": "The backend checks inputs and access."
+    },
+    {
+     "name": "Logic",
+     "note": "The backend performs the requested operation."
+    },
+    {
+     "name": "Storage",
+     "note": "It can read or write authorized records."
+    },
+    {
+     "name": "Response",
+     "note": "The result is returned to the client."
+    }
+   ],
+   "geometry": [
+    [
+     "Request",
+     null,
+     3
+    ],
+    [
+     "Validation",
+     null,
+     9
+    ],
+    [
+     "Logic",
+     null,
+     7
+    ],
+    [
+     "Storage",
+     null,
+     7
+    ],
+    [
+     "Response",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "database",
+   "name": "Database",
+   "domain": "data",
+   "model": "database",
+   "definition": "A database organizes information so software can store, retrieve and manage it reliably.",
+   "depth": [
+    "Imagine a well-organized library. Book locations and catalogues help you find the exact item you want.",
+    "An application sends queries. A database engine finds matching records and may update them, according to its storage model and rules.",
+    "Database systems provide storage, indexing, query execution, constraints and, in many systems, transactions. Relational databases organize data into tables."
+   ],
+   "example": "An online shop can store products, users and orders in its database.",
+   "failure": "Bad queries, lost connections or corrupted storage can stop applications from reading or updating information. Backups and checks help protect data.",
+   "parts": [
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Vector database",
+     "id": "vector-database",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What does a database help software do?",
+    "answers": [
+     "Manage and retrieve stored information",
+     "Rotate a computer fan",
+     "Replace the network"
+    ],
+    "correct": 0,
+    "feedback": "Databases organize and manage information."
+   },
+   "steps": [
+    {
+     "name": "Query",
+     "note": "An application asks for particular records."
+    },
+    {
+     "name": "Engine",
+     "note": "The database plans or executes the operation."
+    },
+    {
+     "name": "Storage / index",
+     "note": "Relevant records are found or changed."
+    },
+    {
+     "name": "Result",
+     "note": "Matching data or operation status returns."
+    }
+   ],
+   "path": [
+    {
+     "name": "Query",
+     "note": "An application asks for particular records."
+    },
+    {
+     "name": "Engine",
+     "note": "The database plans or executes the operation."
+    },
+    {
+     "name": "Storage / index",
+     "note": "Relevant records are found or changed."
+    },
+    {
+     "name": "Result",
+     "note": "Matching data or operation status returns."
+    }
+   ],
+   "geometry": [
+    [
+     "Query",
+     null,
+     3
+    ],
+    [
+     "Engine",
+     null,
+     7
+    ],
+    [
+     "Storage / index",
+     null,
+     3
+    ],
+    [
+     "Result",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "neural-network",
+   "name": "Neural network",
+   "domain": "ai",
+   "model": "neural",
+   "definition": "A neural network is a mathematical model made of connected layers of units that transform input into output.",
+   "depth": [
+    "Imagine teams passing numbers onward, each team transforming what it receives. The final team gives a prediction.",
+    "A network combines inputs with learned weights, applies mathematical functions and passes activations forward. Training adjusts weights to reduce an objective.",
+    "Layers compute transformations parameterized by weights and biases. Differentiable training often uses gradients and optimization such as backpropagation."
+   ],
+   "example": "A network can learn patterns that help classify plant disease images.",
+   "failure": "Poor data or unsuitable training can yield unreliable predictions on unfamiliar inputs.",
+   "parts": [
+    {
+     "name": "GPU",
+     "id": "gpu",
+     "icon": "▣"
+    },
+    {
+     "name": "Embeddings",
+     "id": "embeddings",
+     "icon": "▣"
+    },
+    {
+     "name": "RAG",
+     "id": "rag",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What does neural network training typically adjust?",
+    "answers": [
+     "Learned weights",
+     "A laptop battery",
+     "Domain names"
+    ],
+    "correct": 0,
+    "feedback": "Training optimizes model parameters."
+   },
+   "steps": [
+    {
+     "name": "Input",
+     "note": "Feed data such as an image or numeric features."
+    },
+    {
+     "name": "Hidden layer",
+     "note": "Units transform the input using learned weights."
+    },
+    {
+     "name": "Next layer",
+     "note": "Further transformations build useful representations."
+    },
+    {
+     "name": "Output",
+     "note": "The final layer produces a prediction."
+    }
+   ],
+   "path": [
+    {
+     "name": "Input",
+     "note": "Feed data such as an image or numeric features."
+    },
+    {
+     "name": "Hidden layer",
+     "note": "Units transform the input using learned weights."
+    },
+    {
+     "name": "Next layer",
+     "note": "Further transformations build useful representations."
+    },
+    {
+     "name": "Output",
+     "note": "The final layer produces a prediction."
+    }
+   ],
+   "geometry": [
+    [
+     "Input",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 1",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 1",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 1",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 2",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 2",
+     null,
+     1
+    ],
+    [
+     "Hidden layer 2",
+     null,
+     1
+    ],
+    [
+     "Output",
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "embeddings",
+   "name": "Embeddings",
+   "domain": "ai",
+   "model": "vectors",
+   "definition": "Embeddings are lists of numbers representing items such as text, images or users in a way a model can compare.",
+   "depth": [
+    "Picture placing related words near each other on a map. An embedding is a way to assign a numerical location to an item.",
+    "An embedding model transforms text or other input into a vector. A similarity measure compares vectors to identify related content.",
+    "Learned high-dimensional representations encode patterns from training. Distance or similarity depends on the model, data and metric."
+   ],
+   "example": "Searching a document collection for a phrase can retrieve passages with similar meaning instead of only exact words.",
+   "failure": "An embedding may miss important distinctions or associate unrelated content. Retrieval quality must be evaluated.",
+   "parts": [
+    {
+     "name": "Vector database",
+     "id": "vector-database",
+     "icon": "▣"
+    },
+    {
+     "name": "RAG",
+     "id": "rag",
+     "icon": "▣"
+    },
+    {
+     "name": "Neural network",
+     "id": "neural-network",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "An embedding is represented as:",
+    "answers": [
+     "A vector of numbers",
+     "A battery",
+     "A domain name"
+    ],
+    "correct": 0,
+    "feedback": "Vector representations can be compared computationally."
+   },
+   "steps": [
+    {
+     "name": "Input",
+     "note": "A word or passage enters the embedding model."
+    },
+    {
+     "name": "Model",
+     "note": "The model creates a numeric vector."
+    },
+    {
+     "name": "Vector space",
+     "note": "Related representations can be near each other."
+    },
+    {
+     "name": "Similarity",
+     "note": "A search compares vectors with the query."
+    }
+   ],
+   "path": [
+    {
+     "name": "Input",
+     "note": "A word or passage enters the embedding model."
+    },
+    {
+     "name": "Model",
+     "note": "The model creates a numeric vector."
+    },
+    {
+     "name": "Vector space",
+     "note": "Related representations can be near each other."
+    },
+    {
+     "name": "Similarity",
+     "note": "A search compares vectors with the query."
+    }
+   ],
+   "geometry": [
+    [
+     "Vector space",
+     null,
+     15
+    ],
+    [
+     "Cluster A",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "Cluster B",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "Query vector",
+     "embeddings",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vector-database",
+   "name": "Vector database",
+   "domain": "ai",
+   "model": "vectors",
+   "definition": "A vector database stores and searches vectors, often to find items that are similar to a query.",
+   "depth": [
+    "Imagine a library sorted on a map by meaning instead of alphabetically.",
+    "The system stores vectors and their associated metadata. A query vector is compared to entries to retrieve nearby results.",
+    "Vector search may use exact comparison or approximate nearest-neighbor indexing, with metrics and metadata filters."
+   ],
+   "example": "An AI question-answering application can retrieve passages related to the user's query.",
+   "failure": "Poor embeddings, inaccurate indexing or overly strict filters can yield irrelevant or missing results.",
+   "parts": [
+    {
+     "name": "Embeddings",
+     "id": "embeddings",
+     "icon": "▣"
+    },
+    {
+     "name": "RAG",
+     "id": "rag",
+     "icon": "▣"
+    },
+    {
+     "name": "Database",
+     "id": "database",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is vector search designed to find?",
+    "answers": [
+     "Similar representations",
+     "The hottest component",
+     "A random password"
+    ],
+    "correct": 0,
+    "feedback": "It searches for vectors near another vector according to a metric."
+   },
+   "steps": [
+    {
+     "name": "Store",
+     "note": "Document vectors and metadata enter the collection."
+    },
+    {
+     "name": "Query",
+     "note": "A user question becomes a query vector."
+    },
+    {
+     "name": "Search",
+     "note": "The system compares vectors and ranks candidates."
+    },
+    {
+     "name": "Retrieve",
+     "note": "Selected items are returned to the application."
+    }
+   ],
+   "path": [
+    {
+     "name": "Store",
+     "note": "Document vectors and metadata enter the collection."
+    },
+    {
+     "name": "Query",
+     "note": "A user question becomes a query vector."
+    },
+    {
+     "name": "Search",
+     "note": "The system compares vectors and ranks candidates."
+    },
+    {
+     "name": "Retrieve",
+     "note": "Selected items are returned to the application."
+    }
+   ],
+   "geometry": [
+    [
+     "Vector space",
+     null,
+     15
+    ],
+    [
+     "Cluster A",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "Cluster B",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "",
+     null,
+     1
+    ],
+    [
+     "Query vector",
+     "embeddings",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "rag",
+   "name": "RAG",
+   "domain": "ai",
+   "model": "flow",
+   "definition": "Retrieval-augmented generation supplies relevant retrieved information to a generative model before it answers.",
+   "depth": [
+    "Imagine answering a question after opening the relevant pages of a textbook instead of relying on memory alone.",
+    "Documents may be split, embedded and stored. When a question arrives, a retrieval step finds relevant passages, then a model uses them as context.",
+    "RAG can combine chunking, vector or keyword retrieval, metadata filters and reranking with generation. Retrieved sources do not guarantee a correct answer."
+   ],
+   "example": "SkillForge AI-like learning systems can retrieve passages from uploaded notes before generating explanations.",
+   "failure": "Retrieval can miss a relevant passage, or the model can misinterpret retrieved context; grounding and evaluation remain necessary.",
+   "parts": [
+    {
+     "name": "Embeddings",
+     "id": "embeddings",
+     "icon": "▣"
+    },
+    {
+     "name": "Vector database",
+     "id": "vector-database",
+     "icon": "▣"
+    },
+    {
+     "name": "Neural network",
+     "id": "neural-network",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What does the R in RAG stand for?",
+    "answers": [
+     "Retrieval",
+     "Runtime",
+     "Rendering"
+    ],
+    "correct": 0,
+    "feedback": "RAG retrieves context to augment generation."
+   },
+   "steps": [
+    {
+     "name": "Documents",
+     "note": "Source documents are split into searchable passages."
+    },
+    {
+     "name": "Embeddings",
+     "note": "An embedding model represents the passages as vectors."
+    },
+    {
+     "name": "Vector store",
+     "note": "Vectors and source references are indexed."
+    },
+    {
+     "name": "Retrieve",
+     "note": "The user's question retrieves relevant passages."
+    },
+    {
+     "name": "Generate",
+     "note": "A model uses retrieved context to produce an answer."
+    }
+   ],
+   "path": [
+    {
+     "name": "Documents",
+     "note": "Source documents are split into searchable passages."
+    },
+    {
+     "name": "Embeddings",
+     "note": "An embedding model represents the passages as vectors."
+    },
+    {
+     "name": "Vector store",
+     "note": "Vectors and source references are indexed."
+    },
+    {
+     "name": "Retrieve",
+     "note": "The user's question retrieves relevant passages."
+    },
+    {
+     "name": "Generate",
+     "note": "A model uses retrieved context to produce an answer."
+    }
+   ],
+   "geometry": [
+    [
+     "Documents",
+     null,
+     20
+    ],
+    [
+     "Embeddings",
+     "embeddings",
+     12
+    ],
+    [
+     "Vector store",
+     "vector-database",
+     3
+    ],
+    [
+     "Retrieve",
+     null,
+     7
+    ],
+    [
+     "Generate",
+     null,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "deployment",
+   "name": "Deployment",
+   "domain": "cloud",
+   "model": "flow",
+   "definition": "Deployment makes a built application available in a target environment such as production.",
+   "depth": [
+    "Imagine preparing a project at home, packaging it, then putting it in a public or private exhibition room where people can use it.",
+    "A code change is committed, built, tested and released to hosting. The host serves the result to authorized visitors.",
+    "Deployment pipelines manage reproducible builds, configuration, runtime environments, migrations, monitoring, routing and rollback strategies."
+   ],
+   "example": "A Vercel deployment publishes a built web application to a hosted environment.",
+   "failure": "Build errors can prevent a release; missing configuration or runtime failures can cause an deployed app to malfunction.",
+   "parts": [
+    {
+     "name": "Git",
+     "id": "git",
+     "icon": "▣"
+    },
+    {
+     "name": "Docker",
+     "id": "docker",
+     "icon": "▣"
+    },
+    {
+     "name": "Frontend",
+     "id": "frontend",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is deployment?",
+    "answers": [
+     "Making an application available in its target environment",
+     "Writing a program's first variable",
+     "Replacing a CPU fan"
+    ],
+    "correct": 0,
+    "feedback": "Deployment releases a build into an environment."
+   },
+   "steps": [
+    {
+     "name": "Source code",
+     "note": "Work is committed to a repository."
+    },
+    {
+     "name": "Build",
+     "note": "The application is packaged from source."
+    },
+    {
+     "name": "Test",
+     "note": "Checks verify expected behavior."
+    },
+    {
+     "name": "Host",
+     "note": "The release runs or is served in its environment."
+    },
+    {
+     "name": "User",
+     "note": "Visitors access the deployed application."
+    }
+   ],
+   "path": [
+    {
+     "name": "Source code",
+     "note": "Work is committed to a repository."
+    },
+    {
+     "name": "Build",
+     "note": "The application is packaged from source."
+    },
+    {
+     "name": "Test",
+     "note": "Checks verify expected behavior."
+    },
+    {
+     "name": "Host",
+     "note": "The release runs or is served in its environment."
+    },
+    {
+     "name": "User",
+     "note": "Visitors access the deployed application."
+    }
+   ],
+   "geometry": [
+    [
+     "Source code",
+     "programming-languages",
+     20
+    ],
+    [
+     "Build",
+     null,
+     7
+    ],
+    [
+     "Test",
+     null,
+     9
+    ],
+    [
+     "Host",
+     null,
+     15
+    ],
+    [
+     "User",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "domain": "cloud",
+   "model": "containers",
+   "definition": "Docker provides tools for building, packaging and running applications in containers.",
+   "depth": [
+    "Imagine packing an application's tools and supplies into a labeled shipping container so it can run consistently elsewhere.",
+    "A container image describes the filesystem and configuration. A container is a running instance using isolated resources provided by the host.",
+    "Container runtimes use operating-system isolation and resource controls; images typically use layered filesystems. Containers share a host kernel rather than each running a complete guest OS."
+   ],
+   "example": "A backend service and its dependencies can be packaged as a Docker image.",
+   "failure": "Missing configuration, incompatible images or exhausted resources may prevent a container from starting.",
+   "parts": [
+    {
+     "name": "Deployment",
+     "id": "deployment",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is a Docker container?",
+    "answers": [
+     "A running isolated application environment",
+     "A physical graphics card",
+     "A source code branch"
+    ],
+    "correct": 0,
+    "feedback": "A container is a runnable instance of an image."
+   },
+   "steps": [
+    {
+     "name": "Application",
+     "note": "Gather application files and dependencies."
+    },
+    {
+     "name": "Image",
+     "note": "Build a portable image with configuration."
+    },
+    {
+     "name": "Runtime",
+     "note": "The container runtime starts isolated processes."
+    },
+    {
+     "name": "Containers",
+     "note": "Multiple instances can run on the host."
+    }
+   ],
+   "path": [
+    {
+     "name": "Application",
+     "note": "Gather application files and dependencies."
+    },
+    {
+     "name": "Image",
+     "note": "Build a portable image with configuration."
+    },
+    {
+     "name": "Runtime",
+     "note": "The container runtime starts isolated processes."
+    },
+    {
+     "name": "Containers",
+     "note": "Multiple instances can run on the host."
+    }
+   ],
+   "geometry": [
+    [
+     "Host machine",
+     null,
+     2
+    ],
+    [
+     "Container 1",
+     null,
+     6
+    ],
+    [
+     "Container 2",
+     "backend",
+     6
+    ],
+    [
+     "Container 3",
+     null,
+     6
+    ],
+    [
+     "Image registry",
+     "deployment",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "domain": "engineering",
+   "model": "git",
+   "definition": "Git is a version control system that records changes and helps people collaborate on files.",
+   "depth": [
+    "Imagine a time machine for a project. You can save snapshots and explore different paths without losing the original history.",
+    "Commits record project snapshots. Branches point to commits and let work develop independently. Merging combines suitable histories or changes.",
+    "Git stores content-addressed objects and references. Its commit graph preserves parent relationships, and merges may require conflict resolution."
+   ],
+   "example": "You can develop a feature on a branch, review it, and merge it into the main project history.",
+   "failure": "Conflicting edits may need manual resolution; uncommitted work can be lost if carelessly discarded.",
+   "parts": [
+    {
+     "name": "Deployment",
+     "id": "deployment",
+     "icon": "▣"
+    },
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What does a Git commit represent?",
+    "answers": [
+     "A recorded project snapshot",
+     "A live network packet",
+     "A GPU instruction only"
+    ],
+    "correct": 0,
+    "feedback": "A commit records a version and its history metadata."
+   },
+   "steps": [
+    {
+     "name": "Initial commit",
+     "note": "Record a working project state."
+    },
+    {
+     "name": "Branch",
+     "note": "Start an independent line of work."
+    },
+    {
+     "name": "Changes",
+     "note": "Record new commits while the main line remains available."
+    },
+    {
+     "name": "Merge",
+     "note": "Combine suitable histories after verification."
+    }
+   ],
+   "path": [
+    {
+     "name": "Initial commit",
+     "note": "Record a working project state."
+    },
+    {
+     "name": "Branch",
+     "note": "Start an independent line of work."
+    },
+    {
+     "name": "Changes",
+     "note": "Record new commits while the main line remains available."
+    },
+    {
+     "name": "Merge",
+     "note": "Combine suitable histories after verification."
+    }
+   ],
+   "geometry": [
+    [
+     "Initial commit",
+     null,
+     1
+    ],
+    [
+     "Main commit",
+     null,
+     1
+    ],
+    [
+     "Feature commit",
+     null,
+     1
+    ],
+    [
+     "Feature update",
+     null,
+     1
+    ],
+    [
+     "Merge commit",
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "encryption",
+   "name": "Encryption",
+   "domain": "security",
+   "model": "flow",
+   "definition": "Encryption transforms readable information into a protected form using a cryptographic algorithm and key.",
+   "depth": [
+    "Imagine putting a message in a locked box. Only someone with the appropriate key can open it.",
+    "An algorithm and key transform plaintext into ciphertext. Authorized decryption recovers the plaintext where the scheme is designed to do so.",
+    "Modern schemes use carefully specified keys, algorithms and often nonces and authentication tags. Correct key management is essential."
+   ],
+   "example": "HTTPS uses cryptographic protocols to protect data in transit.",
+   "failure": "Weak implementations, compromised keys or missing authentication can undermine protection.",
+   "parts": [
+    {
+     "name": "Authentication",
+     "id": "authentication",
+     "icon": "▣"
+    },
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What is encrypted data called?",
+    "answers": [
+     "Ciphertext",
+     "A database row",
+     "A Git branch"
+    ],
+    "correct": 0,
+    "feedback": "Ciphertext is the transformed output of encryption."
+   },
+   "steps": [
+    {
+     "name": "Plaintext",
+     "note": "Readable information is ready to send."
+    },
+    {
+     "name": "Encrypt",
+     "note": "A cryptographic algorithm and key transform the information."
+    },
+    {
+     "name": "Ciphertext",
+     "note": "The protected representation crosses a channel."
+    },
+    {
+     "name": "Decrypt",
+     "note": "An authorized recipient recovers the readable information."
+    }
+   ],
+   "path": [
+    {
+     "name": "Plaintext",
+     "note": "Readable information is ready to send."
+    },
+    {
+     "name": "Encrypt",
+     "note": "A cryptographic algorithm and key transform the information."
+    },
+    {
+     "name": "Ciphertext",
+     "note": "The protected representation crosses a channel."
+    },
+    {
+     "name": "Decrypt",
+     "note": "An authorized recipient recovers the readable information."
+    }
+   ],
+   "geometry": [
+    [
+     "Plaintext",
+     null,
+     20
+    ],
+    [
+     "Encrypt",
+     null,
+     24
+    ],
+    [
+     "Ciphertext",
+     null,
+     7
+    ],
+    [
+     "Decrypt",
+     null,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "authentication",
+   "name": "Authentication",
+   "domain": "security",
+   "model": "flow",
+   "definition": "Authentication is the process of checking the claimed identity of a user or system.",
+   "depth": [
+    "Imagine showing your school ID to prove who you are before entering.",
+    "A login flow checks evidence such as a password or passkey. Successful authentication may establish a session or issue a token.",
+    "Secure authentication uses verified credentials, protected communication, credential handling and session management. Authorization separately decides allowed actions."
+   ],
+   "example": "An application can require you to sign in before displaying your own saved information.",
+   "failure": "Invalid credentials cause rejection. Stolen credentials may allow impersonation unless protective controls prevent it.",
+   "parts": [
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "Encryption",
+     "id": "encryption",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Authentication answers which question?",
+    "answers": [
+     "Who are you?",
+     "What color is the motherboard?",
+     "How many bytes fit on a drive?"
+    ],
+    "correct": 0,
+    "feedback": "Authentication establishes or verifies identity."
+   },
+   "steps": [
+    {
+     "name": "User",
+     "note": "A user claims an identity."
+    },
+    {
+     "name": "Credential",
+     "note": "The user supplies proof such as a passkey."
+    },
+    {
+     "name": "Verify",
+     "note": "The service checks the proof."
+    },
+    {
+     "name": "Session",
+     "note": "The app establishes a session if verification succeeds."
+    }
+   ],
+   "path": [
+    {
+     "name": "User",
+     "note": "A user claims an identity."
+    },
+    {
+     "name": "Credential",
+     "note": "The user supplies proof such as a passkey."
+    },
+    {
+     "name": "Verify",
+     "note": "The service checks the proof."
+    },
+    {
+     "name": "Session",
+     "note": "The app establishes a session if verification succeeds."
+    }
+   ],
+   "geometry": [
+    [
+     "User",
+     null,
+     3
+    ],
+    [
+     "Credential",
+     null,
+     7
+    ],
+    [
+     "Verify",
+     null,
+     9
+    ],
+    [
+     "Session",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "domain": "software",
+   "model": "flow",
+   "definition": "TypeScript builds on JavaScript by letting developers describe expected types and check them before running their programs.",
+   "depth": [
+    "Imagine labeling boxes before shipping them. The labels help you notice if the wrong kind of object is in a box.",
+    "TypeScript tools check type annotations and inferred types, then commonly generate JavaScript for a compatible runtime.",
+    "The type system performs static analysis. Most type annotations are erased when JavaScript is emitted; runtime validation is a separate concern."
+   ],
+   "example": "A frontend developer can define that a user's name should be text, helping catch incorrect assumptions during development.",
+   "failure": "A type-checking error can reveal a mismatch. A successful type check does not guarantee that runtime data is correct.",
+   "parts": [
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    },
+    {
+     "name": "Compiler",
+     "id": "compiler",
+     "icon": "▣"
+    },
+    {
+     "name": "JavaScript",
+     "id": "javascript",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What usually executes after TypeScript's type annotations are removed?",
+    "answers": [
+     "JavaScript",
+     "A battery",
+     "Raw images"
+    ],
+    "correct": 0,
+    "feedback": "TypeScript commonly produces JavaScript."
+   },
+   "steps": [
+    {
+     "name": "TypeScript source",
+     "note": "Code includes information about expected values."
+    },
+    {
+     "name": "Type check",
+     "note": "Tools check assumptions and report mismatches."
+    },
+    {
+     "name": "JavaScript",
+     "note": "The emitted JavaScript no longer contains most annotations."
+    },
+    {
+     "name": "Runtime",
+     "note": "A browser or other JavaScript runtime executes it."
+    }
+   ],
+   "path": [
+    {
+     "name": "TypeScript source",
+     "note": "Code includes information about expected values."
+    },
+    {
+     "name": "Type check",
+     "note": "Tools check assumptions and report mismatches."
+    },
+    {
+     "name": "JavaScript",
+     "note": "The emitted JavaScript no longer contains most annotations."
+    },
+    {
+     "name": "Runtime",
+     "note": "A browser or other JavaScript runtime executes it."
+    }
+   ],
+   "geometry": [
+    [
+     "TypeScript source",
+     null,
+     20
+    ],
+    [
+     "Type check",
+     null,
+     7
+    ],
+    [
+     "JavaScript",
+     null,
+     7
+    ],
+    [
+     "Runtime",
+     "programming-languages",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "javascript",
+   "name": "JavaScript",
+   "domain": "software",
+   "model": "flow",
+   "definition": "JavaScript is a programming language used to add behavior to web applications and many other systems.",
+   "depth": [
+    "A webpage can look like a poster. JavaScript lets it react when you press a button, type or move something.",
+    "Browsers contain engines that process JavaScript; application events trigger functions that can update the DOM or request data.",
+    "Modern JavaScript engines may compile and optimize source at runtime. Host environments provide APIs for browser or server behavior."
+   ],
+   "example": "A web app can fetch weather from an API and update the screen without navigating away.",
+   "failure": "A runtime error or logic bug can interrupt an interaction or display the wrong information.",
+   "parts": [
+    {
+     "name": "Frontend",
+     "id": "frontend",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "TypeScript",
+     "id": "typescript",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "JavaScript commonly enables which web feature?",
+    "answers": [
+     "Responding to user interactions",
+     "Storing electricity",
+     "Replacing the computer's network card"
+    ],
+    "correct": 0,
+    "feedback": "JavaScript can implement interactive application behavior."
+   },
+   "steps": [
+    {
+     "name": "User event",
+     "note": "A person presses a web button."
+    },
+    {
+     "name": "JavaScript",
+     "note": "The event handler executes instructions."
+    },
+    {
+     "name": "API request",
+     "note": "The application may request information."
+    },
+    {
+     "name": "Render",
+     "note": "The visible page is updated."
+    }
+   ],
+   "path": [
+    {
+     "name": "User event",
+     "note": "A person presses a web button."
+    },
+    {
+     "name": "JavaScript",
+     "note": "The event handler executes instructions."
+    },
+    {
+     "name": "API request",
+     "note": "The application may request information."
+    },
+    {
+     "name": "Render",
+     "note": "The visible page is updated."
+    }
+   ],
+   "geometry": [
+    [
+     "User event",
+     null,
+     3
+    ],
+    [
+     "JavaScript",
+     null,
+     7
+    ],
+    [
+     "API request",
+     null,
+     7
+    ],
+    [
+     "Render",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "domain": "software",
+   "model": "flow",
+   "definition": "Python is a general-purpose programming language used for software, automation, data analysis, and AI.",
+   "depth": [
+    "Python is a way to write precise instructions using a relatively readable language.",
+    "A Python implementation processes source, and CPython typically compiles it to bytecode executed by its virtual machine.",
+    "Python has dynamic typing and a runtime with objects and memory management. Packages and native extensions can support specialized workloads."
+   ],
+   "example": "A data analysis script can read a dataset, calculate statistics and create a chart.",
+   "failure": "Errors can stop execution or produce incorrect results. Dependencies and runtime versions can also affect behavior.",
+   "parts": [
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    },
+    {
+     "name": "Neural network",
+     "id": "neural-network",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which is a common application of Python?",
+    "answers": [
+     "Data analysis and automation",
+     "Replacing a motherboard",
+     "Charging a battery"
+    ],
+    "correct": 0,
+    "feedback": "Python supports many tasks, including data work and automated processes."
+   },
+   "steps": [
+    {
+     "name": "Python source",
+     "note": "A developer writes instructions."
+    },
+    {
+     "name": "Language tool",
+     "note": "A Python implementation processes the source."
+    },
+    {
+     "name": "Runtime",
+     "note": "The program's instructions execute."
+    },
+    {
+     "name": "Output",
+     "note": "The application produces its result."
+    }
+   ],
+   "path": [
+    {
+     "name": "Python source",
+     "note": "A developer writes instructions."
+    },
+    {
+     "name": "Language tool",
+     "note": "A Python implementation processes the source."
+    },
+    {
+     "name": "Runtime",
+     "note": "The program's instructions execute."
+    },
+    {
+     "name": "Output",
+     "note": "The application produces its result."
+    }
+   ],
+   "geometry": [
+    [
+     "Python source",
+     null,
+     20
+    ],
+    [
+     "Language tool",
+     null,
+     7
+    ],
+    [
+     "Runtime",
+     "programming-languages",
+     7
+    ],
+    [
+     "Output",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "domain": "software",
+   "model": "flow",
+   "definition": "Java is a general-purpose programming language commonly deployed using the Java Virtual Machine.",
+   "depth": [
+    "Java programs are written once in source form, then translated to a form that suitable Java runtimes understand.",
+    "A compiler commonly translates Java into bytecode. A Java Virtual Machine executes or optimizes that bytecode.",
+    "The JVM loads classes, verifies bytecode, manages memory, and may JIT-compile frequently used operations. Java implementations and deployments differ."
+   ],
+   "example": "A Java web service can handle requests and connect to a database.",
+   "failure": "Invalid source fails compilation; runtime errors, configuration issues or resource limits can still cause problems.",
+   "parts": [
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    },
+    {
+     "name": "Compiler",
+     "id": "compiler",
+     "icon": "▣"
+    },
+    {
+     "name": "Backend",
+     "id": "backend",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Java bytecode commonly runs on:",
+    "answers": [
+     "Java Virtual Machine",
+     "A graphics card fan",
+     "Domain Name System"
+    ],
+    "correct": 0,
+    "feedback": "The JVM executes Java bytecode."
+   },
+   "steps": [
+    {
+     "name": "Java source",
+     "note": "A developer expresses application instructions."
+    },
+    {
+     "name": "Compiler",
+     "note": "Source is translated into bytecode."
+    },
+    {
+     "name": "Virtual machine",
+     "note": "A JVM loads, verifies and executes the bytecode."
+    },
+    {
+     "name": "CPU",
+     "note": "The host processor carries out machine operations."
+    }
+   ],
+   "path": [
+    {
+     "name": "Java source",
+     "note": "A developer expresses application instructions."
+    },
+    {
+     "name": "Compiler",
+     "note": "Source is translated into bytecode."
+    },
+    {
+     "name": "Virtual machine",
+     "note": "A JVM loads, verifies and executes the bytecode."
+    },
+    {
+     "name": "CPU",
+     "note": "The host processor carries out machine operations."
+    }
+   ],
+   "geometry": [
+    [
+     "Java source",
+     null,
+     20
+    ],
+    [
+     "Compiler",
+     null,
+     7
+    ],
+    [
+     "Virtual machine",
+     null,
+     7
+    ],
+    [
+     "CPU",
+     "cpu",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "llm",
+   "name": "LLM",
+   "domain": "ai",
+   "model": "flow",
+   "definition": "A large language model learns patterns in language and can generate sequences of tokens from input context.",
+   "depth": [
+    "Imagine a model that has learned patterns from a vast collection of language examples. It predicts plausible next pieces of text.",
+    "Input text becomes tokens. Model layers process their relationships and produce probabilities for subsequent tokens.",
+    "Transformer-based LLMs calculate learned transformations including attention. Decoding selects tokens from probability distributions; predictions are not guaranteed facts."
+   ],
+   "example": "A writing assistant can produce a draft, summarize a passage or answer questions.",
+   "failure": "An LLM may hallucinate, misunderstand instructions or reproduce biased patterns. Important results need verification.",
+   "parts": [
+    {
+     "name": "Neural network",
+     "id": "neural-network",
+     "icon": "▣"
+    },
+    {
+     "name": "Embeddings",
+     "id": "embeddings",
+     "icon": "▣"
+    },
+    {
+     "name": "RAG",
+     "id": "rag",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "An LLM commonly generates text by:",
+    "answers": [
+     "Predicting tokens from context",
+     "Reading a CPU fan speed",
+     "Encrypting all user data"
+    ],
+    "correct": 0,
+    "feedback": "Language models generate token sequences using learned patterns."
+   },
+   "steps": [
+    {
+     "name": "Text input",
+     "note": "The user provides a prompt or context."
+    },
+    {
+     "name": "Tokens",
+     "note": "Text is represented as token IDs."
+    },
+    {
+     "name": "Model layers",
+     "note": "The model processes relationships in context."
+    },
+    {
+     "name": "Generation",
+     "note": "A next token is selected repeatedly."
+    },
+    {
+     "name": "Output",
+     "note": "Tokens are decoded into readable text."
+    }
+   ],
+   "path": [
+    {
+     "name": "Text input",
+     "note": "The user provides a prompt or context."
+    },
+    {
+     "name": "Tokens",
+     "note": "Text is represented as token IDs."
+    },
+    {
+     "name": "Model layers",
+     "note": "The model processes relationships in context."
+    },
+    {
+     "name": "Generation",
+     "note": "A next token is selected repeatedly."
+    },
+    {
+     "name": "Output",
+     "note": "Tokens are decoded into readable text."
+    }
+   ],
+   "geometry": [
+    [
+     "Text input",
+     null,
+     3
+    ],
+    [
+     "Tokens",
+     null,
+     7
+    ],
+    [
+     "Model layers",
+     null,
+     24
+    ],
+    [
+     "Generation",
+     null,
+     7
+    ],
+    [
+     "Output",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "domain": "ai",
+   "model": "flow",
+   "definition": "An AI agent uses a model and surrounding software to take actions toward a goal, often through tools.",
+   "depth": [
+    "Imagine a helper that can choose to consult a calculator or another tool instead of only speaking an answer.",
+    "The system receives a goal, decides on an allowed action, calls a tool, examines the result and may repeat.",
+    "Agent orchestration manages state, tool schemas, permissions, evaluation, limits and stopping conditions. Not every chatbot is an autonomous agent."
+   ],
+   "example": "A coding agent can inspect files, propose edits and run tests within granted permissions.",
+   "failure": "Agents may choose incorrect tools or actions. Permission boundaries, confirmation and testing reduce risk.",
+   "parts": [
+    {
+     "name": "LLM",
+     "id": "llm",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Authentication",
+     "id": "authentication",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What distinguishes a tool-using agent from a text-only chatbot?",
+    "answers": [
+     "It may take actions using permitted tools",
+     "It never makes mistakes",
+     "It replaces all operating systems"
+    ],
+    "correct": 0,
+    "feedback": "An agent can interact with external tools within its configured limits."
+   },
+   "steps": [
+    {
+     "name": "Goal",
+     "note": "A user or workflow supplies a task."
+    },
+    {
+     "name": "Model",
+     "note": "The model selects an allowed next action."
+    },
+    {
+     "name": "Tool call",
+     "note": "The surrounding system invokes a permitted tool."
+    },
+    {
+     "name": "Observation",
+     "note": "The system receives the tool's result."
+    },
+    {
+     "name": "Decision",
+     "note": "The agent continues or stops according to its rules."
+    }
+   ],
+   "path": [
+    {
+     "name": "Goal",
+     "note": "A user or workflow supplies a task."
+    },
+    {
+     "name": "Model",
+     "note": "The model selects an allowed next action."
+    },
+    {
+     "name": "Tool call",
+     "note": "The surrounding system invokes a permitted tool."
+    },
+    {
+     "name": "Observation",
+     "note": "The system receives the tool's result."
+    },
+    {
+     "name": "Decision",
+     "note": "The agent continues or stops according to its rules."
+    }
+   ],
+   "geometry": [
+    [
+     "Goal",
+     null,
+     3
+    ],
+    [
+     "Model",
+     null,
+     24
+    ],
+    [
+     "Tool call",
+     null,
+     7
+    ],
+    [
+     "Observation",
+     null,
+     7
+    ],
+    [
+     "Decision",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cloud-computing",
+   "name": "Cloud computing",
+   "domain": "cloud",
+   "model": "flow",
+   "definition": "Cloud computing provides remotely accessible computing resources that can be provisioned and managed as needed.",
+   "depth": [
+    "Instead of buying a whole extra computer, imagine renting computing power or storage from a provider.",
+    "Data centers contain servers, storage and networks. Providers expose services through interfaces, while customers deploy or use applications.",
+    "Virtualization, containers, distributed storage, networking and resource management underpin many cloud services, with differing responsibility models."
+   ],
+   "example": "A web application can run on a hosting provider rather than on your own laptop.",
+   "failure": "Provider outages, application configuration issues or resource limits can interrupt cloud services.",
+   "parts": [
+    {
+     "name": "Deployment",
+     "id": "deployment",
+     "icon": "▣"
+    },
+    {
+     "name": "Docker",
+     "id": "docker",
+     "icon": "▣"
+    },
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What can cloud computing provide?",
+    "answers": [
+     "Remotely accessible computing resources",
+     "A guaranteed zero-error app",
+     "Unlimited free storage for every user"
+    ],
+    "correct": 0,
+    "feedback": "Cloud services provide resources over networks under specified terms and limits."
+   },
+   "steps": [
+    {
+     "name": "Client",
+     "note": "A user accesses a cloud service."
+    },
+    {
+     "name": "Network",
+     "note": "Requests travel through network infrastructure."
+    },
+    {
+     "name": "Server",
+     "note": "A data-center service performs work."
+    },
+    {
+     "name": "Storage",
+     "note": "Data or application state may be persisted."
+    },
+    {
+     "name": "Response",
+     "note": "Results return to the client."
+    }
+   ],
+   "path": [
+    {
+     "name": "Client",
+     "note": "A user accesses a cloud service."
+    },
+    {
+     "name": "Network",
+     "note": "Requests travel through network infrastructure."
+    },
+    {
+     "name": "Server",
+     "note": "A data-center service performs work."
+    },
+    {
+     "name": "Storage",
+     "note": "Data or application state may be persisted."
+    },
+    {
+     "name": "Response",
+     "note": "Results return to the client."
+    }
+   ],
+   "geometry": [
+    [
+     "Client",
+     null,
+     3
+    ],
+    [
+     "Network",
+     null,
+     7
+    ],
+    [
+     "Server",
+     "backend",
+     15
+    ],
+    [
+     "Storage",
+     null,
+     7
+    ],
+    [
+     "Response",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "operating-systems",
+   "name": "Operating systems",
+   "domain": "hardware",
+   "model": "flow",
+   "definition": "An operating system manages a computer's hardware and provides services to applications.",
+   "depth": [
+    "Think of an operating system as the manager of a computer workshop. It decides which tasks can use the shared tools.",
+    "Applications request resources through OS interfaces. The kernel manages processes, memory, devices and system access.",
+    "The kernel schedules execution, controls virtual memory, coordinates drivers, enforces protection boundaries and manages interfaces for user-space software."
+   ],
+   "example": "Windows or Linux allocates memory to a browser and lets it open files through controlled interfaces.",
+   "failure": "A crashed process may stop one app; a severe kernel or driver failure can disrupt the whole system.",
+   "parts": [
+    {
+     "name": "CPU",
+     "id": "cpu",
+     "icon": "▣"
+    },
+    {
+     "name": "RAM",
+     "id": "ram",
+     "icon": "▣"
+    },
+    {
+     "name": "SSD",
+     "id": "ssd",
+     "icon": "▣"
+    },
+    {
+     "name": "Programming languages",
+     "id": "programming-languages",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Which is a responsibility of an operating system?",
+    "answers": [
+     "Managing hardware resources for programs",
+     "Drawing every image by hand",
+     "Storing electricity chemically"
+    ],
+    "correct": 0,
+    "feedback": "Operating systems manage resources and provide interfaces."
+   },
+   "steps": [
+    {
+     "name": "Application",
+     "note": "An app requests CPU time, memory or files."
+    },
+    {
+     "name": "OS services",
+     "note": "The request crosses the operating system interface."
+    },
+    {
+     "name": "Kernel",
+     "note": "The kernel checks access and coordinates resources."
+    },
+    {
+     "name": "Hardware",
+     "note": "The device or processor performs the operation."
+    },
+    {
+     "name": "Result",
+     "note": "The application receives the result."
+    }
+   ],
+   "path": [
+    {
+     "name": "Application",
+     "note": "An app requests CPU time, memory or files."
+    },
+    {
+     "name": "OS services",
+     "note": "The request crosses the operating system interface."
+    },
+    {
+     "name": "Kernel",
+     "note": "The kernel checks access and coordinates resources."
+    },
+    {
+     "name": "Hardware",
+     "note": "The device or processor performs the operation."
+    },
+    {
+     "name": "Result",
+     "note": "The application receives the result."
+    }
+   ],
+   "geometry": [
+    [
+     "Application",
+     null,
+     3
+    ],
+    [
+     "OS services",
+     null,
+     7
+    ],
+    [
+     "Kernel",
+     null,
+     7
+    ],
+    [
+     "Hardware",
+     null,
+     7
+    ],
+    [
+     "Result",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "iot",
+   "name": "IoT",
+   "domain": "emerging",
+   "model": "flow",
+   "definition": "The Internet of Things connects physical devices that sense, communicate or act on their environment.",
+   "depth": [
+    "A smart temperature sensor can report how hot a room is without someone reading a thermometer each time.",
+    "A sensor collects information, a controller processes it, networking sends it to a service, and software can display results or trigger actions.",
+    "IoT systems combine embedded controllers, sensors, device protocols, security, gateways, edge processing and remote services."
+   ],
+   "example": "A greenhouse system can send temperature readings to a dashboard.",
+   "failure": "Network outages, battery faults or insecure devices can interrupt sensing and communication.",
+   "parts": [
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    },
+    {
+     "name": "API",
+     "id": "api",
+     "icon": "▣"
+    },
+    {
+     "name": "Cloud computing",
+     "id": "cloud-computing",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "What connects an IoT sensor to remote services?",
+    "answers": [
+     "Networking and controller software",
+     "A CPU heat spreader alone",
+     "A spreadsheet formula only"
+    ],
+    "correct": 0,
+    "feedback": "Sensors use controllers and communication systems to exchange information."
+   },
+   "steps": [
+    {
+     "name": "Sensor",
+     "note": "A device measures a physical quantity."
+    },
+    {
+     "name": "Controller",
+     "note": "Embedded software reads and processes the measurement."
+    },
+    {
+     "name": "Network",
+     "note": "The device or gateway transmits data."
+    },
+    {
+     "name": "Cloud service",
+     "note": "A service can collect and analyze readings."
+    },
+    {
+     "name": "Dashboard",
+     "note": "A user sees readings or controls permitted actions."
+    }
+   ],
+   "path": [
+    {
+     "name": "Sensor",
+     "note": "A device measures a physical quantity."
+    },
+    {
+     "name": "Controller",
+     "note": "Embedded software reads and processes the measurement."
+    },
+    {
+     "name": "Network",
+     "note": "The device or gateway transmits data."
+    },
+    {
+     "name": "Cloud service",
+     "note": "A service can collect and analyze readings."
+    },
+    {
+     "name": "Dashboard",
+     "note": "A user sees readings or controls permitted actions."
+    }
+   ],
+   "geometry": [
+    [
+     "Sensor",
+     null,
+     3
+    ],
+    [
+     "Controller",
+     null,
+     7
+    ],
+    [
+     "Network",
+     null,
+     7
+    ],
+    [
+     "Cloud service",
+     null,
+     7
+    ],
+    [
+     "Dashboard",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "blockchain",
+   "name": "Blockchain",
+   "domain": "emerging",
+   "model": "flow",
+   "definition": "A blockchain is a ledger whose records are grouped into linked blocks, with a system for agreeing on accepted history.",
+   "depth": [
+    "Imagine a notebook where each page reflects the previous page and many participants agree on which pages are accepted.",
+    "Blocks contain records and references to earlier blocks. Network participants use the system's agreement rules to accept updates.",
+    "Hash links, validation rules and consensus mechanisms govern accepted transactions and history. Different blockchains make different security, decentralization and performance tradeoffs."
+   ],
+   "example": "Some distributed ledger systems use blockchains to record transactions shared among participants.",
+   "failure": "Bugs, compromised keys or problems in consensus and governance can cause serious errors; a blockchain does not make all data trustworthy.",
+   "parts": [
+    {
+     "name": "Encryption",
+     "id": "encryption",
+     "icon": "▣"
+    },
+    {
+     "name": "Internet",
+     "id": "internet",
+     "icon": "▣"
+    },
+    {
+     "name": "Database",
+     "id": "database",
+     "icon": "▣"
+    }
+   ],
+   "quiz": {
+    "q": "Why are blocks linked to previous records?",
+    "answers": [
+     "To help detect changes in the recorded history",
+     "To run all apps without processors",
+     "To remove every possible security risk"
+    ],
+    "correct": 0,
+    "feedback": "Hash-linked records help reveal changes, but security depends on the wider system."
+   },
+   "steps": [
+    {
+     "name": "Proposed record",
+     "note": "A participant proposes a transaction or record."
+    },
+    {
+     "name": "Validation",
+     "note": "Participants apply the system's validation rules."
+    },
+    {
+     "name": "Block",
+     "note": "Valid records may be grouped in a block."
+    },
+    {
+     "name": "Agreement",
+     "note": "The network applies its consensus rules."
+    },
+    {
+     "name": "Ledger",
+     "note": "An accepted block becomes part of the recorded history."
+    }
+   ],
+   "path": [
+    {
+     "name": "Proposed record",
+     "note": "A participant proposes a transaction or record."
+    },
+    {
+     "name": "Validation",
+     "note": "Participants apply the system's validation rules."
+    },
+    {
+     "name": "Block",
+     "note": "Valid records may be grouped in a block."
+    },
+    {
+     "name": "Agreement",
+     "note": "The network applies its consensus rules."
+    },
+    {
+     "name": "Ledger",
+     "note": "An accepted block becomes part of the recorded history."
+    }
+   ],
+   "geometry": [
+    [
+     "Proposed record",
+     null,
+     3
+    ],
+    [
+     "Validation",
+     null,
+     9
+    ],
+    [
+     "Block",
+     null,
+     7
+    ],
+    [
+     "Agreement",
+     null,
+     7
+    ],
+    [
+     "Ledger",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "semiconductor",
+   "name": "Semiconductor physics",
+   "model": "flow",
+   "definition": "A semiconductor is a material whose ability to conduct can be controlled.",
+   "example": "Silicon inside a processor.",
+   "failure": "Too much leakage wastes energy and creates heat.",
+   "parts": [
+    {
+     "id": "transistor",
+     "name": "Transistor",
+     "icon": "◈"
+    },
+    {
+     "id": "logic-gates",
+     "name": "Logic gates",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Lattice",
+     "note": "Atoms share electrons in a crystal."
+    },
+    {
+     "name": "Carriers",
+     "note": "Energy can free an electron and leave a mobile vacancy called a hole."
+    },
+    {
+     "name": "Doping",
+     "note": "Small amounts of other atoms change the supply of mobile electrons or holes."
+    },
+    {
+     "name": "Field",
+     "note": "An electric field can change local carrier density and control conductivity."
+    }
+   ],
+   "depth": [
+    "Atoms share electrons in a crystal.",
+    "Energy can free an electron and leave a mobile vacancy called a hole. Small amounts of other atoms change the supply of mobile electrons or holes.",
+    "An electric field can change local carrier density and control conductivity."
+   ],
+   "quiz": {
+    "q": "What can control the channel?",
+    "answers": [
+     "A file name",
+     "An electric field"
+    ],
+    "correct": 1,
+    "feedback": "An electric field can change local carrier density and control conductivity."
+   },
+   "path": [
+    {
+     "name": "Lattice",
+     "note": "Atoms share electrons in a crystal."
+    },
+    {
+     "name": "Carriers",
+     "note": "Energy can free an electron and leave a mobile vacancy called a hole."
+    },
+    {
+     "name": "Doping",
+     "note": "Small amounts of other atoms change the supply of mobile electrons or holes."
+    },
+    {
+     "name": "Field",
+     "note": "An electric field can change local carrier density and control conductivity."
+    }
+   ],
+   "geometry": [
+    [
+     "Lattice",
+     null,
+     3
+    ],
+    [
+     "Carriers",
+     null,
+     7
+    ],
+    [
+     "Doping",
+     null,
+     7
+    ],
+    [
+     "Field",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "web",
+   "id": "router",
+   "name": "Router",
+   "model": "flow",
+   "definition": "A router passes packets between networks.",
+   "example": "Home Wi-Fi reaching the internet.",
+   "failure": "Without a matching route or default, the router drops the packet.",
+   "parts": [
+    {
+     "id": "internet",
+     "name": "Internet",
+     "icon": "◈"
+    },
+    {
+     "id": "dns",
+     "name": "DNS",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Packet",
+     "note": "Read the destination IP address."
+    },
+    {
+     "name": "Lookup",
+     "note": "Choose the most specific matching network prefix."
+    },
+    {
+     "name": "Next hop",
+     "note": "Choose the outgoing interface and next destination on the link."
+    },
+    {
+     "name": "Forward",
+     "note": "Send a new link frame carrying the packet toward the next hop."
+    }
+   ],
+   "depth": [
+    "Read the destination IP address.",
+    "Choose the most specific matching network prefix. Choose the outgoing interface and next destination on the link.",
+    "Send a new link frame carrying the packet toward the next hop."
+   ],
+   "quiz": {
+    "q": "Which address guides the route?",
+    "answers": [
+     "Destination IP",
+     "File name"
+    ],
+    "correct": 0,
+    "feedback": "Send a new link frame carrying the packet toward the next hop."
+   },
+   "path": [
+    {
+     "name": "Packet",
+     "note": "Read the destination IP address."
+    },
+    {
+     "name": "Lookup",
+     "note": "Choose the most specific matching network prefix."
+    },
+    {
+     "name": "Next hop",
+     "note": "Choose the outgoing interface and next destination on the link."
+    },
+    {
+     "name": "Forward",
+     "note": "Send a new link frame carrying the packet toward the next hop."
+    }
+   ],
+   "geometry": [
+    [
+     "Packet",
+     null,
+     3
+    ],
+    [
+     "Lookup",
+     null,
+     7
+    ],
+    [
+     "Next hop",
+     null,
+     7
+    ],
+    [
+     "Forward",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "web",
+   "id": "switch",
+   "name": "Network switch",
+   "model": "flow",
+   "definition": "A switch connects devices on a local network.",
+   "example": "Computers connected in a school lab.",
+   "failure": "A disconnected port cannot carry frames.",
+   "parts": [
+    {
+     "id": "router",
+     "name": "Router",
+     "icon": "◈"
+    },
+    {
+     "id": "internet",
+     "name": "Internet",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Frame",
+     "note": "A frame arrives from a connected device."
+    },
+    {
+     "name": "Learn",
+     "note": "Remember the source hardware address and its port."
+    },
+    {
+     "name": "Lookup",
+     "note": "Check the destination address in the forwarding table."
+    },
+    {
+     "name": "Forward",
+     "note": "Send to the known port or flood an unknown unicast within the same network segment."
+    }
+   ],
+   "depth": [
+    "A frame arrives from a connected device.",
+    "Remember the source hardware address and its port. Check the destination address in the forwarding table.",
+    "Send to the known port or flood an unknown unicast within the same network segment."
+   ],
+   "quiz": {
+    "q": "What does the switch learn?",
+    "answers": [
+     "Source addresses and ports",
+     "Website passwords"
+    ],
+    "correct": 0,
+    "feedback": "Send to the known port or flood an unknown unicast within the same network segment."
+   },
+   "path": [
+    {
+     "name": "Frame",
+     "note": "A frame arrives from a connected device."
+    },
+    {
+     "name": "Learn",
+     "note": "Remember the source hardware address and its port."
+    },
+    {
+     "name": "Lookup",
+     "note": "Check the destination address in the forwarding table."
+    },
+    {
+     "name": "Forward",
+     "note": "Send to the known port or flood an unknown unicast within the same network segment."
+    }
+   ],
+   "geometry": [
+    [
+     "Frame",
+     null,
+     3
+    ],
+    [
+     "Learn",
+     null,
+     7
+    ],
+    [
+     "Lookup",
+     null,
+     7
+    ],
+    [
+     "Forward",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "web",
+   "id": "tcp",
+   "name": "TCP",
+   "model": "flow",
+   "definition": "TCP delivers an ordered stream of bytes between applications.",
+   "example": "Loading a page over HTTP/1.1.",
+   "failure": "Lost data may need retransmission.",
+   "parts": [
+    {
+     "id": "internet",
+     "name": "Internet",
+     "icon": "◈"
+    },
+    {
+     "id": "router",
+     "name": "Router",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "SYN",
+     "note": "The client proposes opening a connection."
+    },
+    {
+     "name": "SYN + ACK",
+     "note": "The server acknowledges and sends its own starting sequence number."
+    },
+    {
+     "name": "ACK",
+     "note": "The client acknowledges the server."
+    },
+    {
+     "name": "Data",
+     "note": "Sequence numbers and acknowledgements let TCP reorder bytes and recover losses."
+    }
+   ],
+   "depth": [
+    "The client proposes opening a connection.",
+    "The server acknowledges and sends its own starting sequence number. The client acknowledges the server.",
+    "Sequence numbers and acknowledgements let TCP reorder bytes and recover losses."
+   ],
+   "quiz": {
+    "q": "What supports ordered delivery?",
+    "answers": [
+     "Screen brightness",
+     "Sequence numbers"
+    ],
+    "correct": 1,
+    "feedback": "Sequence numbers and acknowledgements let TCP reorder bytes and recover losses."
+   },
+   "path": [
+    {
+     "name": "SYN",
+     "note": "The client proposes opening a connection."
+    },
+    {
+     "name": "SYN + ACK",
+     "note": "The server acknowledges and sends its own starting sequence number."
+    },
+    {
+     "name": "ACK",
+     "note": "The client acknowledges the server."
+    },
+    {
+     "name": "Data",
+     "note": "Sequence numbers and acknowledgements let TCP reorder bytes and recover losses."
+    }
+   ],
+   "geometry": [
+    [
+     "SYN",
+     null,
+     3
+    ],
+    [
+     "SYN + ACK",
+     null,
+     7
+    ],
+    [
+     "ACK",
+     null,
+     7
+    ],
+    [
+     "Data",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "web",
+   "id": "website",
+   "name": "Website",
+   "model": "flow",
+   "definition": "A browser combines resources into a page you can interact with.",
+   "example": "Opening a school website over HTTPS.",
+   "failure": "A missing style sheet may leave a page unstyled.",
+   "parts": [
+    {
+     "id": "dns",
+     "name": "DNS",
+     "icon": "◈"
+    },
+    {
+     "id": "tcp",
+     "name": "TCP",
+     "icon": "◈"
+    },
+    {
+     "id": "frontend",
+     "name": "Frontend",
+     "icon": "◈"
+    },
+    {
+     "id": "api",
+     "name": "API",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "URL",
+     "note": "Read the site name and requested path."
+    },
+    {
+     "name": "DNS",
+     "note": "Find an address, possibly from a cache."
+    },
+    {
+     "name": "Connection",
+     "note": "In this example establish TCP and then TLS. HTTP/3 uses QUIC instead."
+    },
+    {
+     "name": "Request",
+     "note": "Ask for the page and fetch the files it references."
+    },
+    {
+     "name": "Render",
+     "note": "The browser parses HTML and styles, calculates layout and paints pixels."
+    }
+   ],
+   "depth": [
+    "Read the site name and requested path.",
+    "Find an address, possibly from a cache. In this example establish TCP and then TLS. HTTP/3 uses QUIC instead.",
+    "The browser parses HTML and styles, calculates layout and paints pixels."
+   ],
+   "quiz": {
+    "q": "What turns markup into visible pixels?",
+    "answers": [
+     "DNS alone",
+     "Browser rendering"
+    ],
+    "correct": 1,
+    "feedback": "The browser parses HTML and styles, calculates layout and paints pixels."
+   },
+   "path": [
+    {
+     "name": "URL",
+     "note": "Read the site name and requested path."
+    },
+    {
+     "name": "DNS",
+     "note": "Find an address, possibly from a cache."
+    },
+    {
+     "name": "Connection",
+     "note": "In this example establish TCP and then TLS. HTTP/3 uses QUIC instead."
+    },
+    {
+     "name": "Request",
+     "note": "Ask for the page and fetch the files it references."
+    },
+    {
+     "name": "Render",
+     "note": "The browser parses HTML and styles, calculates layout and paints pixels."
+    }
+   ],
+   "geometry": [
+    [
+     "URL",
+     null,
+     3
+    ],
+    [
+     "DNS",
+     null,
+     7
+    ],
+    [
+     "Connection",
+     null,
+     7
+    ],
+    [
+     "Request",
+     null,
+     7
+    ],
+    [
+     "Render",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "web",
+   "id": "firewall",
+   "name": "Firewall",
+   "model": "flow",
+   "definition": "A firewall checks traffic against rules.",
+   "example": "An isolated lab permits web traffic and blocks another port.",
+   "failure": "An overly strict rule can block expected traffic.",
+   "parts": [
+    {
+     "id": "tcp",
+     "name": "TCP",
+     "icon": "◈"
+    },
+    {
+     "id": "authentication",
+     "name": "Authentication",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Packet",
+     "note": "An imaginary packet arrives at the boundary."
+    },
+    {
+     "name": "Rule",
+     "note": "Compare its destination port with the allowed service."
+    },
+    {
+     "name": "Decision",
+     "note": "This example allows only TCP destination port 443."
+    },
+    {
+     "name": "Result",
+     "note": "The simulation forwards or drops the packet locally. No traffic leaves this lab."
+    }
+   ],
+   "depth": [
+    "An imaginary packet arrives at the boundary.",
+    "Compare its destination port with the allowed service. This example allows only TCP destination port 443.",
+    "The simulation forwards or drops the packet locally. No traffic leaves this lab."
+   ],
+   "quiz": {
+    "q": "What controls this decision?",
+    "answers": [
+     "A configured rule",
+     "The screen size"
+    ],
+    "correct": 0,
+    "feedback": "The simulation forwards or drops the packet locally. No traffic leaves this lab."
+   },
+   "path": [
+    {
+     "name": "Packet",
+     "note": "An imaginary packet arrives at the boundary."
+    },
+    {
+     "name": "Rule",
+     "note": "Compare its destination port with the allowed service."
+    },
+    {
+     "name": "Decision",
+     "note": "This example allows only TCP destination port 443."
+    },
+    {
+     "name": "Result",
+     "note": "The simulation forwards or drops the packet locally. No traffic leaves this lab."
+    }
+   ],
+   "geometry": [
+    [
+     "Packet",
+     null,
+     3
+    ],
+    [
+     "Rule",
+     null,
+     7
+    ],
+    [
+     "Decision",
+     null,
+     7
+    ],
+    [
+     "Result",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "scheduling",
+   "name": "Scheduling",
+   "model": "flow",
+   "definition": "The operating system shares processor time between runnable tasks.",
+   "example": "A browser and editor share one core.",
+   "failure": "A long wait can make an application feel frozen.",
+   "parts": [
+    {
+     "id": "cpu",
+     "name": "CPU",
+     "icon": "◈"
+    },
+    {
+     "id": "operating-systems",
+     "name": "Operating systems",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ready queue",
+     "note": "Tasks A and B are waiting for one core."
+    },
+    {
+     "name": "Run A",
+     "note": "The scheduler selects A for a time slice."
+    },
+    {
+     "name": "Switch",
+     "note": "Save A’s execution state after the slice and restore B’s state."
+    },
+    {
+     "name": "Run B",
+     "note": "B now runs. In round-robin scheduling A waits for another turn."
+    }
+   ],
+   "depth": [
+    "Tasks A and B are waiting for one core.",
+    "The scheduler selects A for a time slice. Save A’s execution state after the slice and restore B’s state.",
+    "B now runs. In round-robin scheduling A waits for another turn."
+   ],
+   "quiz": {
+    "q": "What is shared?",
+    "answers": [
+     "Processor time",
+     "File names"
+    ],
+    "correct": 0,
+    "feedback": "B now runs. In round-robin scheduling A waits for another turn."
+   },
+   "path": [
+    {
+     "name": "Ready queue",
+     "note": "Tasks A and B are waiting for one core."
+    },
+    {
+     "name": "Run A",
+     "note": "The scheduler selects A for a time slice."
+    },
+    {
+     "name": "Switch",
+     "note": "Save A’s execution state after the slice and restore B’s state."
+    },
+    {
+     "name": "Run B",
+     "note": "B now runs. In round-robin scheduling A waits for another turn."
+    }
+   ],
+   "geometry": [
+    [
+     "Ready queue",
+     null,
+     3
+    ],
+    [
+     "Run A",
+     null,
+     7
+    ],
+    [
+     "Switch",
+     null,
+     7
+    ],
+    [
+     "Run B",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "virtual-memory",
+   "name": "Virtual memory",
+   "model": "flow",
+   "definition": "Programs use virtual addresses that the system maps to memory.",
+   "example": "Two apps can use the same virtual address for different data.",
+   "failure": "A forbidden memory access can terminate the process.",
+   "parts": [
+    {
+     "id": "ram",
+     "name": "RAM",
+     "icon": "◈"
+    },
+    {
+     "id": "operating-systems",
+     "name": "Operating systems",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Address",
+     "note": "An application references a virtual address."
+    },
+    {
+     "name": "Translate",
+     "note": "Hardware checks cached translations or consults page tables."
+    },
+    {
+     "name": "Page fault",
+     "note": "If a valid page is absent, the kernel may allocate a frame or fetch stored data."
+    },
+    {
+     "name": "Retry",
+     "note": "Update the mapping and retry the instruction. A resident access can skip the fault."
+    }
+   ],
+   "depth": [
+    "An application references a virtual address.",
+    "Hardware checks cached translations or consults page tables. If a valid page is absent, the kernel may allocate a frame or fetch stored data.",
+    "Update the mapping and retry the instruction. A resident access can skip the fault."
+   ],
+   "quiz": {
+    "q": "Does every access need disk?",
+    "answers": [
+     "No",
+     "Yes"
+    ],
+    "correct": 0,
+    "feedback": "Update the mapping and retry the instruction. A resident access can skip the fault."
+   },
+   "path": [
+    {
+     "name": "Address",
+     "note": "An application references a virtual address."
+    },
+    {
+     "name": "Translate",
+     "note": "Hardware checks cached translations or consults page tables."
+    },
+    {
+     "name": "Page fault",
+     "note": "If a valid page is absent, the kernel may allocate a frame or fetch stored data."
+    },
+    {
+     "name": "Retry",
+     "note": "Update the mapping and retry the instruction. A resident access can skip the fault."
+    }
+   ],
+   "geometry": [
+    [
+     "Address",
+     null,
+     3
+    ],
+    [
+     "Translate",
+     null,
+     7
+    ],
+    [
+     "Page fault",
+     null,
+     7
+    ],
+    [
+     "Retry",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "memory-management",
+   "name": "Memory management",
+   "model": "flow",
+   "definition": "The system tracks which memory is available and who may use it.",
+   "example": "Opening a new document.",
+   "failure": "An allocation can fail when resources run out.",
+   "parts": [
+    {
+     "id": "virtual-memory",
+     "name": "Virtual memory",
+     "icon": "◈"
+    },
+    {
+     "id": "ram",
+     "name": "RAM",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Request",
+     "note": "The application asks its allocator for space."
+    },
+    {
+     "name": "Reserve",
+     "note": "The allocator reuses space or requests a virtual region from the OS."
+    },
+    {
+     "name": "Touch",
+     "note": "On first use the OS may map physical memory."
+    },
+    {
+     "name": "Free",
+     "note": "Released space can be reused. It may stay in the allocator for later requests."
+    }
+   ],
+   "depth": [
+    "The application asks its allocator for space.",
+    "The allocator reuses space or requests a virtual region from the OS. On first use the OS may map physical memory.",
+    "Released space can be reused. It may stay in the allocator for later requests."
+   ],
+   "quiz": {
+    "q": "Can freed space be reused?",
+    "answers": [
+     "Never",
+     "Yes"
+    ],
+    "correct": 1,
+    "feedback": "Released space can be reused. It may stay in the allocator for later requests."
+   },
+   "path": [
+    {
+     "name": "Request",
+     "note": "The application asks its allocator for space."
+    },
+    {
+     "name": "Reserve",
+     "note": "The allocator reuses space or requests a virtual region from the OS."
+    },
+    {
+     "name": "Touch",
+     "note": "On first use the OS may map physical memory."
+    },
+    {
+     "name": "Free",
+     "note": "Released space can be reused. It may stay in the allocator for later requests."
+    }
+   ],
+   "geometry": [
+    [
+     "Request",
+     null,
+     3
+    ],
+    [
+     "Reserve",
+     null,
+     7
+    ],
+    [
+     "Touch",
+     null,
+     7
+    ],
+    [
+     "Free",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "file-systems",
+   "name": "File systems",
+   "model": "flow",
+   "definition": "A file system connects names and folders to stored data.",
+   "example": "Opening a saved photo.",
+   "failure": "A missing path can cause an open request to fail.",
+   "parts": [
+    {
+     "id": "ssd",
+     "name": "SSD",
+     "icon": "◈"
+    },
+    {
+     "id": "operating-systems",
+     "name": "Operating systems",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Path",
+     "note": "An application asks the operating system to open a named file."
+    },
+    {
+     "name": "Lookup",
+     "note": "The file system follows folders and resolves the file’s metadata."
+    },
+    {
+     "name": "Read",
+     "note": "Check permissions and use cached data or request blocks from storage."
+    },
+    {
+     "name": "Return",
+     "note": "The kernel supplies bytes to the application, which decodes the photo."
+    }
+   ],
+   "depth": [
+    "An application asks the operating system to open a named file.",
+    "The file system follows folders and resolves the file’s metadata. Check permissions and use cached data or request blocks from storage.",
+    "The kernel supplies bytes to the application, which decodes the photo."
+   ],
+   "quiz": {
+    "q": "Who decodes the photo in this example?",
+    "answers": [
+     "The application",
+     "The folder name"
+    ],
+    "correct": 0,
+    "feedback": "The kernel supplies bytes to the application, which decodes the photo."
+   },
+   "path": [
+    {
+     "name": "Path",
+     "note": "An application asks the operating system to open a named file."
+    },
+    {
+     "name": "Lookup",
+     "note": "The file system follows folders and resolves the file’s metadata."
+    },
+    {
+     "name": "Read",
+     "note": "Check permissions and use cached data or request blocks from storage."
+    },
+    {
+     "name": "Return",
+     "note": "The kernel supplies bytes to the application, which decodes the photo."
+    }
+   ],
+   "geometry": [
+    [
+     "Path",
+     null,
+     3
+    ],
+    [
+     "Lookup",
+     null,
+     7
+    ],
+    [
+     "Read",
+     null,
+     7
+    ],
+    [
+     "Return",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "hardware",
+   "id": "system-calls",
+   "name": "System calls",
+   "model": "flow",
+   "definition": "A system call is a controlled request from a program to the operating system kernel.",
+   "example": "Reading from an open file.",
+   "failure": "Access checks can reject the request.",
+   "parts": [
+    {
+     "id": "file-systems",
+     "name": "File systems",
+     "icon": "◈"
+    },
+    {
+     "id": "operating-systems",
+     "name": "Operating systems",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "User space",
+     "note": "An application requests bytes through a library."
+    },
+    {
+     "name": "Enter kernel",
+     "note": "A system call transfers control to privileged kernel code."
+    },
+    {
+     "name": "Check",
+     "note": "The kernel checks the handle and destination buffer."
+    },
+    {
+     "name": "Return",
+     "note": "The application resumes in user space with a result or error."
+    }
+   ],
+   "depth": [
+    "An application requests bytes through a library.",
+    "A system call transfers control to privileged kernel code. The kernel checks the handle and destination buffer.",
+    "The application resumes in user space with a result or error."
+   ],
+   "quiz": {
+    "q": "Who checks the request?",
+    "answers": [
+     "Kernel",
+     "Monitor"
+    ],
+    "correct": 0,
+    "feedback": "The application resumes in user space with a result or error."
+   },
+   "path": [
+    {
+     "name": "User space",
+     "note": "An application requests bytes through a library."
+    },
+    {
+     "name": "Enter kernel",
+     "note": "A system call transfers control to privileged kernel code."
+    },
+    {
+     "name": "Check",
+     "note": "The kernel checks the handle and destination buffer."
+    },
+    {
+     "name": "Return",
+     "note": "The application resumes in user space with a result or error."
+    }
+   ],
+   "geometry": [
+    [
+     "User space",
+     null,
+     3
+    ],
+    [
+     "Enter kernel",
+     null,
+     7
+    ],
+    [
+     "Check",
+     null,
+     7
+    ],
+    [
+     "Return",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "software",
+   "id": "interpreter",
+   "name": "Interpreter",
+   "model": "flow",
+   "definition": "An interpreter runs operations described by a program.",
+   "example": "A Python implementation executing bytecode.",
+   "failure": "An invalid operation may interrupt execution.",
+   "parts": [
+    {
+     "id": "compiler",
+     "name": "Compiler",
+     "icon": "◈"
+    },
+    {
+     "id": "python",
+     "name": "Python",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Source",
+     "note": "Read and parse the program."
+    },
+    {
+     "name": "Bytecode",
+     "note": "In this example the runtime first creates simpler instructions."
+    },
+    {
+     "name": "Dispatch",
+     "note": "Read an instruction and select its implementation."
+    },
+    {
+     "name": "Execute",
+     "note": "Perform the operation and continue. Some implementations also compile hot paths."
+    }
+   ],
+   "depth": [
+    "Read and parse the program.",
+    "In this example the runtime first creates simpler instructions. Read an instruction and select its implementation.",
+    "Perform the operation and continue. Some implementations also compile hot paths."
+   ],
+   "quiz": {
+    "q": "Must an interpreter always run raw text line by line?",
+    "answers": [
+     "Yes",
+     "No"
+    ],
+    "correct": 1,
+    "feedback": "Perform the operation and continue. Some implementations also compile hot paths."
+   },
+   "path": [
+    {
+     "name": "Source",
+     "note": "Read and parse the program."
+    },
+    {
+     "name": "Bytecode",
+     "note": "In this example the runtime first creates simpler instructions."
+    },
+    {
+     "name": "Dispatch",
+     "note": "Read an instruction and select its implementation."
+    },
+    {
+     "name": "Execute",
+     "note": "Perform the operation and continue. Some implementations also compile hot paths."
+    }
+   ],
+   "geometry": [
+    [
+     "Source",
+     null,
+     20
+    ],
+    [
+     "Bytecode",
+     null,
+     7
+    ],
+    [
+     "Dispatch",
+     null,
+     7
+    ],
+    [
+     "Execute",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "ai",
+   "id": "transformer",
+   "name": "Transformer",
+   "model": "flow",
+   "definition": "A transformer uses attention to combine information from different tokens.",
+   "example": "A language model using earlier words to predict a continuation.",
+   "failure": "Missing context can make a reference ambiguous.",
+   "parts": [
+    {
+     "id": "embeddings",
+     "name": "Embeddings",
+     "icon": "◈"
+    },
+    {
+     "id": "llm",
+     "name": "LLM",
+     "icon": "◈"
+    },
+    {
+     "id": "neural-network",
+     "name": "Neural network",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tokens",
+     "note": "Represent input pieces with vectors and position information."
+    },
+    {
+     "name": "Scores",
+     "note": "Compare a query with keys. A causal mask prevents reading future tokens."
+    },
+    {
+     "name": "Attention",
+     "note": "Normalize allowed scores into weights and combine value vectors."
+    },
+    {
+     "name": "Layers",
+     "note": "Mix the result with the residual path and apply a feed-forward network. Repeat across layers."
+    },
+    {
+     "name": "Prediction",
+     "note": "A language model maps the final state to scores for the next token."
+    }
+   ],
+   "depth": [
+    "Represent input pieces with vectors and position information.",
+    "Compare a query with keys. A causal mask prevents reading future tokens. Normalize allowed scores into weights and combine value vectors.",
+    "A language model maps the final state to scores for the next token."
+   ],
+   "quiz": {
+    "q": "What does attention combine?",
+    "answers": [
+     "Disk partitions",
+     "Weighted values"
+    ],
+    "correct": 1,
+    "feedback": "A language model maps the final state to scores for the next token."
+   },
+   "path": [
+    {
+     "name": "Tokens",
+     "note": "Represent input pieces with vectors and position information."
+    },
+    {
+     "name": "Scores",
+     "note": "Compare a query with keys. A causal mask prevents reading future tokens."
+    },
+    {
+     "name": "Attention",
+     "note": "Normalize allowed scores into weights and combine value vectors."
+    },
+    {
+     "name": "Layers",
+     "note": "Mix the result with the residual path and apply a feed-forward network. Repeat across layers."
+    },
+    {
+     "name": "Prediction",
+     "note": "A language model maps the final state to scores for the next token."
+    }
+   ],
+   "geometry": [
+    [
+     "Tokens",
+     null,
+     3
+    ],
+    [
+     "Scores",
+     null,
+     7
+    ],
+    [
+     "Attention",
+     null,
+     7
+    ],
+    [
+     "Layers",
+     null,
+     7
+    ],
+    [
+     "Prediction",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "ai",
+   "id": "training",
+   "name": "Training",
+   "model": "flow",
+   "definition": "Use gradients to adjust weights and bias. Repeat on training examples.",
+   "example": "Inspect the numbers in the small model below.",
+   "failure": "Unrepresentative inputs can produce misleading outputs.",
+   "parts": [
+    {
+     "id": "neural-network",
+     "name": "Neural network",
+     "icon": "◈"
+    },
+    {
+     "id": "transformer",
+     "name": "Transformer",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Example",
+     "note": "Supply an input and target."
+    },
+    {
+     "name": "Prediction",
+     "note": "Compute a prediction using current parameters."
+    },
+    {
+     "name": "Loss",
+     "note": "Measure the error."
+    },
+    {
+     "name": "Update",
+     "note": "Use gradients to adjust weights and bias. Repeat on training examples."
+    }
+   ],
+   "depth": [
+    "Supply an input and target.",
+    "Compute a prediction using current parameters. Measure the error.",
+    "Use gradients to adjust weights and bias. Repeat on training examples."
+   ],
+   "quiz": {
+    "q": "Which is part of this example?",
+    "answers": [
+     "Example",
+     "Disk formatting"
+    ],
+    "correct": 0,
+    "feedback": "Use gradients to adjust weights and bias. Repeat on training examples."
+   },
+   "path": [
+    {
+     "name": "Example",
+     "note": "Supply an input and target."
+    },
+    {
+     "name": "Prediction",
+     "note": "Compute a prediction using current parameters."
+    },
+    {
+     "name": "Loss",
+     "note": "Measure the error."
+    },
+    {
+     "name": "Update",
+     "note": "Use gradients to adjust weights and bias. Repeat on training examples."
+    }
+   ],
+   "geometry": [
+    [
+     "Example",
+     null,
+     3
+    ],
+    [
+     "Prediction",
+     null,
+     7
+    ],
+    [
+     "Loss",
+     null,
+     7
+    ],
+    [
+     "Update",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "ai",
+   "id": "inference",
+   "name": "Inference",
+   "model": "flow",
+   "definition": "Use the prediction without updating parameters.",
+   "example": "Inspect the numbers in the small model below.",
+   "failure": "Unrepresentative inputs can produce misleading outputs.",
+   "parts": [
+    {
+     "id": "neural-network",
+     "name": "Neural network",
+     "icon": "◈"
+    },
+    {
+     "id": "transformer",
+     "name": "Transformer",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Input",
+     "note": "Provide a new example input."
+    },
+    {
+     "name": "Parameters",
+     "note": "Read the learned weight and bias."
+    },
+    {
+     "name": "Predict",
+     "note": "Multiply by the weight and add the bias."
+    },
+    {
+     "name": "Output",
+     "note": "Use the prediction without updating parameters."
+    }
+   ],
+   "depth": [
+    "Provide a new example input.",
+    "Read the learned weight and bias. Multiply by the weight and add the bias.",
+    "Use the prediction without updating parameters."
+   ],
+   "quiz": {
+    "q": "Which is part of this example?",
+    "answers": [
+     "Disk formatting",
+     "Input"
+    ],
+    "correct": 1,
+    "feedback": "Use the prediction without updating parameters."
+   },
+   "path": [
+    {
+     "name": "Input",
+     "note": "Provide a new example input."
+    },
+    {
+     "name": "Parameters",
+     "note": "Read the learned weight and bias."
+    },
+    {
+     "name": "Predict",
+     "note": "Multiply by the weight and add the bias."
+    },
+    {
+     "name": "Output",
+     "note": "Use the prediction without updating parameters."
+    }
+   ],
+   "geometry": [
+    [
+     "Input",
+     null,
+     3
+    ],
+    [
+     "Parameters",
+     null,
+     7
+    ],
+    [
+     "Predict",
+     null,
+     7
+    ],
+    [
+     "Output",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "ai",
+   "id": "backpropagation",
+   "name": "Backpropagation",
+   "model": "flow",
+   "definition": "The resulting gradients tell an optimizer how parameters affect the loss.",
+   "example": "Inspect the numbers in the small model below.",
+   "failure": "Unrepresentative inputs can produce misleading outputs.",
+   "parts": [
+    {
+     "id": "neural-network",
+     "name": "Neural network",
+     "icon": "◈"
+    },
+    {
+     "id": "transformer",
+     "name": "Transformer",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Forward",
+     "note": "Compute a prediction and loss."
+    },
+    {
+     "name": "Derivative",
+     "note": "Compute the slope of the loss with respect to the prediction."
+    },
+    {
+     "name": "Chain rule",
+     "note": "Propagate derivatives through the operations in reverse."
+    },
+    {
+     "name": "Gradient",
+     "note": "The resulting gradients tell an optimizer how parameters affect the loss."
+    }
+   ],
+   "depth": [
+    "Compute a prediction and loss.",
+    "Compute the slope of the loss with respect to the prediction. Propagate derivatives through the operations in reverse.",
+    "The resulting gradients tell an optimizer how parameters affect the loss."
+   ],
+   "quiz": {
+    "q": "Which is part of this example?",
+    "answers": [
+     "Disk formatting",
+     "Forward"
+    ],
+    "correct": 1,
+    "feedback": "The resulting gradients tell an optimizer how parameters affect the loss."
+   },
+   "path": [
+    {
+     "name": "Forward",
+     "note": "Compute a prediction and loss."
+    },
+    {
+     "name": "Derivative",
+     "note": "Compute the slope of the loss with respect to the prediction."
+    },
+    {
+     "name": "Chain rule",
+     "note": "Propagate derivatives through the operations in reverse."
+    },
+    {
+     "name": "Gradient",
+     "note": "The resulting gradients tell an optimizer how parameters affect the loss."
+    }
+   ],
+   "geometry": [
+    [
+     "Forward",
+     null,
+     3
+    ],
+    [
+     "Derivative",
+     null,
+     7
+    ],
+    [
+     "Chain rule",
+     null,
+     7
+    ],
+    [
+     "Gradient",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "domain": "ai",
+   "id": "attention",
+   "name": "Attention",
+   "model": "flow",
+   "definition": "Combine value vectors using those weights.",
+   "example": "Inspect the numbers in the small model below.",
+   "failure": "Unrepresentative inputs can produce misleading outputs.",
+   "parts": [
+    {
+     "id": "neural-network",
+     "name": "Neural network",
+     "icon": "◈"
+    },
+    {
+     "id": "transformer",
+     "name": "Transformer",
+     "icon": "◈"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Query",
+     "note": "Choose the token whose context we need."
+    },
+    {
+     "name": "Keys",
+     "note": "Compare its query with the permitted keys."
+    },
+    {
+     "name": "Weights",
+     "note": "Softmax converts scores into weights that sum to one."
+    },
+    {
+     "name": "Values",
+     "note": "Combine value vectors using those weights."
+    }
+   ],
+   "depth": [
+    "Choose the token whose context we need.",
+    "Compare its query with the permitted keys. Softmax converts scores into weights that sum to one.",
+    "Combine value vectors using those weights."
+   ],
+   "quiz": {
+    "q": "Which is part of this example?",
+    "answers": [
+     "Disk formatting",
+     "Query"
+    ],
+    "correct": 1,
+    "feedback": "Combine value vectors using those weights."
+   },
+   "path": [
+    {
+     "name": "Query",
+     "note": "Choose the token whose context we need."
+    },
+    {
+     "name": "Keys",
+     "note": "Compare its query with the permitted keys."
+    },
+    {
+     "name": "Weights",
+     "note": "Softmax converts scores into weights that sum to one."
+    },
+    {
+     "name": "Values",
+     "note": "Combine value vectors using those weights."
+    }
+   ],
+   "geometry": [
+    [
+     "Query",
+     null,
+     3
+    ],
+    [
+     "Keys",
+     null,
+     7
+    ],
+    [
+     "Weights",
+     null,
+     7
+    ],
+    [
+     "Values",
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

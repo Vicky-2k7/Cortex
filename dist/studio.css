@@ -1,0 +1,49 @@
+#studio{--accent:#73e5dc;min-width:0;margin:12px 0 18px;border:1px solid #29475a;border-radius:12px;background:#091724;color:#e1edf3;overflow:hidden}
+#studio[data-area=ai]{--accent:#d3afff}#studio[data-area=data]{--accent:#f2cc81}#studio[data-area=software]{--accent:#9ac8ff}
+#studio .rail{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:10px 0}
+#studio>.rail{margin:0;background:#101f30;padding:6px;display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #29475a}
+#studio button,#studio select,#studio input{font:inherit;font-size:14px;line-height:1.4;min-width:0;max-width:100%;padding:9px 12px;border-radius:6px;border:1px solid #304b60;color:#d5e6ef;background:#102232;text-align:left;overflow-wrap:anywhere}
+#studio>.rail button{text-align:center;border-color:transparent}
+#studio button:hover,#studio summary:hover{color:white;border-color:var(--accent)}
+#studio button:disabled{opacity:.45}
+#studio button[aria-pressed=true],#studio button[aria-current=step]{background:color-mix(in srgb,var(--accent) 12%,#0c1c2b);color:var(--accent);border-color:var(--accent)}
+#studio small,#studio a{color:var(--accent);font:12px/1.6 monospace;letter-spacing:.04em;margin-right:14px}
+#studio h3{font-size:19px;line-height:1.35;margin:9px 0 14px}
+#studio p,#studio summary,#studio label{font:15px/1.6 system-ui;color:#cbdde9;margin:8px 0}
+#studio summary{cursor:pointer;color:var(--accent)}
+#studio details button{display:block;margin:5px 0;width:100%}
+#studio .studio-body{padding:14px 18px;overflow-wrap:anywhere}
+.trace-panel{display:grid;grid-template-columns:minmax(140px,24%) minmax(0,1fr);gap:18px}
+.trace-line{display:flex;flex-direction:column;gap:5px;position:relative;overflow:auto;max-height:295px;scrollbar-width:thin;scrollbar-color:#34566c transparent}
+#studio .trace-line button{flex:none;border-width:0 0 0 2px;border-radius:0}
+#studio .trace-info{min-width:0;background:linear-gradient(110deg,#102436,#0b1c2a);padding:14px;border-radius:8px}
+#studio pre{max-height:205px;overflow:auto;line-height:1.5;color:#a8f0c1;padding:10px;background:#050e16}
+#studio .io,#studio .platforms{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+#studio .io span,#studio .platforms>div{padding:9px 12px;background:#071320;border-left:2px solid #eac270;font-size:14px;line-height:1.5}
+#studio .io span+span{border-color:#72e5a8}
+#studio .platforms{grid-template-columns:repeat(3,1fr)}
+#studio input{width:100%;margin-top:10px}
+#studio .branches{border-top:1px solid #385265;padding-top:10px}
+#studio .branches button{position:relative;border-color:var(--accent)}
+#studio .branches button:before{content:'';position:absolute;top:-11px;height:10px;left:50%;border-left:1px solid #385265}
+.lab.flat .scene-frame,.lab.flat .lenses,.lab.flat .scene-tools,.lab.flat .switches{display:none}
+#modelToggle{margin:6px 0 12px}
+@media(max-width:700px){.trace-panel,#studio .platforms,#studio .io{grid-template-columns:1fr}.trace-line{flex-direction:row}.trace-panel{gap:10px}#studio>.rail{grid-template-columns:1fr 1fr}#studio .studio-body{padding:10px}#studio .trace-info{padding:10px}#studio button{min-height:43px}}
+#studio .neuron{display:flex;align-items:stretch;gap:18px;flex-wrap:wrap}
+#studio .neuron button{flex:1;position:relative;min-width:115px;border-color:var(--accent)}
+#studio .neuron button+button:before{content:'→';position:absolute;left:-17px;color:var(--accent)}
+#studio .rail label{flex:1;min-width:125px}
+#studio input[type=range]{padding:0;accent-color:var(--accent);display:block}
+#studio .errors{display:flex;align-items:end;gap:4px;height:70px;border-bottom:1px solid #476179;background:repeating-linear-gradient(#14283b 0 1px,transparent 1px 17px);margin:10px 0}
+#studio .errors span{background:var(--accent);flex:1;max-width:32px}
+#studio output{font:14px/1.5 monospace;color:#92f6cb}
+#studio [hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){.trace-info>h3{animation:stageIn .22s ease-out}@keyframes stageIn{from{opacity:.2;transform:translateY(4px)}}}
+#tracks{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+#tracks button{color:#c4d9e4;background:#0d2030;border:1px solid #284559;border-radius:6px;padding:9px 15px}
+#tracks button[aria-pressed=true]{color:#8cf7e8;border-color:#51bfb6}
+#tracks span{color:#98b4c3;font-size:14px;margin-right:8px}
+#gate .hero{animation-delay:0s;animation-duration:.55s}
+#gate .hero p{margin:8px 0 14px}
+#gate #signal{display:block;line-height:1.5;letter-spacing:1.6px}
+@media(max-height:660px){#gate .hero{margin-top:47vh}}
