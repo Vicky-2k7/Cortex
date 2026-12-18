@@ -60,7 +60,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |WSL|4. Developer tools & command lines|windows, linux, terminal, shell|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Environment variables|4. Developer tools & command lines|gui|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Shell scripting|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Programming languages|5. Programming fundamentals|gui|Short stage||0|flow|Review controls|Expand Source code, Language tool, Runtime, CPU|Guided|Structure passed, interactions pending|
+|Programming languages|5. Programming fundamentals|instructions|Short stage||0|flow|Review controls|Expand Source code, Language tool, Runtime, CPU|Guided|Structure passed, interactions pending|
 |Compiler|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand Source, Parse, Transform|Guided|Structure passed, interactions pending|
 |Interpreter|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Source, Dispatch|Guided|Structure passed, interactions pending|
 |Python|5. Programming fundamentals|programming-languages, interpreter|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
@@ -76,7 +76,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |GitHub|6. Software development ecosystem|git|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Open source|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Unit testing|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Computer networks|7. Networking & internet|package-managers|Short stage||1|flow|Review controls|Expand Sender, Address, Switch|Guided|Structure passed, interactions pending|
+|Computer networks|7. Networking & internet|computer-fundamentals|Short stage||1|flow|Review controls|Expand Sender, Address, Switch|Guided|Structure passed, interactions pending|
 |Network switch|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Frame, Learn, Lookup|Guided|Structure passed, interactions pending|
 |Router|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Packet, Lookup|Guided|Structure passed, interactions pending|
 |Internet|7. Networking & internet|networks|Short stage||0|network|Review controls|Expand Device, Router, Networks, Server, Response|Guided|Structure passed, interactions pending|
@@ -84,7 +84,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |TCP|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand SYN, ACK|Guided|Structure passed, interactions pending|
 |API|7. Networking & internet|internet, programming-languages|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Streaming a video|7. Networking & internet|internet, dns|Short stage||1|flow|Review controls|Expand DNS|Guided|Structure passed, interactions pending|
-|Software architecture|8. Websites & applications|networks|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
+|Software architecture|8. Websites & applications|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Website|8. Websites & applications|dns, internet|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Frontend|8. Websites & applications|software-architecture|Short stage||0|flow|Review controls|Expand User, Browser, API, Render|Guided|Structure passed, interactions pending|
 |Backend|8. Websites & applications|frontend, api|Short stage||0|flow|Review controls|Expand Request, Validation, Logic, Storage, Response|Guided|Structure passed, interactions pending|
@@ -92,7 +92,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Web application|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Mobile apps|8. Websites & applications|software-architecture|Needs editorial review||2|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Desktop applications|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Database|9. Data & databases|software-architecture|Short stage||0|database|Review controls|Expand Query, Engine, Storage / index, Result|Guided|Structure passed, interactions pending|
+|Database|9. Data & databases|files|Short stage||0|database|Review controls|Expand Query, Engine, Storage / index, Result|Guided|Structure passed, interactions pending|
 |SQLite|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |PostgreSQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |MySQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
@@ -100,7 +100,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Redis|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
 |Data engineering|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |Data science|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Virtual machines|10. Cloud & infrastructure|database|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
+|Virtual machines|10. Cloud & infrastructure|operating-systems|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |Cloud computing|10. Cloud & infrastructure|virtual-machines|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Deployment|10. Cloud & infrastructure|virtual-machines|Short stage||0|flow|Review controls|Expand Source code, Build, Test, User|Guided|Structure passed, interactions pending|
 |Docker|10. Cloud & infrastructure|operating-systems|Needs editorial review||0|containers|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
@@ -109,7 +109,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Distributed systems|10. Cloud & infrastructure|virtual-machines|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |DevOps|10. Cloud & infrastructure|virtual-machines|Short stage||2|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
 |Monitoring|10. Cloud & infrastructure|deployment|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Artificial intelligence|11. Artificial intelligence|virtual-machines|Short stage||1|flow|Review controls|Expand Examples, Prediction|Guided|Structure passed, interactions pending|
+|Artificial intelligence|11. Artificial intelligence|computer-fundamentals|Short stage||1|flow|Review controls|Expand Examples, Prediction|Guided|Structure passed, interactions pending|
 |Classical AI|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Structure passed, interactions pending|
 |Machine learning|11. Artificial intelligence|ai|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Supervised learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
@@ -171,7 +171,7 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |AI evaluation|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
 |MLOps|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |AI safety and alignment|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Method, Result|Guided|Structure passed, interactions pending|
-|Generative AI|12. Generative AI|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
+|Generative AI|12. Generative AI|neural-network|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |LLM|12. Generative AI|generative-ai|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Embeddings|12. Generative AI|generative-ai|Short stage||0|vectors|Review controls|Expand Input, Model, Vector space, Similarity|Guided|Structure passed, interactions pending|
 |Attention|12. Generative AI|generative-ai|Short stage||0|flow|Review controls|Expand Query, Keys, Values|Guided|Structure passed, interactions pending|
@@ -206,10 +206,10 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Falcon|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
 |CLIP|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
 |Whisper|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Authentication|13. Cybersecurity|generative-ai|Short stage||0|flow|Review controls|Expand User, Credential, Verify, Session|Guided|Structure passed, interactions pending|
+|Authentication|13. Cybersecurity|networks|Short stage||0|flow|Review controls|Expand User, Credential, Verify, Session|Guided|Structure passed, interactions pending|
 |Encryption|13. Cybersecurity|authentication|Short stage||0|flow|Review controls|Expand Plaintext, Encrypt, Ciphertext, Decrypt|Guided|Structure passed, interactions pending|
 |Firewall|13. Cybersecurity|authentication|Short stage||1|flow|Review controls|Expand Packet, Rule, Decision|Guided|Structure passed, interactions pending|
-|Sensors|14. Connected & emerging technology|authentication|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
+|Sensors|14. Connected & emerging technology|input-output|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Microcontrollers|14. Connected & emerging technology|sensors|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
 |Embedded systems|14. Connected & emerging technology|sensors|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
 |IoT|14. Connected & emerging technology|sensors, microcontrollers|Short stage||0|flow|Review controls|Expand Sensor, Controller, Network, Cloud service, Dashboard|Guided|Structure passed, interactions pending|

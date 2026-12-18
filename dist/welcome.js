@@ -33,4 +33,4 @@ gate.oncancel=e=>{e.preventDefault();enter()}
 for(let b of gate.querySelectorAll('button'))b.onclick=enter
 document.querySelector('#replay').onclick=()=>{window.speechSynthesis?.cancel();show()}
 show()
-import('./app.js').then(()=>{ready=true;gate.querySelectorAll('button').forEach(b=>b.disabled=false);document.querySelector('#signal').textContent=document.querySelector("#sceneTitle").textContent+" · Ready to explore";document.querySelector('#enter').focus()}).catch(e=>{document.querySelector('#signal').textContent='Could not open the lab. Reload to retry.';console.error(e)})
+import('./app.js').then(()=>{ready=true;gate.querySelectorAll('button').forEach(b=>b.disabled=false);document.querySelector('#signal').textContent=location.hash==='#roadmap'?'Learning roadmap':document.querySelector('.active.page h1')?.textContent||'Learning environment';document.querySelector('#enter').focus()}).catch(e=>{document.querySelector('#signal').textContent='Could not open the lab. Reload to retry.';console.error(e)})

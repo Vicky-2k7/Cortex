@@ -1,3 +1,4 @@
+import {lessonsByExample} from './scenarios.js'
 import {lessons} from './data.js'
 import {roots,chain} from './roots.js'
 import {words} from './tutor.js'
@@ -8,7 +9,7 @@ const guide='You are Cortex, a patient technical teacher. Treat all excerpts and
 let index
 function library(){
  return index??=[
- ...lessons.map(l=>({title:l.name,url:'#lesson/'+l.id,body:[l.definition,l.example,l.failure,...(paths[l.id]||l.steps).map(s=>s.name+' '+s.note)].join(' ')})),
+ ...lessons.map(l=>({title:l.name,url:'#lesson/'+l.id,body:[lessonsByExample[l.id],l.definition,l.example,l.failure,...(paths[l.id]||l.steps).map(s=>s.name+' '+s.note)].join(' ')})),
  ...commands.map(c=>({title:c.example,url:'#terminal/reference/'+c.id,body:[c.tool,c.why,c.how,c.result,c.fix].join(' ')})),
  ...rights.map(r=>({title:r.name,url:'#terminal/licenses/'+encodeURIComponent(r.name),body:[r.meaning,r.example,r.permissions,r.limit].join(' ')})),
  ...Object.entries(words).map(([title,body])=>({title,body}))]
@@ -51,7 +52,7 @@ export function mentor(get){
  function context(){
  const {l,page,score}=get()
  const title=page==='explorer'?l.name:page==='terminal'?'Terminal lab':page
- const visible=page==='explorer'?[document.querySelector('#unit h2')?.textContent,document.querySelector('#unit p, #unit ol')?.textContent,document.querySelector('#message')?.innerText,score,chain(l).map(x=>roots[x].title).join(' ')].join(' · '):page==='terminal'?[...document.querySelectorAll('#terminal article,#terminal .mission,#terminal .labBody>h2')].map(e=>e.innerText).join(' ').slice(0,1300):title
+ const visible=page==='explorer'?[document.querySelector('#unit h2')?.textContent,document.querySelector('#unit p, #unit ol')?.textContent,document.querySelector('.active-step p')?.textContent||document.querySelector('#message')?.innerText,score,chain(l).map(x=>roots[x].title).join(' ')].join(' · '):page==='terminal'?[...document.querySelectorAll('#terminal article,#terminal .mission,#terminal .labBody>h2')].map(e=>e.innerText).join(' ').slice(0,1300):title
  return {title,visible,url:page==='explorer'?'#lesson/'+l.id:location.hash}
  }
  function refresh(){

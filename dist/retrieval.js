@@ -34,7 +34,7 @@ export function mount(root,controller){
  const [mode,size,k]=root.querySelectorAll('select'),[file,q]=root.querySelectorAll('input'),doc=root.querySelector('textarea'),out=root.querySelector('output')
  doc.value=sample
  function sync(){const data=compute(doc.value,q.value,+size.value,+k.value,mode.value);root.result=data;out.textContent=data[11];root.report?.()}
- root.oninput=sync;root.querySelector('button').onclick=()=>{sync();controller.seek(0,true);document.querySelector('#sceneFrame').scrollIntoView({block:'center'})}
+ root.oninput=sync;root.querySelector('button').onclick=()=>{sync();controller.seek(0,true);document.querySelector('#sequence').scrollIntoView({block:'center'})}
  file.onchange=async()=>{let f=file.files[0];if(!f)return;if(f.size>12000||!f.name.toLowerCase().endsWith('.txt')){out.textContent='Choose a .txt file up to 12 KB.';return}doc.value=await f.text();mode.selectedIndex=0;sync()}
  sync()
 }

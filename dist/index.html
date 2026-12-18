@@ -3,28 +3,28 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#06121d"><meta name="description" content="Cortex — Transform curiosity into mastery. Explore technology through interactive models and guided experiments.">
-<title>Cortex — Holographic Technology Lab</title>
+<title>Cortex — Technical Learning Environment</title>
 <link rel="stylesheet" href="./styles.css">
-<link rel="stylesheet" href="./upgrade.css"><link rel="icon" href="./cortex.svg"><link rel="stylesheet" href="./lab.css"><link rel="stylesheet" href="./studio.css"></head>
+<link rel="stylesheet" href="./upgrade.css"><link rel="icon" href="./cortex.svg"><link rel="stylesheet" href="./lab.css"><link rel="stylesheet" href="./studio.css"><link rel="stylesheet" href="./journey.css"></head>
 <body>
 <header class="topbar">
   <button class="mobile-menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
-  <a class="brand" href="#explorer" aria-label="Cortex explorer"><img src="./cortex.svg" width="43" height="43" alt=""><div><strong>COR<span>TEX</span></strong><small>Transform curiosity into mastery</small></div></a>
-  <nav class="topnav" aria-label="Primary navigation"><button data-page="explorer" class="active">Explorer</button><button data-page="universe">Universe</button><button data-page="catalogue">Library</button><button data-page="terminal">Terminal</button><button data-page="progress">Progress</button></nav>
+  <a class="brand" href="#roadmap" aria-label="Cortex explorer"><img src="./cortex.svg" width="43" height="43" alt=""><div><strong>COR<span>TEX</span></strong><small>Transform curiosity into mastery</small></div></a>
+  <nav class="topnav" aria-label="Primary navigation"><button data-page="roadmap">Learning roadmap</button><button data-page="catalogue">Encyclopedia</button><button data-page="terminal">Terminal lab</button><button data-page="progress">Progress</button></nav>
   <div class="top-actions"><button id="replay">Replay intro</button><button id="searchBtn" class="search-button"><span class="search-icon">⌕</span><span>Find a technology</span><kbd>/</kbd></button><button id="voiceBtn" class="voice-top" title="Voice command"><span class="mic-icon">◉</span> <span>Voice</span></button></div>
 </header>
 <div class="shell">
 <aside class="sidebar" id="sidebar">
-<div class="sidebar-top"><div class="eyebrow">LAB NAVIGATION</div><h2>Technology domains</h2></div>
+<div class="sidebar-top"><div class="eyebrow">ENCYCLOPEDIA</div><h2>Technology domains</h2></div>
 <div id="domainList"></div>
-<div class="sidebar-foot"><div class="status-indicator"><i></i><span>Local simulation engine</span></div><button id="soundToggle" class="quiet">Sound: off</button></div>
+<div class="sidebar-foot"><div class="status-indicator"><i></i><span>On this device</span></div><button id="soundToggle" class="quiet">Sound: off</button></div>
 </aside>
-<main id="workspace"><section class="page" id="terminal"></section>
+<main id="workspace"><section id="roadmap" class="page"></section><section class="page" id="terminal"></section>
 <section id="explorer" class="page active">
 <div class="command-head"><div><div class="breadcrumb" id="breadcrumb"></div><h1 id="sceneTitle">Laptop</h1><p id="sceneSubtitle"></p></div><button id="backBtn" class="outline back" hidden>‹ Back</button></div>
-<div id="tracks" role="group" aria-label="Learning depth"><span>Learning depth</span><button data-track="0">Foundation</button><button data-track="3">Technical</button><button data-track="5">Engineering</button></div><section id="studio" aria-label="Interactive lesson studio"></section><section id="course" aria-label="Independent lesson"><div class="levels" role="group" aria-label="Choose a learning level"><button data-depth="0">0 · Start here</button><button data-depth="1">1 · Building blocks</button><button data-depth="2">2 · Core idea</button><button data-depth="3">3 · Inside</button><button data-depth="4">4 · Real use</button><button data-depth="5">5 · Advanced</button></div><div id="unit" aria-live="polite"></div></section><div id="firstLook"></div><div id="lessonStart"></div><div class="lab-grid">
+<div class="lab-grid">
 <div class="lab">
-  <button id="modelToggle" class="outline">Show optional spatial model</button><div class="scene-frame" id="sceneFrame">
+  <div class="scene-frame" id="sceneFrame">
     <div class="scene-top"><span class="live"><i></i> INTERACTIVE 3D</span><span id="sceneType">HARDWARE</span></div>
     <canvas id="scene" aria-label="Interactive three-dimensional technology model"></canvas>
     <div class="scanline"></div>
@@ -39,21 +39,13 @@
     <button class="tool" id="zoomIn"><span>＋</span><b>Zoom in</b></button>
     <button class="tool" id="modelFocus"><span>◎</span><b>Magnify</b></button>
   </div>
-  <div class="switches"><button id="wide">Fullscreen</button><label><input id="labels" type="checkbox" checked> Labels</label><label><input id="edges" type="checkbox" checked> Connections</label><label><input id="flow" type="checkbox" checked> Signals</label><span id="key"></span></div><div id="inspection" hidden></div><div id="sequence"></div><div id="hands" hidden></div><div id="simulation" class="simulation" hidden></div>
-  <div class="parts-heading"><div><div class="eyebrow">EXPLORE THE SYSTEM</div><h2 id="partsTitle">Internal components</h2></div><span id="partCount" class="sub"></span></div>
-  <div id="partsGrid" class="parts-grid"></div><section id="study"></section>
+  <div class="switches"><button id="wide">Fullscreen</button><label><input id="labels" type="checkbox" checked> Labels</label><label><input id="edges" type="checkbox" checked> Connections</label><label><input id="flow" type="checkbox" checked> Signals</label><span id="key"></span></div><div id="inspection" hidden></div><div id="sequence"></div><section id="studio" aria-label="Guided lesson"><div id="unit"></div></section><div id="hands" hidden></div><div id="simulation" class="simulation" hidden></div>
+  <section id="study"></section>
 </div>
-<aside class="inspector"><div class="inspector-top"><span class="eyebrow">FIELD GUIDE</span><span class="id-text" id="lessonId"></span></div>
-  <div class="inspector-body"><div id="lessonIcon" class="lesson-icon"></div><h2 id="lessonName"></h2><p class="definition" id="definition"></p>
-  <div id="coach"></div><div class="info-block"><h3 id="explainHeading">How it works</h3><p id="explanation"></p></div>
-  <div class="info-block"><h3>Real-world example</h3><p id="example"></p></div>
-  <div class="info-block"><h3>What if it fails?</h3><p id="failure"></p></div>
-  <button id="listenBtn" class="outline wide">◖ Listen to explanation</button>
-  <div class="quiz" id="quiz"></div>
+<section class="finish"><details><summary>Check your understanding</summary><div class="quiz" id="quiz"></div></details>
   <button id="completeBtn" class="primary wide">Mark lesson complete</button>
   <p id="completeHint" class="sub center"></p>
-  </div>
-</aside>
+  <div id="nextLesson"></div></section>
 </div>
 </section>
 <section id="universe" class="page">
@@ -62,11 +54,11 @@
 </section>
 <section id="catalogue" class="page">
 <div class="page-heading"><div class="eyebrow">KNOWLEDGE DATABASE</div><h1>Technology encyclopedia</h1><p>Search by name, abbreviation or the problem you want to solve.</p></div>
-<details class="routes"><summary>Learning paths and topic families</summary><div id="paths"></div></details><div class="catalog-toolbar"><input id="catalogSearch" placeholder="Try “predicting future sales”, ML or CPU" aria-label="Search catalogue"><select id="catalogDomain" aria-label="Filter by domain"></select><select id="catalogStatus" aria-label="Filter by lesson availability"><option value="all">All topics</option><option value="ready">Interactive lessons</option><option value="planned">Planned lessons</option></select></div>
+<button class="outline" data-page="universe">Explore domain map</button><div class="catalog-toolbar"><input id="catalogSearch" placeholder="Try “predicting future sales”, ML or CPU" aria-label="Search catalogue"><select id="catalogDomain" aria-label="Filter by domain"></select><select id="catalogStatus" aria-label="Filter by lesson availability"><option value="all">All topics</option><option value="ready">Interactive lessons</option><option value="planned">Planned lessons</option></select></div>
 <div id="catalogStats" class="sub"></div><div id="catalogGrid" class="catalog-grid"></div>
 </section>
 <section id="progress" class="page">
-<div class="page-heading"><div class="eyebrow">LEARNING RECORD</div><h1>Mission progress</h1><p>Your learning record is saved on this device.</p></div><div id="progressCards" class="progress-cards"></div><div id="progressDomains" class="progress-domains"></div><p><a href="./review.html" style="color:#79efdf">Archived audit · original 66 lessons</a></p><p><a style="color:#89ffe5" href="./CORTEX_REPORT.md" download>Download the release report and coverage matrix</a></p><button id="resetProgress" class="outline">Reset learning progress</button>
+<div class="page-heading"><div class="eyebrow">LEARNING RECORD</div><h1>Learning progress</h1><p>Your learning record is saved on this device.</p></div><div id="progressCards" class="progress-cards"></div><div id="progressDomains" class="progress-domains"></div><p><a href="./review.html" style="color:#79efdf">Archived audit · original 66 lessons</a></p><p><a style="color:#89ffe5" href="./CORTEX_REPORT.md" download>Download the release report and coverage matrix</a></p><button id="resetProgress" class="outline">Reset learning progress</button>
 </section>
 </main>
 </div>

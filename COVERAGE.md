@@ -2,7 +2,7 @@
 
 18 December 2026. Per-row structural checks A introduction present, B exact-name entry, C title present, D linked targets, E named captions, F core explanation fields, G scene mapping, H example present, J limitation present, K valid quiz key, N catalogue membership. These checks do not certify comprehension. I accuracy and L accessibility need separate review. M branding is checked file by file. Evidence: tests/education.mjs and tests/validate.mjs.
 
-{"pass":3113,"fail":[],"skipped":0,"lessons":212,"steps":1025,"records":146,"families":17,"unpublished":359,"models":23}
+{"pass":3116,"fail":[],"skipped":0,"lessons":212,"steps":1025,"records":146,"families":17,"unpublished":359,"models":23}
 
 |Domain|Topic|Subtopics|Original barrier or parent|New bridge or method|Structural checks|Remaining|
 |---|---|---|---|---|---|---|

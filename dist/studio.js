@@ -33,144 +33,161 @@ const tree={
 const name=id=>extra[id]?.[0]||byId[id].name
 function children(id){return tree[id]?.split(' ')||[]}
 const visits=new Map()
-export function studio(l,open,controller){
- silence()
- const host=document.getElementById('studio');host.replaceChildren()
- const all=course(l),state=visits.get(l.id)||{step:0,path:[l.id],sample:0,mode:0,view:0}
+import {scenario} from './scenarios.js'
+import {demo} from './demos.js'
+import {needs} from './road.js'
+const closeAction=(p,label)=>{const d=make(p,'details');make(d,'summary',label);return d}
+let cleanup=()=>{}
+export function leave(){cleanup();silence()}
+export function studio(l,open,controller,hardware){
+ leave()
+ const host=document.getElementById('studio'),unit=document.getElementById('unit')
+ unit.replaceChildren()
+ const all=course(l),spec=scenario(l.id),state=visits.get(l.id)||{sample:0,step:0}
  visits.set(l.id,state)
- const nav=rail(host),body=make(host,'div');body.className='studio-body'
- const tabs=['Walkthrough','Explore parts','Compare','Listen']
- const switchView=(n,voice=0)=>{
- silence();controller.stop();state.view=n;body.replaceChildren()
- ;[...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))
- const trace=stages(l,all,state.sample)
- if(n===0)walk(trace)
- if(n===1)parts()
- if(n===2)compare()
- if(n===3){
- const id=state.path.at(-1),focus=extra[id]||[name(id),byId[id].definition,byId[id].example]
- const step=trace[state.step]
- const sets=[['Quick overview',[all[0][0][0],l.definition,l.example]],['Complete lesson',[all[0][0][0],...all[1].map(c=>c[1]),...all[2].map(c=>c[1]),...trace.map(s=>s[0]+'. '+s[2]),...all[4].map(c=>c.join('. ')),...all[5].map(c=>c.join('. '))]],['Guided walkthrough',trace.map(s=>s[0]+'. '+s[2])],['Selected component · '+focus[0],[focus.join(' ').replace(focus[0]+' ',focus[0]+'. ')]],['Current step · '+step[0],[step[0]+'. '+step[2]]],['Selected level',all[+document.getElementById('unit').dataset.level].map(c=>c.join('. '))]]
- reader(body,sets,make);const menu=body.querySelector('select');menu.selectedIndex=voice;menu.onchange()
+ const tracing=()=>spec?.steps.length?spec.steps.map(([title,detail])=>[title,l.name,detail]):stages(l,all,state.sample)
+ state.trace=tracing()
+ const record=l.record
+ if(record&&!spec&&!authored(l.id)&&!record.team){
+ const verbs=record.map?.split('→').map(s=>s.trim())
+ state.trace=state.trace.slice(1).map((r,i)=>[verbs?.[i]||['Observe','Work through','Result','Check the limit'][i],...r.slice(1)])
  }
- }
- tabs.forEach((t,i)=>button(nav,t,()=>switchView(i)))
- function walk(trace){
- const depth=+document.getElementById('unit').dataset.level
- const intro=make(body,'details')
- make(intro,'summary','New to '+l.name+'? Start here')
- make(intro,'p',l.definition)
- for(const [title,detail] of all[1]){const item=make(intro,'details');make(item,'summary',title);make(item,'p',detail)}
- if(depth===0&&l.id==='gpt')make(body,'p','GPT means Generative Pre-trained Transformer. The first six stops explain each word before you follow a question through the model.')
- make(body,'h3',({python:'What happens when you press Run?',gpt:'How could a language model answer “Why is the sky blue?”',website:'How does a product page reach your screen?','mobile-apps':'How does a photo reach a friend?','machine-learning':'Can a machine learn the price of a notebook?'})[l.id]||all[0][0][0])
+ if(record?.team&&!spec)state.trace=state.trace.slice(1)
+
+ let timer,player,limit
+ const stop=()=>{clearInterval(timer);timer=null;if(player)player.textContent='Play'}
+ const intro=make(unit,'article')
+ const q=spec?.q||all[0][0][0]
+ make(intro,'h2',q)
+ const seen=new Set(state.trace.map(r=>r[2].trim()))
+ function paragraph(p,s){if(!s||seen.has(s.trim()))return;seen.add(s.trim());make(p,'p',s)}
+ const opening=spec?.intro||l.definition
+ paragraph(intro,opening)
+ if(spec)paragraph(intro,spec.more)
+ else if(!record?.map)paragraph(intro,all[2][2][1])
+ const base=closeAction(intro,'Terms and prerequisites')
+ for(const [heading,body] of all[1]){make(base,'strong',heading);make(base,'p',body)}
+ const links=rail(base);for(const id of needs(l.id))button(links,byId[id].name,()=>open(id))
+ const visual=make(unit,'div');visual.className='stage-window'
  if(l.id==='python'){
- make(body,'small','CPython '+compiled.version+' · Precomputed examples · Select a program')
- const row=rail(body)
- compiled.examples.forEach((x,k)=>button(row,['Print text','Multiply','Call a function'][k],()=>{state.sample=k;state.step=0;switchView(0)},k===state.sample))
+ const row=rail(visual)
+ compiled.examples.forEach((x,k)=>button(row,['Print text','Multiply','Call a function'][k],()=>{state.sample=k;state.step=0;studio(l,open,controller,hardware)},k===state.sample))
  }
- const panel=make(body,'div');panel.className='trace-panel'
- const line=make(panel,'div');line.className='trace-line'
- const info=make(panel,'div');info.className='trace-info'
- function draw(i){
- state.step=i;info.replaceChildren()
- const [title,part,note,input,output,code]=trace[i]
- ;[...line.children].forEach((b,k)=>{b.setAttribute('aria-current',k===i?'step':'false')})
- make(info,'small',String(i+1).padStart(2,'0')+' / '+trace.length+'   ·   '+part)
- make(info,'h3',title)
- make(info,'p',note)
- if(depth>=2&&!authored(l.id)&&all[3][i]){const detail=all[2][2][1];if(note!==detail)make(info,'p',detail)}
- if(depth===5){const d=make(info,'details');d.open=true;make(d,'summary','Engineering trade-off');make(d,'p',all[5][1][1]);make(d,'p',l.failure)}
- if(code)make(info,'pre',code)
- const io=make(info,'div');io.className='io'
- make(io,'span',(authored(l.id)?'Input · ':'From · ')+input)
- make(io,'span',(authored(l.id)?'Output · ':'Next · ')+output)
- const row=rail(info)
- button(row,'‹ Previous',()=>go(i-1)).disabled=!i
- button(row,'Next step ›',()=>go(i+1)).disabled=i===trace.length-1
- button(row,'Listen to step',()=>switchView(3,4))
- if(i===trace.length-1){
- const d=make(info,'details');make(d,'summary','Check yourself · '+l.quiz.q)
- const out=make(d,'p')
- l.quiz.answers.forEach((a,j)=>button(d,a,()=>{out.textContent=(j===l.quiz.correct?'Correct. ':'Try again. ')+l.quiz.feedback}))
+ const demoUI=demo(l.id,visual,go,state)
+ cleanup=()=>{stop();demoUI.stop?.()}
+ const trace=state.trace
+ const audio=closeAction(unit,'Listen or read the transcript')
+ let show=i=>controller.seek(i)
+ if(!hardware){
+ const lanes={
+ api:['App','Network','Service','Data'],website:['Browser','Network','Server','Store'],
+ 'web-application':['Browser','Server','Identity','Data'],'mobile-apps':['Phone','Network','Service','Storage'],
+ terminal:['Keys','Terminal','Shell','System'],python:['Editor','CPython','System','Output'],
+ iot:['Soil','Probe','Chip','Cloud'],networks:['Device','Address','Switch','Peer'],
+ internet:['Device','Router','Network','Server'],video:['Source','CDN','Buffer','Screen']
+ }[l.id]
+ const route={internet:[0,1,2,3,0],api:[0,0,1,2,2,3,2,1,0,0],website:[0,1,1,2,3,0],'web-application':[0,0,0,1,2,1,1,3,1,0],'mobile-apps':[0,0,0,0,1,3,2,0],terminal:[0,3,1,2,2,2,3,3,3,3,3,1],python:[0,0,1,1,1,1,1,2,2,2,2,3],iot:[0,1,1,2,2,2,3,3,3,3,2],video:[0,1,1,2,2,2,3,2]}[l.id]
+ let pulse,stations
+ if(lanes){
+ make(visual,'small','Conceptual path · highlighted by step')
+ const signal=make(visual,'div');signal.className='signal'
+ stations=lanes.map(label=>make(signal,'b',label))
+ pulse=make(signal,'i')
  }
+ const track=make(visual,'div');track.className='stepway'
+ const card=make(visual,'div');card.className='active-step';card.setAttribute('aria-live','polite')
+ const actions=rail(visual)
+ const prev=button(actions,'‹ Back one step',()=>go(state.step-1))
+ player=button(actions,'Play',()=>timer?stop():go(state.step>=last()?0:state.step,true))
+ const next=button(actions,'Step forward ›',()=>go(state.step+1))
+ const last=()=>demoUI.limit?.()??trace.length-1
+ show=i=>{
+ if(i>last()){stop();return}
+ state.step=i;const row=trace[i]
+ if(lanes){const pos=route?.[i]??Math.round(3*i/Math.max(1,trace.length-1));stations.forEach((b,k)=>b.classList.toggle('now',k===pos));pulse.style.left=(6+pos*29)+'%'}
+ card.replaceChildren()
+ make(card,'small','STEP '+(i+1)+' / '+trace.length+(row[1]!==l.name?'   ·   '+row[1]:''))
+ make(card,'h3',row[0]);make(card,'p',row[2])
+ if(row[5]&&(![0,11].includes(i)||l.id!=='python'))make(card,'pre',row[5])
+ if(authored(l.id))make(card,'small',row[3]+'  →  '+row[4])
+ Array.from(track.children).forEach((b,k)=>{b.disabled=k>last();b.setAttribute('aria-current',k===i?'step':'false');b.classList.toggle('passed',k<i)})
+ const b=track.children[i];track.scrollLeft=b.offsetLeft-track.clientWidth/2+b.offsetWidth/2
+ prev.disabled=i===0;next.disabled=i>=last()
+ demoUI.draw?.(i,row)
+ if(i>=last())stop()
  }
- function go(i){draw(i);const b=line.children[i];line.scrollTop=b.offsetTop-line.offsetTop-45;line.scrollLeft=b.offsetLeft-line.offsetLeft-30}
- trace.forEach((s,k)=>button(line,(k+1)+'  '+s[0],()=>go(k)))
- go(state.step)
- if(["machine-learning","neural-network","training","inference","backpropagation"].includes(l.id))experiment(body,state,make)
+ trace.forEach((r,k)=>button(track,(k+1)+' · '+r[0],()=>go(k)))
+ show(state.step)
  }
- function parts(){
- const history=state.history??=[]
- const path=state.path,id=path.at(-1)
- function jump(p){history.push(path);state.path=p;state.solo=false;switchView(1)}
- const crumbs=rail(body)
- path.forEach((key,i)=>button(crumbs,name(key),()=>jump(path.slice(0,i+1)),i===path.length-1))
- const row=rail(body)
- button(row,'Back',()=>{state.path=history.pop();state.solo=false;switchView(1)}).disabled=!history.length
- button(row,'Parent',()=>jump(path.slice(0,-1))).disabled=path.length===1
- button(row,'Reset',()=>jump([l.id]))
- button(row,state.solo?'Show branches':'Isolate',()=>{state.solo=!state.solo;switchView(1)})
- button(row,state.mode?'Foundation':'Engineering',()=>{state.mode=1-state.mode;switchView(1)})
- const e=extra[id],a=byId[id]
- make(body,'h3',name(id))
- make(body,'p',e?e[1]:a.definition)
- make(body,'p',e?e[2]:state.mode?a.depth[2]+' '+a.failure:a.example)
- const actions=rail(body)
- button(actions,'Listen to component',()=>switchView(3,3))
- if(a&&id!==l.id)button(actions,'Open lesson',()=>open(id))
- if(state.solo)return
- const links=children(id)
- if(links.length){
- make(body,'small','EXPLORE INSIDE · simplified functional relationships')
- const branches=rail(body);branches.classList.add('branches')
- links.forEach(key=>button(branches,name(key)+(children(key).length?'  ›':''),()=>jump([...path,key])))
- }else if(a){
- make(body,'small','PROCESS · choose a stage')
- const row=rail(body)
- stages(a,course(a),0).forEach(([title],i)=>button(row,title,()=>{if(id===l.id){state.step=i;switchView(0)}else{visits.set(id,{...(visits.get(id)||{path:[id],sample:0,mode:0}),view:0,step:i});open(id)}}))
+ function go(i,auto=false){
+ stop();window.speechSynthesis?.cancel();show(i)
+ if(auto&&i<(demoUI.limit?.()??trace.length-1)){player.textContent='Pause';timer=setInterval(()=>show(state.step+1),l.id==='api'?1300:3900)}
  }
- const search=make(body,'input');search.type='search';search.placeholder='Find a part or related lesson';search.setAttribute('aria-label',search.placeholder)
- const results=rail(body)
- function filter(){
- results.replaceChildren()
- const q=search.value.trim().toLowerCase()
- const collect=p=>[p,...children(p.at(-1)).flatMap(key=>collect([...p,key]))]
- if(q)for(const p of collect([l.id]).filter(p=>name(p.at(-1)).toLowerCase().includes(q)).slice(0,6))button(results,p.map(name).join(' › '),()=>jump(p))
- const keys=q?Object.keys(byId):compiled.graph[l.id]
- for(const k of keys.filter(k=>k!==id&&name(k).toLowerCase().includes(q)).slice(0,5))button(results,'Lesson · '+name(k),()=>open(k))
- if(!results.childElementCount)make(results,'p','No matches. Try a shorter name.')
+ const story=trace.map((r,k)=>(k===0?q+' '+opening+' ':k===trace.length-1?'Now look at the result. ':'')+r[0]+'. '+r[2])
+ reader(audio,[['Guided explanation',story]],make,i=>{if(i<=(demoUI.limit?.()??trace.length-1))show(i)},stop)
+ const article=make(unit,'article')
+ if(spec)paragraph(article,spec.end)
+ else{
+ if(!record)paragraph(article,all[4][0][1])
+ paragraph(article,all[5][0][1]);paragraph(article,l.failure)
  }
- search.oninput=filter;filter()
+ if(l.id==='python'){
+ make(article,'h3','When does translation happen?')
+ paragraph(article,'Machine code contains instructions for a particular processor. Compilation translates code before a later step uses it. Interpretation follows instructions as the program runs. Build time includes preparing and packaging a program. Compile time is the translation part. The runtime supplies services during execution, such as memory management.')
+ paragraph(article,'C, C++, Rust and Go commonly build a native executable ahead of time. Java typically compiles to bytecode for a Java virtual machine, which may compile frequently used parts while running. JavaScript engines can also combine interpretation and compilation. TypeScript tooling usually checks types and emits JavaScript. CPython normally executes its own bytecode. Different implementations can make different choices.')
  }
- function compare(){
- make(body,'h3','When would you use '+l.name+'?')
- make(body,'p',l.example)
- make(body,'p','Watch for this · '+l.failure)
- make(body,'small','PRACTICE DECISION')
- const select=make(body,'select');select.setAttribute('aria-label','Decision scenario')
- choices.forEach(([title],k)=>make(select,'option',title).value=k)
- select.selectedIndex=state.choice??((i)=>i>=0?i:({hardware:3,ai:6,software:2,web:9,cloud:11,data:8,engineering:19,emerging:16})[l.domain]??0)(choices.findIndex(x=>x[1].split(' ').includes(l.id)))
- const area=make(body,'div')
+ if(l.id==='terminal'){const link=make(article,'a','View the command reference by tool and task');link.href='#terminal/reference'}
+ if(l.id==='ai'){
+ const tree=closeAction(article,'How the AI fields overlap')
+ for(const id of ['classical-ai','machine-learning','deep-learning','computer-vision','natural-language-processing','reinforcement-learning','generative-ai','gpt','claude','gemini','grok']){
+ const d=closeAction(tree,name(id));make(d,'p',byId[id].definition);button(d,'Follow this lesson',()=>open(id))}
+ make(tree,'p','Deep learning is one way to learn from examples. Vision and language describe tasks. Reinforcement learning uses feedback from actions. A single system can combine several of these ideas.')
+ }
+ if(['machine-learning','training','inference','neural-network','backpropagation'].includes(l.id))experiment(unit,state,make)
+ if(children(l.id).length||hardware&&l.parts.length){
+ const details=closeAction(unit,'Look inside '+l.name),body=make(details,'div')
+ let path=[l.id],isolated=false
+ const search=make(details,'input');search.type='search';search.placeholder='Search components';search.setAttribute('aria-label','Search components')
+ const matches=rail(details)
+ const routes=p=>[p,...(p.length===1&&!children(l.id).length?l.parts.map(x=>x.id):children(p.at(-1))).filter(k=>!p.includes(k)).flatMap(k=>routes([...p,k]))]
+ search.oninput=()=>{matches.replaceChildren();const q=search.value.trim().toLowerCase();if(!q)return
+ for(const p of routes([l.id]).filter(p=>name(p.at(-1)).toLowerCase().includes(q)).slice(0,9))button(matches,p.map(name).join(' › '),()=>{path=p;isolated=false;draw()})
+ if(!matches.children.length)make(matches,'span','No matching component in this diagram.')
+ }
  function draw(){
- area.replaceChildren();const k=state.choice=select.selectedIndex
- const [,ids,q,answer]=choices[k];make(area,'h3',q)
- const reveal=make(area,'details');make(reveal,'summary','Decide first, then compare your reasoning');make(reveal,'p',answer)
- const links=rail(area)
- ids.split(' ').filter(x=>x!==l.id).forEach(x=>button(links,name(x),()=>open(x)))
- if(!k){
- const dimension=make(area,'select');dimension.setAttribute('aria-label','Comparison dimension')
- matrix.forEach(([t],i)=>make(dimension,'option',t).value=i)
- const cells=make(area,'div');cells.className='platforms'
- function show(){cells.replaceChildren();['Windows','Linux','macOS'].forEach((x,i)=>{const col=make(cells,'div');make(col,'strong',x);make(col,'p',matrix[dimension.selectedIndex][i+1])})}
- dimension.onchange=show;show()
- for(const [t,url] of [['WSL guide','https://learn.microsoft.com/windows/wsl/about'],['Mac app security','https://support.apple.com/en-in/guide/deployment/dep323ab8aa3/web'],['PyTorch compatibility','https://docs.pytorch.org/get-started/']]){
- const a=make(area,'a',t);a.href=url;a.target='_blank';a.rel='noopener'}
+ body.replaceChildren()
+ const id=path.at(-1),crumb=rail(body)
+ path.forEach((k,i)=>button(crumb,name(k),()=>{path=path.slice(0,i+1);draw()},i===path.length-1))
+ const info=extra[id]||[name(id),byId[id].definition,byId[id].example]
+ if(path.length>1){
+ make(body,'p',info[1]);make(body,'p',info[2])
+ const tools=rail(body)
+ button(tools,'Listen to this part',()=>{stop();controller.stop();if(!window.speechSynthesis){make(body,'p','Device speech unavailable. The text above is your transcript.');return}
+ const u=new SpeechSynthesisUtterance(info.slice(1).join(' '));u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))make(body,'p','Playback unavailable. Read the explanation above.')};window.speechSynthesis.speak(u)})
+ button(tools,isolated?'Show branches':'Isolate',()=>{isolated=!isolated;draw()})
+ if(byId[id])button(tools,'Open '+name(id),()=>open(id))
+ }
+ if(!isolated){
+ const row=rail(body)
+ const keys=children(id).length?children(id):id===l.id?l.parts.map(x=>x.id):[]
+ keys.filter(k=>!path.includes(k)).forEach(k=>button(row,name(k)+(children(k).length?' ›':''),()=>{path.push(k);draw()}))
  }
  }
- select.onchange=draw;draw()
+ host.focusPart=id=>{path=[l.id,id];details.open=true;draw();details.scrollIntoView({block:'center'})};draw()
  }
- host.focusPart=key=>{if(!byId[key])return;state.path=[l.id,key];state.solo=false;switchView(1);host.scrollIntoView({block:'start'})}
- host.refreshVoice=()=>{if(state.view===3)switchView(3,5);else if(state.view===0)switchView(0)}
- host.openWalk=()=>switchView(0)
- switchView(state.view)
+ const match=choices.findIndex(x=>x[1].split(' ').includes(l.id))
+ if(match>=0){
+ const [topic,ids,question,answer]=choices[match],d=closeAction(unit,'Choosing between alternatives · '+topic)
+ make(d,'h3',question);make(d,'p',answer)
+ if(match===0){
+ make(d,'p','Windows grew around the PC application ecosystem. Microsoft’s NT line supplies the modern core. Linux began as a kernel project by Linus Torvalds. Distributions combine it with different tools. Apple built modern macOS on a Unix foundation derived in part from NeXT, integrating it with Mac hardware.')
+ const menu=make(d,'select');menu.setAttribute('aria-label','Comparison dimension')
+ matrix.forEach(([label],i)=>make(menu,'option',label).value=i)
+ const cells=make(d,'div');cells.className='platforms'
+ ;(menu.onchange=()=>{cells.replaceChildren();['Windows','Linux','macOS'].forEach((t,i)=>{const col=make(cells,'div');make(col,'strong',t);make(col,'p',matrix[menu.selectedIndex][i+1])})})()
+ }
+ const row=rail(d);ids.split(' ').filter(x=>x!==l.id).forEach(k=>button(row,name(k),()=>open(k)))
+ }
+ const ref=l.record?.source
+ if(ref?.startsWith('https://')){const a=make(unit,'a','Further reading');a.href=ref;a.target='_blank';a.rel='noopener'}
 }
