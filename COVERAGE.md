@@ -2,7 +2,7 @@
 
 18 December 2026. Per-row structural checks A introduction present, B exact-name entry, C title present, D linked targets, E named captions, F core explanation fields, G scene mapping, H example present, J limitation present, K valid quiz key, N catalogue membership. These checks do not certify comprehension. I accuracy and L accessibility need separate review. M branding is checked file by file. Evidence: tests/education.mjs and tests/validate.mjs.
 
-{"pass":3087,"fail":[],"skipped":0,"lessons":210,"steps":1015,"records":144,"families":17,"unpublished":361,"models":23}
+{"pass":3113,"fail":[],"skipped":0,"lessons":212,"steps":1025,"records":146,"families":17,"unpublished":359,"models":23}
 
 |Domain|Topic|Subtopics|Original barrier or parent|New bridge or method|Structural checks|Remaining|
 |---|---|---|---|---|---|---|
@@ -199,6 +199,8 @@
 |software|Desktop applications|Problem → Input → Method → Result → Check|programming-languages|A window toolkit shows the writing area. The editor handles keystrokes and keeps a working copy in memory.|Pass|Shared process illustration. Needs individual visual and depth review.|
 |web|Web application|Problem → Input → Method → Result → Check|programming-languages|The server verifies your identity and creates a session. A session connects later requests to the signed-in account.|Pass|Shared process illustration. Needs individual visual and depth review.|
 |web|GUI|Problem → Input → Method → Result → Check|programming-languages|The interface thread takes the event, runs its handler and requests a redraw. A slow handler can delay later events.|Pass|Shared process illustration. Needs individual visual and depth review.|
+|hardware|Sensors|Problem → Input → Method → Result → Check|input-output|Electronics turn a change into a voltage. A circuit can compare that voltage to a threshold, or a converter can turn it into a number. A controller reads the result and applies a rule.|Pass|Shared process illustration. Needs individual visual and depth review.|
+|hardware|Microcontrollers|Problem → Input → Method → Result → Check|input-output|The processor repeatedly reads the number, checks a limit and sets an output pin. A driver circuit uses the small control signal to switch power to a pump.|Pass|Shared process illustration. Needs individual visual and depth review.|
 |software|Terminal|Problem → Input → Method → Result → Check|operating-systems|The terminal passes your line to a shell, the program that interprets it. PowerShell asks for its current folder and sends a result back for display.|Pass|Shared process illustration. Needs individual visual and depth review.|
 |software|Shell|Problem → Input → Method → Result → Check|operating-systems|Bash runs cd itself so its own working folder changes. For a separate program such as git, the shell can search the folders listed in PATH and ask the operating system to start it.|Pass|Shared process illustration. Needs individual visual and depth review.|
 |software|CLI|Problem → Input → Method → Result → Check|operating-systems|The shell groups the words. The program matches supplied arguments to its expected slots, called parameters. A flag switches something on. Other options take values.|Pass|Shared process illustration. Needs individual visual and depth review.|
@@ -221,7 +223,7 @@
 
 ### Computing & Hardware
 
-ROM · HDD · CPU generations · x86 · ARM · Intel HX · RTX · NPU · BIOS · UEFI · Buses · Integrated circuits · Microprocessors · Microcontrollers · Sensors · Hypervisors · Emulation
+ROM · HDD · CPU generations · x86 · ARM · Intel HX · RTX · NPU · BIOS · UEFI · Buses · Integrated circuits · Microprocessors · Hypervisors · Emulation
 
 ### Programming & Software
 
@@ -384,6 +386,8 @@ Distributed ledgers · Consensus · Wallets · Smart contracts · MQTT · Arduin
 - Desktop applications — https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads
 - Web application — https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Session
 - GUI — https://docs.python.org/3/library/tkinter.html#threading-model
+- Sensors — https://docs.arduino.cc/learn/microcontrollers/analog-input/
+- Microcontrollers — https://docs.arduino.cc/learn/microcontrollers/analog-input/
 - Terminal — https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line
 - Shell — https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line
 - CLI — https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line

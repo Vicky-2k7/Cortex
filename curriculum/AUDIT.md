@@ -197,6 +197,8 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 |Desktop applications|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|programming-languages, software-architecture, web-application, gui|
 |Web application|web|flow|Replace default with flow|5|computer, data, code, net, server|programming-languages, software-architecture, desktop-applications, gui|
 |GUI|web|flow|Replace default with flow|5|computer, data, code, net, server|programming-languages, software-architecture, desktop-applications, web-application|
+|Sensors|hardware|flow|Replace default with flow|5|computer, data, code, bit, chip, memory, power|input-output, microcontrollers|
+|Microcontrollers|hardware|flow|Replace default with flow|5|computer, data, code, bit, chip, memory, power|input-output, sensors|
 |Terminal|software|flow|Replace default with flow|5|computer, data, code, folder|operating-systems, shell, cli, shell-scripting|
 |Shell|software|flow|Replace default with flow|5|computer, data, code, folder, prompt, bit, chip, memory, os|operating-systems, terminal, cli, shell-scripting|
 |CLI|software|flow|Replace default with flow|5|computer, data, code, folder, prompt, bit, chip, memory, os|operating-systems, terminal, shell, shell-scripting|
@@ -230,8 +232,6 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 - hardware / Buses
 - hardware / Integrated circuits
 - hardware / Microprocessors
-- hardware / Microcontrollers
-- hardware / Sensors
 - hardware / Hypervisors
 - hardware / Emulation
 - software / C

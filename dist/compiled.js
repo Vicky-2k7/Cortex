@@ -1169,6 +1169,18 @@ export default {
    "dns",
    "router"
   ],
+  "sensors": [
+   "input-output",
+   "microcontrollers",
+   "laptop",
+   "cpu"
+  ],
+  "microcontrollers": [
+   "input-output",
+   "sensors",
+   "laptop",
+   "cpu"
+  ],
   "terminal": [
    "shell",
    "cli",

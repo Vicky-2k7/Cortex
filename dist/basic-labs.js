@@ -1,3 +1,4 @@
+import increments from './byte-data.js'
 export const byte=n=>[n.toString(2).padStart(8,'0'),n.toString(16).padStart(2,'0').toUpperCase()]
 export const locations=n=>2n**BigInt(n)
 export function practice(id,box){
@@ -27,7 +28,7 @@ export function practice(id,box){
  const [bits,hex]=byte(n)
  o.textContent=bits.slice(0,4)+' '+bits.slice(4)+'  ·  Decimal '+n+'  ·  Hex '+hex+'\n'+(carry?'256 needs a ninth bit. This counter keeps only the lower eight, so it returns to zero.':n===65?'64 + 1 = 65. In the ASCII text code, that byte represents A.':n===255?'All eight bits are on. Predict what +1 will do.':n===0?'Every switch is off.':switches.flatMap((_,i)=>n&(128>>i)?[128>>i]:[]).join(' + ')+' = '+n)
  }
- choice(['Clear','All on','+1'],k=>{const carry=k==='+1'&&n===255;n=k==='Clear'?0:k==='All on'?255:(n+1)%256;draw(carry)})
+ choice(['Clear','All on','+1'],k=>{const [,next,overflow]=increments[n];const carry=k==='+1'&&overflow;n=k==='Clear'?0:k==='All on'?255:next;draw(carry)})
  draw()
  }else if(['32-bit','64-bit'].includes(id)){
  put('h3','Count memory addresses')
