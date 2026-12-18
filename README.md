@@ -2,50 +2,68 @@
 
 **Transform curiosity into mastery.**
 
-Cortex helps a beginner trace a familiar action through a computer. A learner can follow a Python statement into bytecode, inspect the path from a motherboard to a cache, or predict how a model changes after training. Each activity connects an observable result to an engineering decision.
+A beginner may know how to search for a city without knowing why the browser needs a server. Cortex follows familiar actions through the systems that make them possible. It pairs each change on screen with an explanation of the decision, data or physical component behind it.
 
-## Learning experience
+## Two ways to study
 
-- **Foundation** introduces terms and prerequisites within the lesson.
-- **Technical** follows the steps and the information passed between them.
-- **Engineering** adds limitations, choices and checks for understanding.
+The **learning roadmap** sequences 212 guided lessons across 14 stages. It shows prerequisites, completed lessons, the current position and the next recommendation. The **encyclopedia** looks up a term, abbreviation or phrase across the same lessons. Choosing either route opens the same lesson and completion record.
 
-The catalogue covers computing, programming, the web, data, AI, cloud infrastructure, cybersecurity, professional engineering and emerging technology. There are 210 guided lessons among 571 catalogue entries. The other 361 entries identify gaps.
+| Stages | Subject areas |
+|---|---|
+| 1–3 | Computer fundamentals, hardware and operating systems |
+| 4–6 | Developer tools, programming and software development |
+| 7–9 | Networking, applications and databases |
+| 10–12 | Cloud infrastructure, artificial intelligence and generative AI |
+| 13–14 | Cybersecurity and connected or emerging technology |
 
-## Interactive tools
+## Inside a lesson
 
-The lesson studio combines step diagrams, expandable branches, comparisons, transcripts and device speech. Spatial models support hardware exploration. Process lessons can use a linear trace with an optional spatial view. Seven examples have custom traces. Other lessons reuse their authored steps. Twenty decision scenarios include an operating system comparison across twenty dimensions.
+- **Visualize.** Inspect a processor and its cache, follow a packet, or watch a shop search travel from a browser to a server and back. Spatial models retain orbit, zoom and assembly controls. Screen transitions and moving signals are conceptual illustrations.
+- **Understand.** Start with a familiar question. Review prerequisites in place, follow the mechanism, and consider where a different technology would work better.
+- **Interact.** Change bandwidth, disconnect a plant sensor from the network, test a weather service failure or train a small classifier on pixel drawings. Optional checks and voice passages share lesson context. Transcripts remain available when device speech fails.
 
-The notebook exercise trains a single neuron on three receipts. A separate quantity checks generalization. The terminal uses a limited in-memory interpreter. Optional AI tutoring depends on a compatible model. Device voices and microphone support vary. Progress stays in the current browser.
+The terminal reference covers 315 examples. The practice environment interprets selected commands in memory. It cannot execute arbitrary shell commands on a learner's computer. The Python demonstrations use fixed examples inspected by CPython. The AI exercises use small numerical models. Optional generative tutoring requires a compatible model.
 
-## Architecture
+## System architecture
 
 ```mermaid
 flowchart TD
-    A[Authored lesson data] --> B[Node curriculum export]
-    B --> C[Python validation and indexing]
-    D[CPython sample programs] --> C
-    C --> E[Generated static module]
-    E --> F[JavaScript lesson studio]
-    A --> F
-    F --> G[Canvas and HTML diagrams]
-    F --> H[Speech and transcript]
-    F --> I[Browser storage]
+  A[Authored curriculum] --> R[Learning roadmap]
+  A --> E[Technology encyclopedia]
+  R --> L[Unified lesson]
+  E --> L
+  L --> V[Visualize]
+  L --> U[Understand]
+  L --> I[Interact]
+  V --> M[Models and simulations]
+  I --> M
+  I --> P[Device progress and speech]
+  U --> K[Prerequisites and comparisons]
 ```
 
-| Area | Responsibility |
+| Technology | Responsibility |
 |---|---|
-| dist | HTML, CSS and JavaScript modules for the catalogue, lessons, models, tools and progress |
-| curriculum | Python standard-library checks, prerequisite analysis, recommendation index and CPython traces |
-| tests | Node assertions covering curriculum structure, geometry, calculations, terminal behaviour and reader controls |
-| gateway.mjs | Optional local model adapter, separate from the static application |
+| JavaScript | Lesson state, search, browser interactions, canvas rendering, simulations and the optional local adapter |
+| Python | Curriculum validation, relationship indexing, CPython disassembly and audit generation |
+| SQL | In-memory SQLite integrity checks for prerequisite order, stage coverage and repeated source passages |
+| C | Unsigned eight-bit conversion and carry examples used in the byte exercise |
+| Shell | Repeatable build and verification pipeline |
+| HTML and CSS | Accessible structure, responsive layout, technical diagrams and transitions |
 
-The build uses CPython 3.12 and Node 24. The browser loads generated examples and never executes learner-supplied Python. No additional service is required for the core lessons.
+## Repository guide
 
-## Quality and roadmap
+- **dist** contains the static application and generated teaching data.
+- **curriculum** contains the builders, dependency checks and audit register.
+- **tests** contains verification scripts for Node, Python and the C examples.
+- **ARCHITECTURE.md** describes the runtime and build boundaries.
+- **dist/CORTEX_REPORT.md** records release coverage, limitations and remaining work.
 
-The curriculum audit lists visual priorities and missing topics. Structural checks cover prerequisite order, links, six lesson levels and example data. A simulated speech engine exercises controls independently of actual device playback. Testing on more devices, learner studies, deeper component relationships and additional worked examples remain priorities. Historical release documents describe their respective snapshots.
+## Quality and status
+
+The verification pipeline uses Node 24, CPython 3.12 with SQLite, a C11 compiler and a POSIX shell. Tests check lesson reachability, prerequisite order, navigation, arithmetic, terminal behaviour, sample outputs and narration state. Browser checks complement these tests. Human comprehension remains a separate question.
+
+Of 571 catalogue entries, 359 are planned. The roadmap counts only the 212 available lessons. The next priorities are authoring missing lessons, reviewing terminology with beginners and verifying audio across devices. Progress is stored per browser. Historical audit files describe earlier snapshots.
 
 ## Licensing
 
-No project license is declared. Third-party documentation and tools retain their own terms.
+No project license is declared. Third-party tools and documentation retain their respective terms.

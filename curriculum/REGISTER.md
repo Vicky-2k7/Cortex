@@ -4,218 +4,218 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 
 |Topic|Category|Prerequisites|Editorial risk|Terms to review|Repeated source blocks|Visual|Control review|Missing or next work|Implementation|Verification|
 |---|---|---|---|---|---|---|---|---|---|---|
-|Computer fundamentals|1. Computer fundamentals||Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Input/output|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Bits|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Binary|1. Computer fundamentals|computer-fundamentals|Short stage||0|binary|Review controls|Expand Eights, Twos, Ones|Guided|Structure passed, interactions pending|
-|Bytes|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Hexadecimal|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Logic gates|1. Computer fundamentals|computer-fundamentals|Short stage||0|logic|Review controls|Expand Read A, Read B|Guided|Structure passed, interactions pending|
-|Instructions|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Files|1. Computer fundamentals|computer-fundamentals|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Folders|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Laptop|2. Computer hardware|computer-fundamentals|Needs editorial review||0|laptop|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Keyboard|2. Computer hardware|laptop|Short stage||0|keyboard|Keep camera|Expand Press, Contact|Guided|Structure passed, interactions pending|
-|Motherboard|2. Computer hardware|laptop|Needs editorial review||0|motherboard|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|CPU|2. Computer hardware|motherboard, instructions|Short stage||0|cpu|Keep camera|Expand Decode, Write back|Guided|Structure passed, interactions pending|
-|Registers|2. Computer hardware|laptop|Short stage||0|registers|Keep camera|Expand Write|Guided|Structure passed, interactions pending|
-|ALU|2. Computer hardware|laptop|Short stage||0|alu|Keep camera|Expand Operand A, Operand B|Guided|Structure passed, interactions pending|
-|Cache|2. Computer hardware|cpu|Short stage||0|cache|Keep camera|Expand Check L2|Guided|Structure passed, interactions pending|
-|CPU cores|2. Computer hardware|laptop|Short stage||0|cores|Keep camera|Expand Run, Save|Guided|Structure passed, interactions pending|
-|Clock speed|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Threads|2. Computer hardware|laptop|Short stage||2|flow|Keep camera|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|RAM|2. Computer hardware|laptop|Short stage||0|ram|Keep camera|Expand Select|Guided|Structure passed, interactions pending|
-|SSD|2. Computer hardware|laptop|Short stage||0|ssd|Keep camera|Expand Sense|Guided|Structure passed, interactions pending|
-|GPU|2. Computer hardware|laptop|Short stage||0|gpu|Keep camera|Expand Input|Guided|Structure passed, interactions pending|
-|Battery|2. Computer hardware|laptop|Needs editorial review||0|battery|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Cooling|2. Computer hardware|laptop|Short stage||0|cooling|Keep camera|Expand Generate|Guided|Structure passed, interactions pending|
-|Transistor|2. Computer hardware|laptop|Needs editorial review||0|transistor|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Semiconductor physics|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Lattice|Guided|Structure passed, interactions pending|
-|Chip fabrication|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Processor families|2. Computer hardware|laptop|Short stage||3|flow|Keep camera|Expand Result|Guided|Structure passed, interactions pending|
-|Instruction sets (ISA)|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Check|Guided|Structure passed, interactions pending|
-|32-bit|2. Computer hardware|laptop|Needs editorial review||4|flow|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|64-bit|2. Computer hardware|laptop|Needs editorial review||4|flow|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|High-performance computing (HPC)|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|CUDA|2. Computer hardware|laptop|Needs editorial review||3|flow|Keep camera|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Launching a game|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Storage, RAM, GPU|Guided|Structure passed, interactions pending|
-|Operating systems|3. Operating systems|cpu, ram|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Kernels|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Processes|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Scheduling|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Run A|Guided|Structure passed, interactions pending|
-|Memory management|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Request|Guided|Structure passed, interactions pending|
-|Virtual memory|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Address, Translate|Guided|Structure passed, interactions pending|
-|File systems|3. Operating systems|operating-systems|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Drivers|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|System calls|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand User space, Check|Guided|Structure passed, interactions pending|
-|Windows|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Linux|3. Operating systems|kernels|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|macOS|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Dual boot|3. Operating systems|operating-systems|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|GUI|4. Developer tools & command lines|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|CLI|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Terminal|4. Developer tools & command lines|gui, cli|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Shell|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|PowerShell|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|WSL|4. Developer tools & command lines|windows, linux, terminal, shell|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Environment variables|4. Developer tools & command lines|gui|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Shell scripting|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Programming languages|5. Programming fundamentals|instructions|Short stage||0|flow|Review controls|Expand Source code, Language tool, Runtime, CPU|Guided|Structure passed, interactions pending|
-|Compiler|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand Source, Parse, Transform|Guided|Structure passed, interactions pending|
-|Interpreter|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Source, Dispatch|Guided|Structure passed, interactions pending|
-|Python|5. Programming fundamentals|programming-languages, interpreter|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Java|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand Java source, Compiler, Virtual machine, CPU|Guided|Structure passed, interactions pending|
-|JavaScript|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand User event, JavaScript, API request, Render|Guided|Structure passed, interactions pending|
-|TypeScript|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand TypeScript source, Type check, JavaScript, Runtime|Guided|Structure passed, interactions pending|
-|Data structures|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Algorithms|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
-|Package managers|6. Software development ecosystem|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|pip|6. Software development ecosystem|python, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|npm|6. Software development ecosystem|javascript, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Git|6. Software development ecosystem|files, folders|Short stage||0|git|Review controls|Expand Initial commit, Branch, Merge|Guided|Structure passed, interactions pending|
-|GitHub|6. Software development ecosystem|git|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Open source|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Unit testing|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Computer networks|7. Networking & internet|computer-fundamentals|Short stage||1|flow|Review controls|Expand Sender, Address, Switch|Guided|Structure passed, interactions pending|
-|Network switch|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Frame, Learn, Lookup|Guided|Structure passed, interactions pending|
-|Router|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Packet, Lookup|Guided|Structure passed, interactions pending|
-|Internet|7. Networking & internet|networks|Short stage||0|network|Review controls|Expand Device, Router, Networks, Server, Response|Guided|Structure passed, interactions pending|
-|DNS|7. Networking & internet|networks|Short stage||0|flow|Review controls|Expand Domain name, DNS servers|Guided|Structure passed, interactions pending|
-|TCP|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand SYN, ACK|Guided|Structure passed, interactions pending|
-|API|7. Networking & internet|internet, programming-languages|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Streaming a video|7. Networking & internet|internet, dns|Short stage||1|flow|Review controls|Expand DNS|Guided|Structure passed, interactions pending|
-|Software architecture|8. Websites & applications|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Website|8. Websites & applications|dns, internet|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Frontend|8. Websites & applications|software-architecture|Short stage||0|flow|Review controls|Expand User, Browser, API, Render|Guided|Structure passed, interactions pending|
-|Backend|8. Websites & applications|frontend, api|Short stage||0|flow|Review controls|Expand Request, Validation, Logic, Storage, Response|Guided|Structure passed, interactions pending|
-|Node.js|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Web application|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Mobile apps|8. Websites & applications|software-architecture|Needs editorial review||2|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Desktop applications|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Database|9. Data & databases|files|Short stage||0|database|Review controls|Expand Query, Engine, Storage / index, Result|Guided|Structure passed, interactions pending|
-|SQLite|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|PostgreSQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|MySQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|MongoDB|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Redis|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|Data engineering|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Data science|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Virtual machines|10. Cloud & infrastructure|operating-systems|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Cloud computing|10. Cloud & infrastructure|virtual-machines|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Deployment|10. Cloud & infrastructure|virtual-machines|Short stage||0|flow|Review controls|Expand Source code, Build, Test, User|Guided|Structure passed, interactions pending|
-|Docker|10. Cloud & infrastructure|operating-systems|Needs editorial review||0|containers|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Docker Compose|10. Cloud & infrastructure|docker|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Kubernetes|10. Cloud & infrastructure|docker|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Distributed systems|10. Cloud & infrastructure|virtual-machines|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|DevOps|10. Cloud & infrastructure|virtual-machines|Short stage||2|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
-|Monitoring|10. Cloud & infrastructure|deployment|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Artificial intelligence|11. Artificial intelligence|computer-fundamentals|Short stage||1|flow|Review controls|Expand Examples, Prediction|Guided|Structure passed, interactions pending|
-|Classical AI|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Structure passed, interactions pending|
-|Machine learning|11. Artificial intelligence|ai|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Supervised learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Unsupervised learning|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Training|11. Artificial intelligence|machine-learning|Short stage||1|flow|Review controls|Expand Example, Prediction, Loss|Guided|Structure passed, interactions pending|
-|Inference|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input, Parameters, Predict, Output|Guided|Structure passed, interactions pending|
-|Neural network|11. Artificial intelligence|machine-learning|Needs editorial review||0|neural|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Backpropagation|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Forward, Chain rule|Guided|Structure passed, interactions pending|
-|Deep learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|Computer vision|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result, Check|Guided|Structure passed, interactions pending|
-|NLP|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
-|Semi-supervised learning|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|Self-supervised learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Reinforcement learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Online learning|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Active learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|Transfer learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|Federated learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|Continual learning|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Linear regression|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|Logistic regression|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|Polynomial regression|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|Decision trees|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Random forest|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|Support vector machines (SVM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|K-nearest neighbors (KNN)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem|Guided|Structure passed, interactions pending|
-|Naive Bayes|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|K-means clustering|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|Hierarchical clustering|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|DBSCAN|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Principal component analysis (PCA)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|Gaussian mixture models (GMM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Isolation forest|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Hidden Markov models (HMM)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Gradient boosting|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|AdaBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|XGBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|LightGBM|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|CatBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|Multilayer perceptron (MLP)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|CNN|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Result|Guided|Structure passed, interactions pending|
-|RNN|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Long short-term memory (LSTM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Gated recurrent unit (GRU)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Autoencoders|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Variational autoencoders (VAE)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|Generative adversarial networks (GAN)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Diffusion models|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Graph neural networks (GNN)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Mixture of experts (MoE)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|State space models (SSM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Small language models (SLM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Vision language models (VLM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Speech recognition|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
-|Recommendation systems|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Knowledge graphs|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Structure passed, interactions pending|
-|Quantization|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem|Guided|Structure passed, interactions pending|
-|Knowledge distillation|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Structure passed, interactions pending|
-|AI evaluation|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Structure passed, interactions pending|
-|MLOps|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|AI safety and alignment|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Method, Result|Guided|Structure passed, interactions pending|
-|Generative AI|12. Generative AI|neural-network|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|LLM|12. Generative AI|generative-ai|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Embeddings|12. Generative AI|generative-ai|Short stage||0|vectors|Review controls|Expand Input, Model, Vector space, Similarity|Guided|Structure passed, interactions pending|
-|Attention|12. Generative AI|generative-ai|Short stage||0|flow|Review controls|Expand Query, Keys, Values|Guided|Structure passed, interactions pending|
-|Transformer|12. Generative AI|attention|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|GPT|12. Generative AI|llm, transformer|Needs editorial review||2|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Claude|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Model|Guided|Structure passed, interactions pending|
-|Gemini|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Model|Guided|Structure passed, interactions pending|
-|Grok|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Llama|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Model|Guided|Structure passed, interactions pending|
-|Vector database|12. Generative AI|generative-ai|Short stage||0|vectors|Review controls|Expand Store, Query, Search, Retrieve|Guided|Structure passed, interactions pending|
-|RAG|12. Generative AI|llm, embeddings, vector-database|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Fine-tuning|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Check|Guided|Structure passed, interactions pending|
-|AI agents|12. Generative AI|generative-ai|Short stage||0|flow|Review controls|Expand Goal, Model, Tool call, Observation|Guided|Structure passed, interactions pending|
-|Agentic AI|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Asking an AI assistant|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Input, Network, Server|Guided|Structure passed, interactions pending|
-|Multimodal AI|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Image generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Video generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Structure passed, interactions pending|
-|Audio generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Text-to-speech (TTS)|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Structure passed, interactions pending|
-|Embedding models|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|LLMOps|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Mistral|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Mixtral|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|DeepSeek|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Qwen|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Gemma|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Phi|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|BERT|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|RoBERTa|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input|Guided|Structure passed, interactions pending|
-|T5|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Falcon|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|CLIP|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Whisper|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Structure passed, interactions pending|
-|Authentication|13. Cybersecurity|networks|Short stage||0|flow|Review controls|Expand User, Credential, Verify, Session|Guided|Structure passed, interactions pending|
-|Encryption|13. Cybersecurity|authentication|Short stage||0|flow|Review controls|Expand Plaintext, Encrypt, Ciphertext, Decrypt|Guided|Structure passed, interactions pending|
-|Firewall|13. Cybersecurity|authentication|Short stage||1|flow|Review controls|Expand Packet, Rule, Decision|Guided|Structure passed, interactions pending|
-|Sensors|14. Connected & emerging technology|input-output|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Microcontrollers|14. Connected & emerging technology|sensors|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
-|Embedded systems|14. Connected & emerging technology|sensors|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|IoT|14. Connected & emerging technology|sensors, microcontrollers|Short stage||0|flow|Review controls|Expand Sensor, Controller, Network, Cloud service, Dashboard|Guided|Structure passed, interactions pending|
-|Robotics|14. Connected & emerging technology|sensors|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Structure passed, interactions pending|
-|Blockchain|14. Connected & emerging technology|sensors|Short stage||0|flow|Review controls|Expand Proposed record, Validation, Block, Agreement|Guided|Structure passed, interactions pending|
-|Quantum computing|14. Connected & emerging technology|sensors|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Structure passed, interactions pending|
+|Computer fundamentals|1. Computer fundamentals||Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Input/output|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Bits|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Binary|1. Computer fundamentals|computer-fundamentals|Short stage||0|binary|Review controls|Expand Eights, Twos, Ones|Guided|Route checked in browser, full interactions pending|
+|Bytes|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Hexadecimal|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Logic gates|1. Computer fundamentals|computer-fundamentals|Short stage||0|logic|Review controls|Expand Read A, Read B|Guided|Route checked in browser, full interactions pending|
+|Instructions|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Files|1. Computer fundamentals|computer-fundamentals|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Folders|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Laptop|2. Computer hardware|computer-fundamentals|Needs editorial review||0|laptop|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Keyboard|2. Computer hardware|laptop|Short stage||0|keyboard|Keep camera|Expand Press, Contact|Guided|Route checked in browser, full interactions pending|
+|Motherboard|2. Computer hardware|laptop|Needs editorial review||0|motherboard|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|CPU|2. Computer hardware|motherboard, instructions|Short stage||0|cpu|Keep camera|Expand Decode, Write back|Guided|Route checked in browser, full interactions pending|
+|Registers|2. Computer hardware|laptop|Short stage||0|registers|Keep camera|Expand Write|Guided|Route checked in browser, full interactions pending|
+|ALU|2. Computer hardware|laptop|Short stage||0|alu|Keep camera|Expand Operand A, Operand B|Guided|Route checked in browser, full interactions pending|
+|Cache|2. Computer hardware|cpu|Short stage||0|cache|Keep camera|Expand Check L2|Guided|Route checked in browser, full interactions pending|
+|CPU cores|2. Computer hardware|laptop|Short stage||0|cores|Keep camera|Expand Run, Save|Guided|Route checked in browser, full interactions pending|
+|Clock speed|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Threads|2. Computer hardware|laptop|Short stage||2|flow|Keep camera|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|RAM|2. Computer hardware|laptop|Short stage||0|ram|Keep camera|Expand Select|Guided|Route checked in browser, full interactions pending|
+|SSD|2. Computer hardware|laptop|Short stage||0|ssd|Keep camera|Expand Sense|Guided|Route checked in browser, full interactions pending|
+|GPU|2. Computer hardware|laptop|Short stage||0|gpu|Keep camera|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Battery|2. Computer hardware|laptop|Needs editorial review||0|battery|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Cooling|2. Computer hardware|laptop|Short stage||0|cooling|Keep camera|Expand Generate|Guided|Route checked in browser, full interactions pending|
+|Transistor|2. Computer hardware|laptop|Needs editorial review||0|transistor|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Semiconductor physics|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Lattice|Guided|Route checked in browser, full interactions pending|
+|Chip fabrication|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Processor families|2. Computer hardware|laptop|Short stage||3|flow|Keep camera|Expand Result|Guided|Route checked in browser, full interactions pending|
+|Instruction sets (ISA)|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Check|Guided|Route checked in browser, full interactions pending|
+|32-bit|2. Computer hardware|laptop|Needs editorial review||4|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|64-bit|2. Computer hardware|laptop|Needs editorial review||4|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|High-performance computing (HPC)|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|CUDA|2. Computer hardware|laptop|Needs editorial review||3|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Launching a game|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Storage, RAM, GPU|Guided|Route checked in browser, full interactions pending|
+|Operating systems|3. Operating systems|cpu, ram|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Kernels|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Processes|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Scheduling|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Run A|Guided|Route checked in browser, full interactions pending|
+|Memory management|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Request|Guided|Route checked in browser, full interactions pending|
+|Virtual memory|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand Address, Translate|Guided|Route checked in browser, full interactions pending|
+|File systems|3. Operating systems|operating-systems|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Drivers|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|System calls|3. Operating systems|operating-systems|Short stage||1|flow|Review controls|Expand User space, Check|Guided|Route checked in browser, full interactions pending|
+|Windows|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Linux|3. Operating systems|kernels|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|macOS|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Dual boot|3. Operating systems|operating-systems|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|GUI|4. Developer tools & command lines|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|CLI|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Terminal|4. Developer tools & command lines|gui, cli|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Shell|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|PowerShell|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|WSL|4. Developer tools & command lines|windows, linux, terminal, shell|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Environment variables|4. Developer tools & command lines|gui|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Shell scripting|4. Developer tools & command lines|gui|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Programming languages|5. Programming fundamentals|instructions|Short stage||0|flow|Review controls|Expand Source code, Language tool, Runtime, CPU|Guided|Route checked in browser, full interactions pending|
+|Compiler|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand Source, Parse, Transform|Guided|Route checked in browser, full interactions pending|
+|Interpreter|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Source, Dispatch|Guided|Route checked in browser, full interactions pending|
+|Python|5. Programming fundamentals|programming-languages, interpreter|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Java|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand Java source, Compiler, Virtual machine, CPU|Guided|Route checked in browser, full interactions pending|
+|JavaScript|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand User event, JavaScript, API request, Render|Guided|Route checked in browser, full interactions pending|
+|TypeScript|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand TypeScript source, Type check, JavaScript, Runtime|Guided|Route checked in browser, full interactions pending|
+|Data structures|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Algorithms|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|Package managers|6. Software development ecosystem|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|pip|6. Software development ecosystem|python, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|npm|6. Software development ecosystem|javascript, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Git|6. Software development ecosystem|files, folders|Short stage||0|git|Review controls|Expand Initial commit, Branch, Merge|Guided|Route checked in browser, full interactions pending|
+|GitHub|6. Software development ecosystem|git|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Open source|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Unit testing|6. Software development ecosystem|package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Computer networks|7. Networking & internet|computer-fundamentals|Short stage||1|flow|Review controls|Expand Sender, Address, Switch|Guided|Route checked in browser, full interactions pending|
+|Network switch|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Frame, Learn, Lookup|Guided|Route checked in browser, full interactions pending|
+|Router|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand Packet, Lookup|Guided|Route checked in browser, full interactions pending|
+|Internet|7. Networking & internet|networks|Short stage||0|network|Review controls|Expand Device, Router, Networks, Server, Response|Guided|Route checked in browser, full interactions pending|
+|DNS|7. Networking & internet|networks|Short stage||0|flow|Review controls|Expand Domain name, DNS servers|Guided|Route checked in browser, full interactions pending|
+|TCP|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand SYN, ACK|Guided|Route checked in browser, full interactions pending|
+|API|7. Networking & internet|internet, programming-languages|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Streaming a video|7. Networking & internet|internet, dns|Short stage||1|flow|Review controls|Expand DNS|Guided|Route checked in browser, full interactions pending|
+|Software architecture|8. Websites & applications|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Website|8. Websites & applications|dns, internet|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Frontend|8. Websites & applications|software-architecture|Short stage||0|flow|Review controls|Expand User, Browser, API, Render|Guided|Route checked in browser, full interactions pending|
+|Backend|8. Websites & applications|frontend, api|Short stage||0|flow|Review controls|Expand Request, Validation, Logic, Storage, Response|Guided|Route checked in browser, full interactions pending|
+|Node.js|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Web application|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Mobile apps|8. Websites & applications|software-architecture|Needs editorial review||2|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Desktop applications|8. Websites & applications|software-architecture|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Database|9. Data & databases|files|Short stage||0|database|Review controls|Expand Query, Engine, Storage / index, Result|Guided|Route checked in browser, full interactions pending|
+|SQLite|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|PostgreSQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|MySQL|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|MongoDB|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Redis|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|Data engineering|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Data science|9. Data & databases|database|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Virtual machines|10. Cloud & infrastructure|operating-systems|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Cloud computing|10. Cloud & infrastructure|virtual-machines|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Deployment|10. Cloud & infrastructure|virtual-machines|Short stage||0|flow|Review controls|Expand Source code, Build, Test, User|Guided|Route checked in browser, full interactions pending|
+|Docker|10. Cloud & infrastructure|operating-systems|Needs editorial review||0|containers|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Docker Compose|10. Cloud & infrastructure|docker|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Kubernetes|10. Cloud & infrastructure|docker|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Distributed systems|10. Cloud & infrastructure|virtual-machines|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|DevOps|10. Cloud & infrastructure|virtual-machines|Short stage||2|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|Monitoring|10. Cloud & infrastructure|deployment|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Artificial intelligence|11. Artificial intelligence|computer-fundamentals|Short stage||1|flow|Review controls|Expand Examples, Prediction|Guided|Route checked in browser, full interactions pending|
+|Classical AI|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Route checked in browser, full interactions pending|
+|Machine learning|11. Artificial intelligence|ai|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Supervised learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Unsupervised learning|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Training|11. Artificial intelligence|machine-learning|Short stage||1|flow|Review controls|Expand Example, Prediction, Loss|Guided|Route checked in browser, full interactions pending|
+|Inference|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input, Parameters, Predict, Output|Guided|Route checked in browser, full interactions pending|
+|Neural network|11. Artificial intelligence|machine-learning|Needs editorial review||0|neural|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Backpropagation|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Forward, Chain rule|Guided|Route checked in browser, full interactions pending|
+|Deep learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Computer vision|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result, Check|Guided|Route checked in browser, full interactions pending|
+|NLP|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|Semi-supervised learning|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|Self-supervised learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Reinforcement learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Online learning|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Active learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|Transfer learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|Federated learning|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|Continual learning|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Linear regression|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Logistic regression|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Polynomial regression|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Decision trees|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Random forest|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|Support vector machines (SVM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|K-nearest neighbors (KNN)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem|Guided|Route checked in browser, full interactions pending|
+|Naive Bayes|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|K-means clustering|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|Hierarchical clustering|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|DBSCAN|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Principal component analysis (PCA)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|Gaussian mixture models (GMM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Isolation forest|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Hidden Markov models (HMM)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Gradient boosting|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|AdaBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|XGBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|LightGBM|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|CatBoost|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|Multilayer perceptron (MLP)|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|CNN|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Result|Guided|Route checked in browser, full interactions pending|
+|RNN|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Long short-term memory (LSTM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Gated recurrent unit (GRU)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Autoencoders|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Variational autoencoders (VAE)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|Generative adversarial networks (GAN)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Diffusion models|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Graph neural networks (GNN)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Mixture of experts (MoE)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|State space models (SSM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Small language models (SLM)|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Vision language models (VLM)|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Speech recognition|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|Recommendation systems|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Knowledge graphs|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input|Guided|Route checked in browser, full interactions pending|
+|Quantization|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Problem|Guided|Route checked in browser, full interactions pending|
+|Knowledge distillation|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Result|Guided|Route checked in browser, full interactions pending|
+|AI evaluation|11. Artificial intelligence|ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|MLOps|11. Artificial intelligence|ai|Short stage||3|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|AI safety and alignment|11. Artificial intelligence|ai|Short stage||2|flow|Review controls|Expand Input, Method, Result|Guided|Route checked in browser, full interactions pending|
+|Generative AI|12. Generative AI|neural-network|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|LLM|12. Generative AI|generative-ai|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Embeddings|12. Generative AI|generative-ai|Short stage||0|vectors|Review controls|Expand Input, Model, Vector space, Similarity|Guided|Route checked in browser, full interactions pending|
+|Attention|12. Generative AI|generative-ai|Short stage||0|flow|Review controls|Expand Query, Keys, Values|Guided|Route checked in browser, full interactions pending|
+|Transformer|12. Generative AI|attention|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|GPT|12. Generative AI|llm, transformer|Needs editorial review||2|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Claude|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Model|Guided|Route checked in browser, full interactions pending|
+|Gemini|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Model|Guided|Route checked in browser, full interactions pending|
+|Grok|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Llama|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Model|Guided|Route checked in browser, full interactions pending|
+|Vector database|12. Generative AI|generative-ai|Short stage||0|vectors|Review controls|Expand Store, Query, Search, Retrieve|Guided|Route checked in browser, full interactions pending|
+|RAG|12. Generative AI|llm, embeddings, vector-database|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Fine-tuning|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Check|Guided|Route checked in browser, full interactions pending|
+|AI agents|12. Generative AI|generative-ai|Short stage||0|flow|Review controls|Expand Goal, Model, Tool call, Observation|Guided|Route checked in browser, full interactions pending|
+|Agentic AI|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Asking an AI assistant|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Input, Network, Server|Guided|Route checked in browser, full interactions pending|
+|Multimodal AI|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Image generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Video generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Route checked in browser, full interactions pending|
+|Audio generation|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Text-to-speech (TTS)|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Method, Result|Guided|Route checked in browser, full interactions pending|
+|Embedding models|12. Generative AI|generative-ai|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|LLMOps|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Mistral|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Mixtral|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|DeepSeek|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Qwen|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Gemma|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Phi|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|BERT|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|RoBERTa|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input|Guided|Route checked in browser, full interactions pending|
+|T5|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Falcon|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|CLIP|12. Generative AI|generative-ai|Short stage||3|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Whisper|12. Generative AI|generative-ai|Short stage||2|flow|Review controls|Expand Input, Model|Guided|Route checked in browser, full interactions pending|
+|Authentication|13. Cybersecurity|networks|Short stage||0|flow|Review controls|Expand User, Credential, Verify, Session|Guided|Route checked in browser, full interactions pending|
+|Encryption|13. Cybersecurity|authentication|Short stage||0|flow|Review controls|Expand Plaintext, Encrypt, Ciphertext, Decrypt|Guided|Route checked in browser, full interactions pending|
+|Firewall|13. Cybersecurity|authentication|Short stage||1|flow|Review controls|Expand Packet, Rule, Decision|Guided|Route checked in browser, full interactions pending|
+|Sensors|14. Connected & emerging technology|input-output|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Microcontrollers|14. Connected & emerging technology|sensors|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Embedded systems|14. Connected & emerging technology|sensors|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|IoT|14. Connected & emerging technology|sensors, microcontrollers|Short stage||0|flow|Review controls|Expand Sensor, Controller, Network, Cloud service, Dashboard|Guided|Route checked in browser, full interactions pending|
+|Robotics|14. Connected & emerging technology|sensors|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
+|Blockchain|14. Connected & emerging technology|sensors|Short stage||0|flow|Review controls|Expand Proposed record, Validation, Block, Agreement|Guided|Route checked in browser, full interactions pending|
+|Quantum computing|14. Connected & emerging technology|sensors|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |ROM|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |HDD|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |CPU generations|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|

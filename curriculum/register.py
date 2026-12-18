@@ -31,7 +31,7 @@ for key,s,category,needs,name,model,cards,trace in rows:
     count=sql.execute('select count(*) from repetitions where lesson=?',(key,)).fetchone()[0]
     shallow=[x[0] for x in trace if len(x[2].split())<9]
     review='Expand '+', '.join(shallow) if shallow else 'Check transfer question with a beginner'
-    report.append(f"|{name}|{s}. {category}|{', '.join(needs)}|{'Short stage' if shallow else 'Needs editorial review'}|{', '.join(sorted(terms))}|{count}|{model}|{'Keep camera' if s==2 else 'Review controls'}|{review}|Guided|Structure passed, interactions pending|")
+    report.append(f"|{name}|{s}. {category}|{', '.join(needs)}|{'Short stage' if shallow else 'Needs editorial review'}|{', '.join(sorted(terms))}|{count}|{model}|{'Keep camera' if s==2 else 'Review controls'}|{review}|Guided|Route checked in browser, full interactions pending|")
 for c in catalogue:
     if not c['id']:
         report.append(f"|{c['topic']}|{c['domain']}|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|")
