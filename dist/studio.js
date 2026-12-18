@@ -1,3 +1,7 @@
+import {trials} from './playground.js'
+import {internals,moreBranches} from './inside.js'
+import {laboratory} from './laboratory.js'
+import {chapters} from './chapters.js'
 import {experiment} from './experiment.js'
 import compiled from './compiled.js'
 import {byId} from './data.js'
@@ -28,8 +32,9 @@ const extra={
 }
 const tree={
  laptop:'motherboard gpu ssd battery cooling keyboard',motherboard:'cpu ram ssd',cpu:'cpu-cores control-unit decoder execution registers cache', 'cpu-cores':'control-unit execution registers cache',execution:'alu',cache:'l1 l2 l3',
- 'operating-systems':'kernel file-systems driver',kernels:'processes scheduling drivers',windows:'kernels processes drivers',macos:'kernels processes drivers',kernel:'scheduling virtual-memory system-calls',linux:'kernel shell file-systems',python:'tokenizer compiler interpreter operating-systems',gpt:'tokenizer embeddings transformer output',transformer:'attention',llm:'tokenizer embeddings transformer output','web-application':'frontend backend authentication database','desktop-applications':'gui processes file-systems','software-architecture':'web-application mobile-apps desktop-applications',website:'frontend backend database',backend:'api database',database:'index',internet:'dns router tcp',dns:'resolver',rag:'embeddings vector-database llm', 'cloud-computing':'virtual-machines docker networks', 'machine-learning':'training inference','neural-network':'training backpropagation inference'
+ 'operating-systems':'kernel file-systems driver',kernels:'processes scheduling drivers',windows:'kernels processes drivers',macos:'kernels processes drivers',kernel:'scheduling virtual-memory system-calls',linux:'kernel shell file-systems',python:'tokenizer compiler interpreter operating-systems',gpt:'tokenizer embeddings transformer output','generative-ai':'llm diffusion-models',transformer:'attention',llm:'tokenizer embeddings transformer output','web-application':'frontend backend authentication database','desktop-applications':'gui processes file-systems','software-architecture':'web-application mobile-apps desktop-applications',website:'frontend backend database',backend:'api database',database:'index',internet:'dns router tcp',dns:'resolver',rag:'embeddings vector-database llm', 'cloud-computing':'virtual-machines docker networks', 'machine-learning':'training inference','neural-network':'training backpropagation inference'
 }
+Object.assign(extra,internals);Object.assign(tree,moreBranches)
 const name=id=>extra[id]?.[0]||byId[id].name
 function children(id){return tree[id]?.split(' ')||[]}
 const visits=new Map()
@@ -125,6 +130,13 @@ export function studio(l,open,controller,hardware){
  }
  const story=trace.map((r,k)=>(k===0?q+' '+opening+' ':k===trace.length-1?'Now look at the result. ':'')+r[0]+'. '+r[2])
  voiceControl=reader(audio,[['Guided explanation',story]],make,i=>{if(i<=(demoUI.limit?.()??trace.length-1))show(i)},stop,()=>demoUI.limit?.()??trace.length-1)
+ laboratory(unit,l.id)
+ for(const [name,id,path,task] of trials)if(id===l.id){const d=closeAction(unit,"Playground · "+name);make(d,"strong",path);make(d,"p",task);make(d,"p","Compare your two outcomes. Which step explains the difference? "+l.failure)}
+ if(chapters[l.id]){
+ const reading=make(unit,'article');reading.className='chapter'
+ make(reading,'h3',l.id==='laptop'?'How a Laptop Works — From User Input to Hardware Execution':'Under the surface')
+ chapters[l.id].forEach(([title,...copy],i)=>{const d=closeAction(reading,title);d.open=i===0;copy.forEach(s=>make(d,'p',s))})
+ }
  const article=make(unit,'article')
  if(spec)paragraph(article,spec.end)
  else{
@@ -198,3 +210,4 @@ export function studio(l,open,controller,hardware){
  const ref=l.record?.source
  if(ref?.startsWith('https://')){const a=make(unit,'a','Further reading');a.href=ref;a.target='_blank';a.rel='noopener'}
 }
+export {tree,extra}

@@ -72,9 +72,9 @@ function book(host,id){
  let hits=search(query,filters)
  if(/^\d+$/.test(preferred)&&commands[preferred]&&!hits.includes(commands[preferred])){hits=search('');find.value=query='';for(const k in filters)delete filters[k];bar.querySelectorAll('select').forEach(e=>e.value='')}
  count.textContent=hits.length+' examples · alphabetical within matches';list.replaceChildren();view.replaceChildren()
- if(!hits.length){window.history.replaceState(null,'',destination('reference'));el(view,'p','No match. Remove a filter or try a task such as “copy”.');return}
+ if(!hits.length){window.history.replaceState(window.history.state,'',destination('reference'));el(view,'p','No match. Remove a filter or try a task such as “copy”.');return}
  let chosen=hits.find(x=>String(x.id)===preferred)||hits[0]
- function focus(r){chosen=r;explain(view,r);for(const b of list.children)b.setAttribute('aria-pressed',b.dataset.id===String(r.id));window.history.replaceState(null,'',destination('reference',r.id))}
+ function focus(r){chosen=r;explain(view,r);for(const b of list.children)b.setAttribute('aria-pressed',b.dataset.id===String(r.id));window.history.replaceState(window.history.state,'',destination('reference',r.id))}
  for(const r of hits){
  const b=btn(list,'',()=>focus(r));b.dataset.id=r.id;el(b,'code',r.name);el(b,'small',r.tool)
  }

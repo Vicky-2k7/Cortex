@@ -92,3 +92,4 @@ body:is([data-page=roadmap],[data-page=explorer]) #workspace{width:min(1160px,10
 #studio #unit .layer-map button{width:min(95%,440px);text-align:center;margin:0;transition:background .3s}
 #studio #unit .layer-map button[aria-pressed=true]{background:#184846}
 @media(max-width:520px){.notebook{width:94%}.shop-face{padding:10px}.search-strip{font-size:13px}}
+#journeyBox button[aria-pressed=true]{border-color:#76edc5;color:#76edc5}

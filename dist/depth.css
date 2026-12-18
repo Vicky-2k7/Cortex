@@ -1,0 +1,34 @@
+#visitControls{display:flex;gap:8px;flex-wrap:wrap;margin:0 auto 10px;max-width:970px}
+#visitControls:has(button[hidden]+button[hidden]){display:none}
+#visitControls [hidden]{display:none}
+#nextLesson{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+#studio #unit .mathlab{margin:20px 0;border:1px solid #2e5268;border-radius:13px;padding:15px 20px;background:linear-gradient(135deg,#102535,#091623)}
+#studio #unit .mathlab summary{font-size:20px;color:#ddfafc;font-weight:600}
+.parameters,.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:16px;margin:18px 0}
+#studio .parameters label{font-size:14px;margin:0;color:#bdcedc}
+#studio .parameters select,#studio .parameters input{width:100%;display:block;margin:6px 0;padding:9px}
+#studio .parameters strong{color:#9becdf;font:600 15px monospace}
+#studio .mathlab output{display:block;white-space:normal;color:inherit}
+.figures>div{border-left:2px solid #65e4da;padding:6px 14px;background:#091925}
+.figures>div+div{border-color:#efbe73}
+.figures span,.figures strong{display:block}
+.figures span{color:#a9becf;font:14px system-ui}
+.figures strong{margin-top:6px;color:#87e9db;font:600 clamp(22px,3vw,31px) system-ui;font-variant-numeric:tabular-nums}
+.figures>div+div strong{color:#ffce85}
+#studio .mathlab pre{white-space:pre-wrap;line-height:1.7;color:#deecff}
+#studio .mathlab meter{display:block;width:100%;height:14px}
+#studio .mathlab button{margin-top:14px}
+#studio #unit .chapter{max-width:80ch}
+#studio #unit .chapter summary{line-height:1.5;font-weight:500;color:#bedbf7}
+#studio #unit .chapter details[open] summary{color:#8be2d9}
+#atmosphere{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.18}
+#workspace{position:relative}
+#ambientSwitch{font:13px system-ui;color:#aecbd8;margin-left:auto}
+#ambientSwitch input{accent-color:#75ddcf}
+#ambientSwitch[hidden]{display:none}
+#visitControls:has(#ambientSwitch:not([hidden])){display:flex}
+#journeyBox{margin:8px 0 14px;padding:10px;border-left:2px solid #69e1d0;color:#cae2f1;line-height:1.6}
+#journeyBox select{padding:9px;background:#0e2030;color:#d8f0fa;border:1px solid #365165;max-width:100%;border-radius:6px}
+#journeyBox p{margin:10px 0}
+#journeyBox button{margin:4px}
+@media(max-width:640px){#studio #unit .mathlab{padding:12px}.figures{grid-template-columns:1fr 1fr;gap:6px}.figures>div{padding:8px}.figures strong{font-size:19px}#atmosphere{opacity:.11}}

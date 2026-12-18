@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#06121d"><meta name="description" content="Cortex — Transform curiosity into mastery. Explore technology through interactive models and guided experiments.">
 <title>Cortex — Technical Learning Environment</title>
 <link rel="stylesheet" href="./styles.css">
-<link rel="stylesheet" href="./upgrade.css"><link rel="icon" href="./cortex.svg"><link rel="stylesheet" href="./lab.css"><link rel="stylesheet" href="./studio.css"><link rel="stylesheet" href="./journey.css"></head>
+<link rel="stylesheet" href="./upgrade.css"><link rel="icon" href="./cortex.svg"><link rel="stylesheet" href="./lab.css"><link rel="stylesheet" href="./studio.css"><link rel="stylesheet" href="./journey.css"><link rel="stylesheet" href="./depth.css"></head>
 <body>
 <header class="topbar">
   <button class="mobile-menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
@@ -19,9 +19,9 @@
 <div id="domainList"></div>
 <div class="sidebar-foot"><div class="status-indicator"><i></i><span>On this device</span></div><button id="soundToggle" class="quiet">Sound: off</button></div>
 </aside>
-<main id="workspace"><section id="roadmap" class="page"></section><section class="page" id="terminal"></section>
+<main id="workspace"><div id="visitControls"><button id="backBtn" class="outline" hidden>‹ Back</button><button id="forwardBtn" class="outline" hidden>Forward ›</button><label id="ambientSwitch" hidden><input type="checkbox" id="ambient"> Background motion</label></div><section id="roadmap" class="page"></section><section class="page" id="terminal"></section>
 <section id="explorer" class="page active">
-<div class="command-head"><div><div class="breadcrumb" id="breadcrumb"></div><h1 id="sceneTitle">Laptop</h1><p id="sceneSubtitle"></p></div><button id="backBtn" class="outline back" hidden>‹ Back</button></div>
+<div class="command-head"><div><div class="breadcrumb" id="breadcrumb"></div><h1 id="sceneTitle">Laptop</h1><p id="sceneSubtitle"></p></div></div>
 <div class="lab-grid">
 <div class="lab">
   <div class="scene-frame" id="sceneFrame">
@@ -39,7 +39,7 @@
     <button class="tool" id="zoomIn"><span>＋</span><b>Zoom in</b></button>
     <button class="tool" id="modelFocus"><span>◎</span><b>Magnify</b></button>
   </div>
-  <div class="switches"><button id="wide">Fullscreen</button><label><input id="labels" type="checkbox" checked> Labels</label><label><input id="edges" type="checkbox" checked> Connections</label><label><input id="flow" type="checkbox" checked> Signals</label><span id="key"></span></div><div id="inspection" hidden></div><div id="sequence"></div><section id="studio" aria-label="Guided lesson"><div id="unit"></div></section><div id="hands" hidden></div><div id="simulation" class="simulation" hidden></div>
+  <div class="switches"><button id="wide">Fullscreen</button><label><input id="labels" type="checkbox" checked> Labels</label><label><input id="edges" type="checkbox" checked> Connections</label><label><input id="flow" type="checkbox" checked> Signals</label><span id="key"></span></div><div id="inspection" hidden></div><div id="journeyBox" hidden></div><div id="sequence"></div><section id="studio" aria-label="Guided lesson"><div id="unit"></div></section><div id="hands" hidden></div><div id="simulation" class="simulation" hidden></div>
   <section id="study"></section>
 </div>
 <section class="finish"><details><summary>Check your understanding</summary><div class="quiz" id="quiz"></div></details>
@@ -50,7 +50,7 @@
 </section>
 <section id="universe" class="page">
 <div class="page-heading"><div class="eyebrow">KNOWLEDGE MAP</div><h1>The Technology Universe</h1><p>Select a domain and explore interconnected technologies.</p></div>
-<div class="universe-scene"><canvas id="universeCanvas" aria-label="Interactive 3D map of technology domains"></canvas><div class="universe-overlay"><span class="live"><i></i> ORBITAL MAP</span><p>Drag to rotate · Select a domain</p></div></div><div id="universeGrid" class="domain-grid"></div><div class="page-heading playground-heading"><div class="eyebrow">EXPERIMENT ROADMAP</div><h2>Tech Playground</h2><p>The 36 project-driven experiments, with visual prerequisites ready to explore where available.</p></div><div id="playgroundGrid" class="catalog-grid"></div>
+<div class="universe-scene"><canvas id="universeCanvas" aria-label="Interactive 3D map of technology domains"></canvas><div class="universe-overlay"><span class="live"><i></i> ORBITAL MAP</span><p>Drag to rotate · Select a domain</p></div></div><div id="universeGrid" class="domain-grid"></div><div class="page-heading playground-heading"><div class="eyebrow">EXPERIMENT ROADMAP</div><h2>Tech Playground</h2><p>38 guided exercises followed by the original 36 project ideas. Use paper or the indicated lesson tools. No software is installed.</p></div><div id="playgroundGrid" class="catalog-grid"></div>
 </section>
 <section id="catalogue" class="page">
 <div class="page-heading"><div class="eyebrow">KNOWLEDGE DATABASE</div><h1>Technology encyclopedia</h1><p>Search by name, abbreviation or the problem you want to solve.</p></div>

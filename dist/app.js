@@ -1,3 +1,6 @@
+import {trials} from './playground.js'
+import {trips} from './laptop-trip.js'
+import {enterRoute,bindNavigation} from './navigation.js'
 import {units,order,stage as sectionIndex,needs,lookup,roadmap,nextLesson} from './road.js'
 import {bench} from './workbench.js'
 import {studio,leave} from './studio.js'
@@ -22,7 +25,7 @@ const el=(tag,cls,text)=>{let e=document.createElement(tag);if(cls)e.className=c
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
 const write=(key,v)=>{try{localStorage.setItem(key,JSON.stringify(v))}catch{}};let done=read('tv-completed',[]),answers=read('tv-answers',{}),sound=read('tv-sound',false),lastId=read('tv-last','laptop');
 done=Array.isArray(done)?done.filter(id=>byId[id]):[];if(typeof answers!=='object'||!answers)answers={};
-let current=byId[lastId]||byId[order[0]],page='explorer',history=[],toastTimer,voice=null;
+let current=byId[lastId]||byId[order[0]],page='explorer',toastTimer,voice=null;
 const scene=new Scene($("scene"),$("componentLabels"),{onSelect:p=>selectPart(p)});
 const say=(text)=>{silence();if(!("speechSynthesis" in window)){toast("Speech playback is unavailable in this browser.");return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.rate=.92;window.speechSynthesis.speak(u)};
 const controller=lab(scene,()=>current,say);
@@ -34,16 +37,30 @@ function results(s){
  return [...ids.map(id=>({id,topic:byId[id].name,domain:byId[id].domain})),...find(catalogue,s,byId).filter(t=>!known.has(t.id))]
 }
 function findTopic(s){return results(s)[0]}
+let stopSky,skyVersion=0
+$('ambient').checked=read('cx-motion',true)&&!matchMedia('(prefers-reduced-motion: reduce)').matches
+function background(){
+ const version=++skyVersion
+ stopSky?.();stopSky=null
+ $('ambientSwitch').hidden=page!=='explorer'
+ if(page!=='explorer'||!$('ambient').checked||$('motion').checked)return
+ import('./atmosphere.js').then(({sky})=>{
+ if(version!==skyVersion)return
+ const canvas=document.createElement('canvas');canvas.id='atmosphere';canvas.setAttribute('aria-hidden','true')
+ document.querySelector('.shell').before(canvas);stopSky=sky(canvas,current)
+ })
+}
+$('ambient').onchange=()=>{write('cx-motion',$('ambient').checked);background()}
 function setPage(next,opts={}){
  if(!["roadmap","explorer","universe","catalogue","progress","terminal"].includes(next))return;
- page=next;
+ page=next;background();
  if(next==='roadmap')roadmap($('roadmap'),done,read('tv-last',null),openLesson,()=>{ $('catalogDomain').value='all';$('catalogSearch').value='';setPage('catalogue')})
  document.body.dataset.page=next;
  document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id===next));document.querySelectorAll("[data-page]").forEach(x=>x.classList.toggle("active",x.dataset.page===next));
  if(next!=="explorer")stopPlayback();else requestAnimationFrame(()=>scene.resize());
  if(next==="catalogue"){if(opts.domain)$("catalogDomain").value=opts.domain;renderCatalogue()}
  if(next==="terminal")developerLab();if(next==="progress")renderProgress();if(next==="universe")renderUniverse();
- $("sidebar").classList.remove("open");if(!opts.noHash)window.history.replaceState(null,"",next==="explorer"?"#lesson/"+current.id:"#"+next);window.scrollTo({top:0,behavior:"instant"});
+ $("sidebar").classList.remove("open");if(!opts.noHash)enterRoute(next==="explorer"?"#lesson/"+current.id:"#"+next);
 }
 function domainButton(d,large=false){
  const b=el("button",large?"domain-card":"domain-button");b.style.setProperty("--dcolor",d.color);b.setAttribute("aria-label",d.name);
@@ -59,12 +76,12 @@ function renderBread(){
  $('breadcrumb').replaceChildren(button('Roadmap','',()=>setPage('roadmap')),el('span','separator','›'),button((i+1)+' · '+units[i].title,'',()=>{
  setPage('roadmap');const item=$('roadmap').querySelectorAll('details')[i];item.open=true;item.scrollIntoView()
  }),el('span','separator','›'),el('span','',current.name))
- $('backBtn').hidden=!history.length
+
 }
 function openLesson(id,push=true){
  if(!byId[id])return
- visits.set(current.id,{y:scrollY,hands:$('hands')})
- if(push&&page==='explorer'&&current.id!==id)history.push(current.id)
+ if($('hands').childElementCount)visits.set(current.id,{y:scrollY,hands:$('hands')})
+
  stopPlayback();current=byId[id];write('tv-last',id);notifySound()
  setPage('explorer');renderLesson();renderSidebar()
 }
@@ -75,7 +92,7 @@ function renderLesson(){
  $('sceneType').textContent=d.name.toUpperCase()
  renderBread();renderQuiz()
  scene.setModel(makeModel(current));renderSim();$("explodeBtn").classList.add("active");$("explodeBtn").querySelector("b").textContent="Assemble";$("rotateBtn").classList.remove("active");$("modelFocus").classList.remove("active");$("sceneGuide").textContent=current.record?"Concept diagram · Select a step to follow the example":current.steps?"Drag to orbit · Select nodes · Run the simulation":"Drag to orbit · Scroll to zoom · Select a component";$("inspection").hidden=true
- const box=visits.get(current.id)?.hands||el('div');box.id='hands';$('hands').replaceWith(box);const beginner=current.id==='binary'||hardwareBasics.some(x=>x.id===current.id&&['Inside a calculation','Reading a byte','Finding saved work','Address width'].includes(x.group));box.hidden=!beginner&&!['rag','cpu','ram','gpu','tcp','quantum'].includes(current.id)
+ const box=visits.get(current.id)?.hands||el('div');box.id='hands';$('hands').replaceWith(box);const beginner=current.id==='binary'||hardwareBasics.some(x=>x.id===current.id&&['Inside a calculation','Reading a byte','Finding saved work','Address width'].includes(x.group));box.hidden=!beginner&&!['rag','gpu','quantum'].includes(current.id)
  if(!box.childElementCount&&!box.hidden){if(beginner)basicLab(current.id,box);else if(current.id==='rag')mount(box,controller);else{const id=current.id;import('./try.js').then(m=>m.interactive(id,box))}}
  const physical=!current.steps&&!['binary','logic'].includes(current.model)
  const lab=$('sceneFrame').parentElement
@@ -84,6 +101,8 @@ function renderLesson(){
  $('study').replaceChildren();bench(current,$('study'))
  $('studio').dataset.area=current.domain
  controller.init()
+ $('journeyBox').hidden=current.id!=='laptop'
+ if(current.id==='laptop')trips($('journeyBox'),scene,controller)
  if(!physical&&current.id!=='rag'){
  const experiment=$('labInput')
  if(experiment.childElementCount&&!['training','neural-network','inference','backpropagation'].includes(current.id))$('study').append(experiment)
@@ -112,8 +131,8 @@ function renderQuiz(){
  const isDone=done.includes(current.id)
  $('completeBtn').disabled=isDone;$('completeBtn').textContent=isDone?'✓ Completed':'Mark lesson complete'
  $('completeHint').textContent=isDone?'Saved on this device.':''
- const next=nextLesson([...done,current.id],current.id)
- $('nextLesson').replaceChildren(button(next?'Next · '+byId[next].name:'Return to roadmap','outline',()=>next?openLesson(next):setPage('roadmap')))
+ const idx=order.indexOf(current.id),previous=order[idx-1],next=order[idx+1]
+ $('nextLesson').replaceChildren(...(previous?[button('Previous lesson · '+byId[previous].name,'outline',()=>openLesson(previous))]:[]),button(next?'Next lesson · '+byId[next].name:'Return to roadmap','outline',()=>next?openLesson(next):setPage('roadmap')))
 
 }
 let jump
@@ -133,7 +152,7 @@ function renderCatalogue(){
  if(!found.length)grid.append(el("p","sub","No matching concepts. Try another search."));
 }
 function renderProgress(){let ready=lessons.length,finished=done.length;const rows=[["Interactive lessons",ready],["Completed lessons",finished],["Completion",Math.round(finished/ready*100)+"%"]];$("progressCards").replaceChildren(...rows.map(([label,number])=>{let d=el("div","progress-card");d.append(el("span","sub",label),el("strong","",number));return d}));$("progressDomains").replaceChildren(...domains.map(domain=>{let avail=lessons.filter(l=>l.domain===domain.id),num=avail.filter(l=>done.includes(l.id)).length;let d=el("div","progress-row");let top=el("div","row-head");top.append(el("span","",domain.name),el("span","sub",num+" / "+avail.length+" interactive lessons"));let bar=el("div","bar");let fill=el("i");fill.style.width=(avail.length?num/avail.length*100:0)+"%";bar.append(fill);d.append(top,bar);return d}))}
-function renderUniverse(){$("universeGrid").replaceChildren(...domains.map(d=>domainButton(d,true)));$("playgroundGrid").replaceChildren(...playground.map(([name,id])=>{const card=el("div","catalog-item "+(id?"ready":"planned"));card.append(el("span","status-pill "+(id?"ready":""),id?"Related lesson available":"Experiment planned"),el("h3","",name),el("p","",id?"Explore the foundation. The full hands-on experiment is planned.":"The hands-on experiment is not yet published."));if(id)card.append(button("Open "+byId[id].name,"",()=>openLesson(id)));return card}));drawUniverse()}
+function renderUniverse(){$("universeGrid").replaceChildren(...domains.map(d=>domainButton(d,true)));$("playgroundGrid").replaceChildren(...trials.concat(playground).map(([name,id,path,task])=>{const card=el("div","catalog-item "+(id?"ready":"planned"));card.append(el("span","status-pill "+(id?"ready":""),id?"Related lesson available":"Experiment planned"),el("h3","",name),el("p","",task?path+" · "+task:id?"Explore the foundation. The full hands-on experiment is planned.":"The hands-on experiment is not yet published."));if(id)card.append(button("Open "+byId[id].name,"",()=>openLesson(id)));return card}));drawUniverse()}
 let universeYaw=.15,universePitch=.4,universeHit=[];const uCanvas=$("universeCanvas"),uCtx=uCanvas.getContext("2d");
 function drawUniverse(){if(page!=="universe")return;const r=uCanvas.getBoundingClientRect();if(r.width<1)return;const d=Math.min(2,devicePixelRatio||1);uCanvas.width=r.width*d;uCanvas.height=r.height*d;uCtx.setTransform(d,0,0,d,0,0);let w=r.width,h=r.height,scale=Math.min(w,h)*.31;const project=(x,y,z)=>{let a=x*Math.cos(universeYaw)-z*Math.sin(universeYaw),b=x*Math.sin(universeYaw)+z*Math.cos(universeYaw);return{x:w/2+a*scale,y:h/2-(y*Math.cos(universePitch)-b*Math.sin(universePitch))*scale,z:b,scale:1+b*.17}};uCtx.clearRect(0,0,w,h);universeHit=[];
  let nodes=domains.map((dom,i)=>{let angle=i*Math.PI*2/domains.length;let pos=project(Math.cos(angle),Math.sin(i*1.7)*.24,Math.sin(angle));return{...pos,dom}});const core=project(0,0,0);
@@ -157,7 +176,7 @@ function startRecognition(){const Rec=window.SpeechRecognition||window.webkitSpe
 document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.page==="catalogue"){$("catalogDomain").value="all";$("catalogSearch").value="";$("catalogStatus").value="ready"}setPage(b.dataset.page);renderSidebar()}));
 $("brand")?.addEventListener("click",()=>setPage("explorer"));document.querySelector(".brand").addEventListener("click",e=>{e.preventDefault();setPage("roadmap")});
 $("menuBtn").addEventListener("click",()=>$("sidebar").classList.toggle("open"));
-$("backBtn").addEventListener("click",()=>{let id=history.pop();if(id)openLesson(id,false)});
+
 $("explodeBtn").addEventListener("click",()=>{const state=scene.toggleExplosion();$("explodeBtn").classList.toggle("active",state);$("explodeBtn").querySelector("b").textContent=state?"Assemble":"Explode";notifySound()});
 $("rotateBtn").addEventListener("click",()=>{scene.orbit=!scene.orbit;$("rotateBtn").classList.toggle("active",scene.orbit)});
 $("zoomOut").addEventListener("click",()=>scene.setZoom(scene.aim*.84));$("zoomIn").addEventListener("click",()=>scene.setZoom(scene.aim*1.19));
@@ -170,9 +189,14 @@ $("searchBtn").addEventListener("click",()=>openCommand(false));$("voiceBtn").ad
 $("commandInput").addEventListener("input",renderCommand);$("commandInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();command(e.target.value)}});document.addEventListener("keydown",e=>{if(!document.querySelector("#gate").open&&e.key==="/"&&!["INPUT","TEXTAREA"].includes(document.activeElement?.tagName)){e.preventDefault();openCommand(false)}});
 $("catalogDomain").append(new Option("All domains","all"),...domains.map(d=>new Option(d.name,d.id)));["catalogSearch","catalogDomain","catalogStatus"].forEach(id=>$(id).addEventListener(id==="catalogSearch"?"input":"change",renderCatalogue));
 window.addEventListener("pagehide",()=>{stopPlayback();voice?.abort();scene.orbit=false})
-window.addEventListener("hashchange",()=>{let h=window.location.hash.slice(1);if(h.startsWith("terminal/"))return setPage("terminal",{noHash:true});if(h.startsWith("lesson/")&&byId[h.slice(7)])openLesson(h.slice(7),false);else if(["roadmap","explorer","universe","catalogue","progress","terminal"].includes(h))setPage(h,{noHash:true})});
-$("catalogStatus").value="ready";const initial=location.hash.slice(1);if(initial.startsWith("lesson/")&&byId[initial.slice(7)])current=byId[initial.slice(7)];if(initial.startsWith("lesson/"))write("tv-last",current.id);renderSidebar();renderLesson();if(initial.startsWith("terminal/"))setPage("terminal",{noHash:true});else if(["roadmap","universe","catalogue","progress","terminal"].includes(initial))setPage(initial);else setPage(initial.startsWith("lesson/")||initial==="explorer"?"explorer":"roadmap");
-
+$('catalogStatus').value='ready'
+renderSidebar()
+bindNavigation(h=>{
+ if(h.startsWith('lesson/')&&byId[h.slice(7)])return openLesson(h.slice(7),false)
+ if(h==='explorer')return openLesson(current.id,false)
+ const route=h.split('/')[0]
+ setPage(['universe','catalogue','progress','terminal'].includes(route)?route:'roadmap',{noHash:true})
+},()=>{ $('catalogSearch').value='';$('catalogStatus').value='ready';setPage('catalogue',{domain:current.domain}) })
 function command(raw){
  const q=raw.trim().toLowerCase().replace(/[.!?]+$/,'').replace(/\b(c p u|g p u|r a m|a p i|s s d|r a g)\b/g,v=>v.replaceAll(' ',''))
  const close=()=>$('commandDialog').close()
@@ -186,7 +210,7 @@ function command(raw){
 $('view').onchange=e=>{scene.view=e.target.value;$('cut').hidden=scene.view!=='Section';scene.cut=+$('cut').value}
 $('cut').oninput=e=>scene.cut=+e.target.value
 $('motion').checked=scene.reduced
-$('motion').onchange=e=>{scene.reduced=e.target.checked;document.body.classList.toggle('still',scene.reduced);scene.orbit=false}
+$('motion').onchange=e=>{scene.reduced=e.target.checked;background();document.body.classList.toggle('still',scene.reduced);scene.orbit=false}
 
 $('labels').onchange=e=>$('componentLabels').hidden=!e.target.checked
 $('edges').onchange=e=>scene.noEdges=!e.target.checked

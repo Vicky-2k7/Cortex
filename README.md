@@ -67,3 +67,9 @@ Of 571 catalogue entries, 359 are planned. The roadmap counts only the 212 avail
 ## Licensing
 
 No project license is declared. Third-party tools and documentation retain their respective terms.
+
+## Experiments and coverage
+
+Thirteen adjustable models cover memory, processors, attention, transfer time, package constraints and operating systems. The RAM lab separates bandwidth from first-data delay. Tech Playground connects 38 guided exercises to lessons, including paper traces that require no installed services.
+
+The curriculum review in curriculum/Review.md explains how to interpret the detailed coverage tables. A successful route check leaves editorial and learner review open.

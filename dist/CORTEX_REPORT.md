@@ -1,4 +1,10 @@
-# Cortex 10 • Delivery and acceptance review
+# Cortex 11 • Delivery and acceptance review
+
+## Current review
+
+Thirteen adjustable models, 38 guided exercises, expanded reading in 15 lessons, nested hardware exploration, browser history and laptop scenarios extend the previous release. All 212 lesson headings were checked in the rendered site. The RAM example returned 89.6 GB/s and 14.29 ns. Single channel returned 44.8 GB/s with unchanged CAS delay. Full recursive verification remains open. See curriculum/Review.md in the repository for the second gap analysis.
+
+## Historical release 10
 
 ## Release scope
 

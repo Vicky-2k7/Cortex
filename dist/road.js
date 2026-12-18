@@ -1,3 +1,4 @@
+import {chapters} from './chapters.js'
 import {lessonsByExample} from './scenarios.js'
 import {stages} from './traces.js'
 import {lessons,byId} from './data.js'
@@ -33,7 +34,7 @@ export function needs(id){
  return ({laptop:['computer-fundamentals'],gui:['operating-systems'],'programming-languages':['instructions'],'package-managers':['programming-languages'],networks:['computer-fundamentals'],'software-architecture':['programming-languages'],database:['files'],'virtual-machines':['operating-systems'],ai:['computer-fundamentals'],'generative-ai':['neural-network'],authentication:['networks'],sensors:['input-output']})[id]||[]
 }
 const aliases={wsl:'Windows Subsystem for Linux Bash Windows Linux terminal shell',cpu:'central processing unit processor',gpu:'graphics processing unit',ram:'random access memory',api:'application programming interface weather hyderabad',iot:'internet of things smart watering',video:'video streaming YouTube buffering',rag:'retrieval augmented generation ask your PDF',llm:'large language model',gpt:'generative pre trained transformer',cli:'command line interface',gui:'graphical user interface','operating-systems':'OS',git:'version control branches commits',terminal:'command prompt console mkdir',ai:'artificial intelligence','machine-learning':'ML','deep-learning':'DL'}
-const full=new Map(lessons.map(l=>[l.id,[l.name,l.search,lessonsByExample[l.id],...stages(l,course(l),0).flat(),aliases[l.id],l.definition,l.example,l.failure,...course(l).flat(2)].join(' ').toLowerCase()]))
+const full=new Map(lessons.map(l=>[l.id,[l.name,l.search,...(chapters[l.id]||[]).flat(),lessonsByExample[l.id],...stages(l,course(l),0).flat(),aliases[l.id],l.definition,l.example,l.failure,...course(l).flat(2)].join(' ').toLowerCase()]))
 export function lookup(q){
  const words=q.trim().toLowerCase().split(/\s+/)
  return order.filter(k=>words.every(w=>full.get(k).includes(w))).sort((a,b)=>score(b)-score(a))

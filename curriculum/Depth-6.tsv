@@ -1,0 +1,947 @@
+Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	Experiment	Status	Verification
+Folders / Inside / Problem	computer-fundamentals	folders · 88 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Folders / Inside / Input	computer-fundamentals	folders · 74 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Folders / Inside / Method	computer-fundamentals	folders · 116 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Folders / Inside / Result	computer-fundamentals	folders · 85 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Folders / Inside / Check	computer-fundamentals	folders · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Folders / Real use / Try it in context	computer-fundamentals	folders · 277 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Folders / Real use / From inside Maths, how could you reach the Physics note?	computer-fundamentals	folders · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Folders / Real use / Predict the steps	computer-fundamentals	folders · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Folders / Advanced / Under the surface	computer-fundamentals	folders · 197 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Folders / Advanced / Choice and trade-off	computer-fundamentals	folders · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Folders / Advanced / Explain it back	computer-fundamentals	folders · 125 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Parts / RAM	laptop	ram	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+32-bit / Parts / 64-bit	laptop	64-bit	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+32-bit / Start here / Where does the four gigabyte figure for 32-bit addresses come from?	laptop	32-bit · 46 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Start here / Before we begin	laptop	32-bit · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Start here / What counts as information?	laptop	32-bit · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Building blocks / Who gives the instructions?	laptop	32-bit · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Building blocks / How can a machine keep a letter?	laptop	32-bit · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Building blocks / Who does the work?	laptop	32-bit · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Building blocks / Where do instructions wait?	laptop	32-bit · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Building blocks / What moves inside a wire?	laptop	32-bit · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Core idea / 32-bit	laptop	32-bit · 123 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Core idea / What goes in?	laptop	32-bit · 113 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Core idea / Connect the clues	laptop	32-bit · 133 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Inside / Problem	laptop	32-bit · 123 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Inside / Input	laptop	32-bit · 113 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Inside / Method	laptop	32-bit · 84 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Inside / Result	laptop	32-bit · 91 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Inside / Check	laptop	32-bit · 166 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Real use / Try it in context	laptop	32-bit · 290 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Real use / Would one more address bit add one byte or double the space?	laptop	32-bit · 166 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Real use / Predict the steps	laptop	32-bit · 46 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+32-bit / Advanced / Under the surface	laptop	32-bit · 193 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Advanced / Choice and trade-off	laptop	32-bit · 166 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+32-bit / Advanced / Explain it back	laptop	32-bit · 144 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Parts / RAM	laptop	ram	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+64-bit / Parts / 32-bit	laptop	32-bit	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+64-bit / Start here / Does a 64-bit laptop finish every job twice as fast?	laptop	64-bit · 64 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+64-bit / Start here / Before we begin	laptop	64-bit · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Start here / What counts as information?	laptop	64-bit · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Building blocks / Who gives the instructions?	laptop	64-bit · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Building blocks / How can a machine keep a letter?	laptop	64-bit · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Building blocks / Who does the work?	laptop	64-bit · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Building blocks / Where do instructions wait?	laptop	64-bit · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Building blocks / What moves inside a wire?	laptop	64-bit · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Core idea / 64-bit	laptop	64-bit · 173 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Core idea / What goes in?	laptop	64-bit · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+64-bit / Core idea / Connect the clues	laptop	64-bit · 210 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Inside / Problem	laptop	64-bit · 173 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Inside / Input	laptop	64-bit · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+64-bit / Inside / Method	laptop	64-bit · 143 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Inside / Result	laptop	64-bit · 149 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Inside / Check	laptop	64-bit · 131 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Real use / Try it in context	laptop	64-bit · 396 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Real use / Why might the same small calculator run equally fast in both modes?	laptop	64-bit · 131 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Real use / Predict the steps	laptop	64-bit · 64 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+64-bit / Advanced / Under the surface	laptop	64-bit · 182 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Advanced / Choice and trade-off	laptop	64-bit · 131 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+64-bit / Advanced / Explain it back	laptop	64-bit · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Kernels	operating-systems	kernels	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Windows / Kernels / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+Windows / Kernels / Scheduling	operating-systems	scheduling	Interaction and failure	D	Trace component	flow	scheduling	Partial	Pending
+Windows / Kernels / Drivers	operating-systems	drivers	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Windows / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+Windows / Drivers	operating-systems	drivers	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Windows / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Windows / Parts / Kernels	operating-systems	kernels	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Windows / Parts / Processes	operating-systems	processes	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Windows / Parts / Drivers	operating-systems	drivers	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Windows / Start here / Why can you keep editing notes while a download runs?	operating-systems	windows · 55 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Windows / Start here / Before we begin	operating-systems	windows · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Start here / What counts as information?	operating-systems	windows · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Building blocks / Who gives the instructions?	operating-systems	windows · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Building blocks / How can a machine keep a letter?	operating-systems	windows · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Building blocks / Who does the work?	operating-systems	windows · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Building blocks / Where do instructions wait?	operating-systems	windows · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Building blocks / What moves inside a wire?	operating-systems	windows · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Core idea / Windows	operating-systems	windows · 157 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Core idea / What goes in?	operating-systems	windows · 134 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Core idea / Connect the clues	operating-systems	windows · 215 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Inside / Problem	operating-systems	windows · 157 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Inside / Input	operating-systems	windows · 134 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Inside / Method	operating-systems	windows · 157 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Inside / Result	operating-systems	windows · 150 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Inside / Check	operating-systems	windows · 144 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Real use / Try it in context	operating-systems	windows · 443 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Real use / Why might closing a browser free memory without fixing an unstable display driver?	operating-systems	windows · 144 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Real use / Predict the steps	operating-systems	windows · 55 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Windows / Advanced / Under the surface	operating-systems	windows · 219 chars	Check NT	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Advanced / Choice and trade-off	operating-systems	windows · 144 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Windows / Advanced / Explain it back	operating-systems	windows · 130 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+Kernels / Scheduling	operating-systems	scheduling	Interaction and failure	D	Trace component	flow	scheduling	Partial	Pending
+Kernels / Drivers	operating-systems	drivers	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Kernels / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Kernels / Parts / Windows	operating-systems	windows	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Kernels / Parts / Processes	operating-systems	processes	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Kernels / Parts / Drivers	operating-systems	drivers	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Kernels / Start here / Why does a music player need help reading a file?	operating-systems	kernels · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Start here / Before we begin	operating-systems	kernels · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Start here / What counts as information?	operating-systems	kernels · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Building blocks / Who gives the instructions?	operating-systems	kernels · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Building blocks / How can a machine keep a letter?	operating-systems	kernels · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Building blocks / Who does the work?	operating-systems	kernels · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Building blocks / Where do instructions wait?	operating-systems	kernels · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Building blocks / What moves inside a wire?	operating-systems	kernels · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Core idea / Kernels	operating-systems	kernels · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Core idea / What goes in?	operating-systems	kernels · 100 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Core idea / Connect the clues	operating-systems	kernels · 178 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Inside / Problem	operating-systems	kernels · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Inside / Input	operating-systems	kernels · 100 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Inside / Method	operating-systems	kernels · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Inside / Result	operating-systems	kernels · 69 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Inside / Check	operating-systems	kernels · 97 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Real use / Try it in context	operating-systems	kernels · 298 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Real use / Why might a second read finish sooner than the first?	operating-systems	kernels · 97 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Real use / Predict the steps	operating-systems	kernels · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Advanced / Under the surface	operating-systems	kernels · 168 chars	Check NT, XNU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Kernels / Advanced / Choice and trade-off	operating-systems	kernels · 97 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Kernels / Advanced / Explain it back	operating-systems	kernels · 126 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Processes / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	scheduling, locks	Partial	Pending
+Processes / Parts / Windows	operating-systems	windows	Role and connection	D	Trace data	flow	scheduling, locks	Partial	Pending
+Processes / Parts / Kernels	operating-systems	kernels	Role and connection	D	Trace data	flow	scheduling, locks	Partial	Pending
+Processes / Parts / Drivers	operating-systems	drivers	Role and connection	D	Trace data	flow	scheduling, locks	Partial	Pending
+Processes / Start here / Why can two copies of the same program do different jobs?	operating-systems	processes · 50 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Start here / Before we begin	operating-systems	processes · 168 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Start here / What counts as information?	operating-systems	processes · 161 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Building blocks / Who gives the instructions?	operating-systems	processes · 221 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Building blocks / How can a machine keep a letter?	operating-systems	processes · 216 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Building blocks / Who does the work?	operating-systems	processes · 257 chars	Check CPU	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Building blocks / Where do instructions wait?	operating-systems	processes · 235 chars	Check RAM	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Building blocks / What moves inside a wire?	operating-systems	processes · 253 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Core idea / Processes	operating-systems	processes · 108 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Core idea / What goes in?	operating-systems	processes · 80 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Core idea / Connect the clues	operating-systems	processes · 194 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Inside / Problem	operating-systems	processes · 108 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Inside / Input	operating-systems	processes · 80 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Inside / Method	operating-systems	processes · 141 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Inside / Result	operating-systems	processes · 94 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Inside / Check	operating-systems	processes · 113 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Real use / Try it in context	operating-systems	processes · 317 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Real use / Can two processes ever share information?	operating-systems	processes · 113 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Real use / Predict the steps	operating-systems	processes · 50 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Advanced / Under the surface	operating-systems	processes · 150 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Advanced / Choice and trade-off	operating-systems	processes · 113 chars	Check transfer	D	Review short explanation	flow	scheduling, locks	Partial	Pending
+Processes / Advanced / Explain it back	operating-systems	processes · 134 chars	Check transfer	D	Review assumptions	flow	scheduling, locks	Partial	Pending
+Processes / Sharing one CPU	operating-systems	scheduling	Model limitations	D	Predict then compare	flow	scheduling, locks	Partial	Bounds tested, review open
+Processes / Deadlock	operating-systems	locks	Model limitations	D	Predict then compare	flow	scheduling, locks	Partial	Bounds tested, review open
+Drivers / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Drivers / Parts / Windows	operating-systems	windows	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Drivers / Parts / Kernels	operating-systems	kernels	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Drivers / Parts / Processes	operating-systems	processes	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Drivers / Start here / How does a print button move paper?	operating-systems	drivers · 57 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Start here / Before we begin	operating-systems	drivers · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Start here / What counts as information?	operating-systems	drivers · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Building blocks / Who gives the instructions?	operating-systems	drivers · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Building blocks / How can a machine keep a letter?	operating-systems	drivers · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Building blocks / Who does the work?	operating-systems	drivers · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Building blocks / Where do instructions wait?	operating-systems	drivers · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Building blocks / What moves inside a wire?	operating-systems	drivers · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Core idea / Drivers	operating-systems	drivers · 139 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Core idea / What goes in?	operating-systems	drivers · 96 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Core idea / Connect the clues	operating-systems	drivers · 179 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Inside / Problem	operating-systems	drivers · 139 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Inside / Input	operating-systems	drivers · 96 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Inside / Method	operating-systems	drivers · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Inside / Result	operating-systems	drivers · 72 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Inside / Check	operating-systems	drivers · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Real use / Try it in context	operating-systems	drivers · 289 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Real use / What would you check if every app failed to print?	operating-systems	drivers · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Real use / Predict the steps	operating-systems	drivers · 57 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Advanced / Under the surface	operating-systems	drivers · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Drivers / Advanced / Choice and trade-off	operating-systems	drivers · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Drivers / Advanced / Explain it back	operating-systems	drivers · 112 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Kernels	operating-systems	kernels	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+macOS / Kernels / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+macOS / Kernels / Scheduling	operating-systems	scheduling	Interaction and failure	D	Trace component	flow	scheduling	Partial	Pending
+macOS / Kernels / Drivers	operating-systems	drivers	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+macOS / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+macOS / Drivers	operating-systems	drivers	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+macOS / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+macOS / Parts / Windows	operating-systems	windows	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+macOS / Parts / Kernels	operating-systems	kernels	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+macOS / Parts / Processes	operating-systems	processes	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+macOS / Start here / How does a Mac decide whether to open a downloaded app?	operating-systems	macos · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Start here / Before we begin	operating-systems	macos · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Start here / What counts as information?	operating-systems	macos · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Building blocks / Who gives the instructions?	operating-systems	macos · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Building blocks / How can a machine keep a letter?	operating-systems	macos · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Building blocks / Who does the work?	operating-systems	macos · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Building blocks / Where do instructions wait?	operating-systems	macos · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Building blocks / What moves inside a wire?	operating-systems	macos · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Core idea / macOS	operating-systems	macos · 112 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Core idea / What goes in?	operating-systems	macos · 109 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Core idea / Connect the clues	operating-systems	macos · 214 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Inside / Problem	operating-systems	macos · 112 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Inside / Input	operating-systems	macos · 109 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Inside / Method	operating-systems	macos · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Inside / Result	operating-systems	macos · 131 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Inside / Check	operating-systems	macos · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Real use / Try it in context	operating-systems	macos · 403 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Real use / Why can a program open successfully yet fail to record video?	operating-systems	macos · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Real use / Predict the steps	operating-systems	macos · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+macOS / Advanced / Under the surface	operating-systems	macos · 170 chars	Check XNU	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Advanced / Choice and trade-off	operating-systems	macos · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+macOS / Advanced / Explain it back	operating-systems	macos · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Parts / Operating systems	operating-systems	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Dual boot / Parts / Windows	operating-systems	windows	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Dual boot / Parts / Kernels	operating-systems	kernels	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Dual boot / Parts / Processes	operating-systems	processes	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Dual boot / Start here / How can one laptop start either Windows or Fedora?	operating-systems	dual-boot · 45 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Start here / Before we begin	operating-systems	dual-boot · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Start here / What counts as information?	operating-systems	dual-boot · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Building blocks / Who gives the instructions?	operating-systems	dual-boot · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Building blocks / How can a machine keep a letter?	operating-systems	dual-boot · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Building blocks / Who does the work?	operating-systems	dual-boot · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Building blocks / Where do instructions wait?	operating-systems	dual-boot · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Building blocks / What moves inside a wire?	operating-systems	dual-boot · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Core idea / Dual boot	operating-systems	dual-boot · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Core idea / What goes in?	operating-systems	dual-boot · 116 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Core idea / Connect the clues	operating-systems	dual-boot · 151 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Inside / Problem	operating-systems	dual-boot · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Inside / Input	operating-systems	dual-boot · 116 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Inside / Method	operating-systems	dual-boot · 103 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Inside / Result	operating-systems	dual-boot · 137 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Inside / Check	operating-systems	dual-boot · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Real use / Try it in context	operating-systems	dual-boot · 358 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Real use / When would a virtual machine be easier than dual boot?	operating-systems	dual-boot · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Real use / Predict the steps	operating-systems	dual-boot · 45 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Advanced / Under the surface	operating-systems	dual-boot · 191 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Dual boot / Advanced / Choice and trade-off	operating-systems	dual-boot · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Dual boot / Advanced / Explain it back	operating-systems	dual-boot · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Web application	software-architecture	web-application	Interaction and failure	D	Trace component	flow	Interactive dashboards	Partial	Pending
+Software architecture / Web application / Frontend	software-architecture	frontend	Interaction and failure	D	Trace component	flow	Web scraping	Partial	Pending
+Software architecture / Web application / Backend	frontend, api	backend	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Software architecture / Web application / Backend / API	internet, programming-languages	api	Interaction and failure	D	Trace component	flow	Exploring an AI API	Partial	Pending
+Software architecture / Web application / Backend / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Software architecture / Web application / Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Software architecture / Web application / Authentication	networks	authentication	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Software architecture / Web application / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Software architecture / Web application / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Software architecture / Mobile apps	software-architecture	mobile-apps	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Software architecture / Desktop applications	software-architecture	desktop-applications	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Software architecture / Desktop applications / GUI	operating-systems	gui	Interaction and failure	D	Trace component	flow	Browser automation	Partial	Pending
+Software architecture / Desktop applications / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+Software architecture / Desktop applications / File systems	operating-systems	file-systems	Interaction and failure	D	Trace component	flow	disk	Partial	Pending
+Software architecture / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Software architecture / Parts / Desktop applications	programming-languages	desktop-applications	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Software architecture / Parts / Web application	programming-languages	web-application	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Software architecture / Parts / GUI	programming-languages	gui	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Software architecture / Start here / Why can a shop still accept orders when its email service stops?	programming-languages	software-architecture · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Start here / Before we begin	programming-languages	software-architecture · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Start here / What counts as information?	programming-languages	software-architecture · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Building blocks / Who gives the instructions?	programming-languages	software-architecture · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Building blocks / How do we describe a job?	programming-languages	software-architecture · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Building blocks / How can a machine keep a letter?	programming-languages	software-architecture · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Building blocks / Who does the work?	programming-languages	software-architecture · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Building blocks / Where do instructions wait?	programming-languages	software-architecture · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Core idea / Software architecture	programming-languages	software-architecture · 142 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Core idea / What goes in?	programming-languages	software-architecture · 90 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Core idea / Connect the clues	programming-languages	software-architecture · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Inside / Problem	programming-languages	software-architecture · 142 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Inside / Input	programming-languages	software-architecture · 90 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Inside / Method	programming-languages	software-architecture · 109 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Inside / Result	programming-languages	software-architecture · 77 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Inside / Check	programming-languages	software-architecture · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Real use / Try it in context	programming-languages	software-architecture · 278 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Real use / Does a queue require the shop to become many separate services?	programming-languages	software-architecture · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Real use / Predict the steps	programming-languages	software-architecture · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Software architecture / Advanced / Under the surface	programming-languages	software-architecture · 196 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Advanced / Choice and trade-off	programming-languages	software-architecture · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / Advanced / Explain it back	programming-languages	software-architecture · 141 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Software architecture / AtlasPulse · a geography dashboard design	programming-languages	Chapter	Terminology review	D	Test explanation	flow	Design comparison	Partial	Pending
+Software architecture / SkillForge AI · a study assistant design	programming-languages	Chapter	Terminology review	D	Test explanation	flow	Design comparison	Partial	Pending
+Software architecture / LevelUp OS · a planner design	programming-languages	Chapter	Terminology review	D	Test explanation	flow	Design comparison	Partial	Pending
+Software architecture / Cortex · follow a real lesson	programming-languages	Chapter	Terminology review	D	Test explanation	flow	Design comparison	Partial	Pending
+Desktop applications / GUI	operating-systems	gui	Interaction and failure	D	Trace component	flow	Browser automation	Partial	Pending
+Desktop applications / Processes	operating-systems	processes	Interaction and failure	D	Trace component	flow	scheduling, locks	Partial	Pending
+Desktop applications / File systems	operating-systems	file-systems	Interaction and failure	D	Trace component	flow	disk	Partial	Pending
+Desktop applications / Parts / Programming languages	software-architecture	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Desktop applications / Parts / Software architecture	software-architecture	software-architecture	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Desktop applications / Parts / Web application	software-architecture	web-application	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Desktop applications / Parts / GUI	software-architecture	gui	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Desktop applications / Start here / What happens when you open a text editor and save a note?	software-architecture	desktop-applications · 53 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Start here / Before we begin	software-architecture	desktop-applications · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Start here / What counts as information?	software-architecture	desktop-applications · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Building blocks / Who gives the instructions?	software-architecture	desktop-applications · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Building blocks / How do we describe a job?	software-architecture	desktop-applications · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Building blocks / How can a machine keep a letter?	software-architecture	desktop-applications · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Building blocks / Who does the work?	software-architecture	desktop-applications · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Building blocks / Where do instructions wait?	software-architecture	desktop-applications · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Core idea / Desktop applications	software-architecture	desktop-applications · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Core idea / What goes in?	software-architecture	desktop-applications · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Core idea / Connect the clues	software-architecture	desktop-applications · 162 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Inside / Problem	software-architecture	desktop-applications · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Inside / Input	software-architecture	desktop-applications · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Inside / Method	software-architecture	desktop-applications · 106 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Inside / Result	software-architecture	desktop-applications · 101 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Inside / Check	software-architecture	desktop-applications · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Real use / Try it in context	software-architecture	desktop-applications · 311 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Real use / Why might two windows show different text even when they opened the same file?	software-architecture	desktop-applications · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Real use / Predict the steps	software-architecture	desktop-applications · 53 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Desktop applications / Advanced / Under the surface	software-architecture	desktop-applications · 171 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Advanced / Choice and trade-off	software-architecture	desktop-applications · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Desktop applications / Advanced / Explain it back	software-architecture	desktop-applications · 134 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Web application / Frontend	software-architecture	frontend	Interaction and failure	D	Trace component	flow	Web scraping	Partial	Pending
+Web application / Backend	frontend, api	backend	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Web application / Backend / API	internet, programming-languages	api	Interaction and failure	D	Trace component	flow	Exploring an AI API	Partial	Pending
+Web application / Backend / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Web application / Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Web application / Authentication	networks	authentication	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Web application / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Web application / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Web application / Parts / Programming languages	software-architecture	programming-languages	Role and connection	D	Trace data	flow	Interactive dashboards	Partial	Pending
+Web application / Parts / Software architecture	software-architecture	software-architecture	Role and connection	D	Trace data	flow	Interactive dashboards	Partial	Pending
+Web application / Parts / Desktop applications	software-architecture	desktop-applications	Role and connection	D	Trace data	flow	Interactive dashboards	Partial	Pending
+Web application / Parts / GUI	software-architecture	gui	Role and connection	D	Trace data	flow	Interactive dashboards	Partial	Pending
+Web application / Start here / How does your class portal remember you after login?	software-architecture	web-application · 60 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Start here / Before we begin	software-architecture	web-application · 168 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Start here / What counts as information?	software-architecture	web-application · 161 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Building blocks / Who gives the instructions?	software-architecture	web-application · 221 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Building blocks / How do two machines talk?	software-architecture	web-application · 249 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Building blocks / Who answers a request?	software-architecture	web-application · 230 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Core idea / Web application	software-architecture	web-application · 147 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Core idea / What goes in?	software-architecture	web-application · 54 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Core idea / Connect the clues	software-architecture	web-application · 179 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Inside / Problem	software-architecture	web-application · 147 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Inside / Input	software-architecture	web-application · 54 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Inside / Method	software-architecture	web-application · 116 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Inside / Result	software-architecture	web-application · 129 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Inside / Check	software-architecture	web-application · 95 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Real use / Try it in context	software-architecture	web-application · 301 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Real use / Why should signing out change something on the server?	software-architecture	web-application · 95 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Real use / Predict the steps	software-architecture	web-application · 60 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Advanced / Under the surface	software-architecture	web-application · 194 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+Web application / Advanced / Choice and trade-off	software-architecture	web-application · 95 chars	Check transfer	D	Review short explanation	flow	Interactive dashboards	Partial	Pending
+Web application / Advanced / Explain it back	software-architecture	web-application · 129 chars	Check transfer	D	Review assumptions	flow	Interactive dashboards	Partial	Pending
+GUI / Parts / Programming languages	operating-systems	programming-languages	Role and connection	D	Trace data	flow	Browser automation	Partial	Pending
+GUI / Parts / Software architecture	operating-systems	software-architecture	Role and connection	D	Trace data	flow	Browser automation	Partial	Pending
+GUI / Parts / Desktop applications	operating-systems	desktop-applications	Role and connection	D	Trace data	flow	Browser automation	Partial	Pending
+GUI / Parts / Web application	operating-systems	web-application	Role and connection	D	Trace data	flow	Browser automation	Partial	Pending
+GUI / Start here / Why does a button sometimes freeze during a long calculation?	operating-systems	gui · 49 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Start here / Before we begin	operating-systems	gui · 168 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Start here / What counts as information?	operating-systems	gui · 161 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Building blocks / Who gives the instructions?	operating-systems	gui · 221 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Building blocks / How do two machines talk?	operating-systems	gui · 249 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Building blocks / Who answers a request?	operating-systems	gui · 230 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Core idea / GUI	operating-systems	gui · 129 chars	Check GUI	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Core idea / What goes in?	operating-systems	gui · 86 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Core idea / Connect the clues	operating-systems	gui · 168 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Inside / Problem	operating-systems	gui · 129 chars	Check GUI	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Inside / Input	operating-systems	gui · 86 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Inside / Method	operating-systems	gui · 116 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Inside / Result	operating-systems	gui · 100 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Inside / Check	operating-systems	gui · 141 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Real use / Try it in context	operating-systems	gui · 304 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Real use / Why can a progress bar remain still even though a calculation is running?	operating-systems	gui · 141 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Real use / Predict the steps	operating-systems	gui · 49 chars	Check transfer	D	Review short explanation	flow	Browser automation	Partial	Pending
+GUI / Advanced / Under the surface	operating-systems	gui · 153 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Advanced / Choice and trade-off	operating-systems	gui · 141 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+GUI / Advanced / Explain it back	operating-systems	gui · 138 chars	Check transfer	D	Review assumptions	flow	Browser automation	Partial	Pending
+Sensors / Parts / Input/output	input-output	input-output	Role and connection	D	Trace data	flow	Gesture recognition	Partial	Pending
+Sensors / Parts / Microcontrollers	input-output	microcontrollers	Role and connection	D	Trace data	flow	Gesture recognition	Partial	Pending
+Sensors / Start here / How can a light turn on the moment you enter a room?	input-output	sensors · 47 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Start here / Before we begin	input-output	sensors · 168 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Start here / What counts as information?	input-output	sensors · 161 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Building blocks / Who gives the instructions?	input-output	sensors · 221 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Building blocks / How can a machine keep a letter?	input-output	sensors · 216 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Building blocks / Who does the work?	input-output	sensors · 257 chars	Check CPU	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Building blocks / Where do instructions wait?	input-output	sensors · 235 chars	Check RAM	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Building blocks / What moves inside a wire?	input-output	sensors · 253 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Core idea / Sensors	input-output	sensors · 216 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Core idea / What goes in?	input-output	sensors · 117 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Core idea / Connect the clues	input-output	sensors · 234 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Inside / Problem	input-output	sensors · 216 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Inside / Input	input-output	sensors · 117 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Inside / Method	input-output	sensors · 184 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Inside / Result	input-output	sensors · 137 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Inside / Check	input-output	sensors · 97 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Real use / Try it in context	input-output	sensors · 440 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Real use / How would you prevent the light coming on in daylight?	input-output	sensors · 97 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Real use / Predict the steps	input-output	sensors · 47 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Advanced / Under the surface	input-output	sensors · 199 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Sensors / Advanced / Choice and trade-off	input-output	sensors · 97 chars	Check transfer	D	Review short explanation	flow	Gesture recognition	Partial	Pending
+Sensors / Advanced / Explain it back	input-output	sensors · 129 chars	Check transfer	D	Review assumptions	flow	Gesture recognition	Partial	Pending
+Microcontrollers / Parts / Input/output	sensors	input-output	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Microcontrollers / Parts / Sensors	sensors	sensors	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Microcontrollers / Start here / How can a plant pot water itself without a laptop?	sensors	microcontrollers · 39 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Start here / Before we begin	sensors	microcontrollers · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Start here / What counts as information?	sensors	microcontrollers · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Building blocks / Who gives the instructions?	sensors	microcontrollers · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Building blocks / How can a machine keep a letter?	sensors	microcontrollers · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Building blocks / Who does the work?	sensors	microcontrollers · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Building blocks / Where do instructions wait?	sensors	microcontrollers · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Building blocks / What moves inside a wire?	sensors	microcontrollers · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Core idea / Microcontrollers	sensors	microcontrollers · 141 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Core idea / What goes in?	sensors	microcontrollers · 115 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Core idea / Connect the clues	sensors	microcontrollers · 197 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Inside / Problem	sensors	microcontrollers · 141 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Inside / Input	sensors	microcontrollers · 115 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Inside / Method	sensors	microcontrollers · 155 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Inside / Result	sensors	microcontrollers · 85 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Inside / Check	sensors	microcontrollers · 113 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Real use / Try it in context	sensors	microcontrollers · 357 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Real use / If the internet fails, which parts can still work?	sensors	microcontrollers · 113 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Real use / Predict the steps	sensors	microcontrollers · 39 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Advanced / Under the surface	sensors	microcontrollers · 191 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Microcontrollers / Advanced / Choice and trade-off	sensors	microcontrollers · 113 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Microcontrollers / Advanced / Explain it back	sensors	microcontrollers · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Parts / Operating systems	gui, cli	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Terminal / Parts / Shell	gui, cli	shell	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Terminal / Parts / CLI	gui, cli	cli	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Terminal / Parts / Shell scripting	gui, cli	shell-scripting	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Terminal / Start here / How can you open a folder without touching a mouse?	gui, cli	terminal · 44 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Terminal / Start here / Before we begin	gui, cli	terminal · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Start here / What counts as information?	gui, cli	terminal · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Building blocks / Who gives the instructions?	gui, cli	terminal · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Building blocks / What is a folder?	gui, cli	terminal · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Core idea / Terminal	gui, cli	terminal · 170 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Core idea / What goes in?	gui, cli	terminal · 82 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Terminal / Core idea / Connect the clues	gui, cli	terminal · 196 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Inside / Problem	gui, cli	terminal · 170 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Inside / Input	gui, cli	terminal · 82 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Terminal / Inside / Method	gui, cli	terminal · 149 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Inside / Result	gui, cli	terminal · 101 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Terminal / Inside / Check	gui, cli	terminal · 134 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Real use / Try it in context	gui, cli	terminal · 334 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Real use / Why might a command work in one tab only?	gui, cli	terminal · 134 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Real use / Predict the steps	gui, cli	terminal · 44 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Terminal / Advanced / Under the surface	gui, cli	terminal · 186 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Advanced / Choice and trade-off	gui, cli	terminal · 134 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Terminal / Advanced / Explain it back	gui, cli	terminal · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Parts / Operating systems	gui	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell / Parts / Terminal	gui	terminal	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell / Parts / CLI	gui	cli	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell / Parts / Shell scripting	gui	shell-scripting	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell / Start here / Who decides what the word “list” means?	gui	shell · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell / Start here / Before we begin	gui	shell · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Start here / What counts as information?	gui	shell · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / Who gives the instructions?	gui	shell · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / What is a folder?	gui	shell · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / Where do I type?	gui	shell · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / How can a machine keep a letter?	gui	shell · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / Who does the work?	gui	shell · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / Where do instructions wait?	gui	shell · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Building blocks / Who shares the machine?	gui	shell · 256 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Core idea / Shell	gui	shell · 154 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Core idea / What goes in?	gui	shell · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell / Core idea / Connect the clues	gui	shell · 244 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Inside / Problem	gui	shell · 154 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Inside / Input	gui	shell · 102 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell / Inside / Method	gui	shell · 180 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Inside / Result	gui	shell · 80 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell / Inside / Check	gui	shell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Real use / Try it in context	gui	shell · 364 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Real use / Why does changing folders in a child program leave its parent in place?	gui	shell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Real use / Predict the steps	gui	shell · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell / Advanced / Under the surface	gui	shell · 191 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Advanced / Choice and trade-off	gui	shell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell / Advanced / Explain it back	gui	shell · 116 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+CLI / Parts / Operating systems	gui	operating-systems	Role and connection	D	Trace data	flow	Command-line applications	Partial	Pending
+CLI / Parts / Terminal	gui	terminal	Role and connection	D	Trace data	flow	Command-line applications	Partial	Pending
+CLI / Parts / Shell	gui	shell	Role and connection	D	Trace data	flow	Command-line applications	Partial	Pending
+CLI / Parts / Shell scripting	gui	shell-scripting	Role and connection	D	Trace data	flow	Command-line applications	Partial	Pending
+CLI / Start here / How can one line do the work of several clicks?	gui	cli · 51 chars	Check transfer	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Start here / Before we begin	gui	cli · 168 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Start here / What counts as information?	gui	cli · 161 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / Who gives the instructions?	gui	cli · 221 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / What is a folder?	gui	cli · 260 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / Where do I type?	gui	cli · 237 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / How can a machine keep a letter?	gui	cli · 216 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / Who does the work?	gui	cli · 257 chars	Check CPU	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / Where do instructions wait?	gui	cli · 235 chars	Check RAM	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Building blocks / Who shares the machine?	gui	cli · 256 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Core idea / CLI	gui	cli · 138 chars	Check CLI, GUI	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Core idea / What goes in?	gui	cli · 133 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Core idea / Connect the clues	gui	cli · 219 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Inside / Problem	gui	cli · 138 chars	Check CLI, GUI	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Inside / Input	gui	cli · 133 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Inside / Method	gui	cli · 165 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Inside / Result	gui	cli · 82 chars	Check transfer	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Inside / Check	gui	cli · 115 chars	Check CMD	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Real use / Try it in context	gui	cli · 382 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Real use / Why can the same option mean different things in two tools?	gui	cli · 115 chars	Check CMD	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Real use / Predict the steps	gui	cli · 51 chars	Check transfer	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Advanced / Under the surface	gui	cli · 147 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+CLI / Advanced / Choice and trade-off	gui	cli · 115 chars	Check CMD	D	Review short explanation	flow	Command-line applications	Partial	Pending
+CLI / Advanced / Explain it back	gui	cli · 124 chars	Check transfer	D	Review assumptions	flow	Command-line applications	Partial	Pending
+Shell scripting / Parts / Operating systems	gui	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell scripting / Parts / Terminal	gui	terminal	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell scripting / Parts / Shell	gui	shell	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell scripting / Parts / CLI	gui	cli	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Shell scripting / Start here / Could you repeat a job tomorrow without retyping it?	gui	shell-scripting · 60 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell scripting / Start here / Before we begin	gui	shell-scripting · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Start here / What counts as information?	gui	shell-scripting · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / Who gives the instructions?	gui	shell-scripting · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / What is a folder?	gui	shell-scripting · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / Where do I type?	gui	shell-scripting · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / How can a machine keep a letter?	gui	shell-scripting · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / Who does the work?	gui	shell-scripting · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / Where do instructions wait?	gui	shell-scripting · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Building blocks / Who shares the machine?	gui	shell-scripting · 256 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Core idea / Shell scripting	gui	shell-scripting · 100 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell scripting / Core idea / What goes in?	gui	shell-scripting · 150 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Core idea / Connect the clues	gui	shell-scripting · 229 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Inside / Problem	gui	shell-scripting · 100 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell scripting / Inside / Input	gui	shell-scripting · 150 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Inside / Method	gui	shell-scripting · 166 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Inside / Result	gui	shell-scripting · 136 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Inside / Check	gui	shell-scripting · 160 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Real use / Try it in context	gui	shell-scripting · 454 chars	Check CMD	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Real use / Why does a script that works in Bash fail when opened by CMD?	gui	shell-scripting · 160 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Real use / Predict the steps	gui	shell-scripting · 60 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Shell scripting / Advanced / Under the surface	gui	shell-scripting · 271 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Advanced / Choice and trade-off	gui	shell-scripting · 160 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Shell scripting / Advanced / Explain it back	gui	shell-scripting · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Parts / Operating systems	gui	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+PowerShell / Parts / Terminal	gui	terminal	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+PowerShell / Parts / Shell	gui	shell	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+PowerShell / Parts / CLI	gui	cli	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+PowerShell / Start here / What if the list on screen kept its columns when passed along?	gui	powershell · 51 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+PowerShell / Start here / Before we begin	gui	powershell · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Start here / What counts as information?	gui	powershell · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / Who gives the instructions?	gui	powershell · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / What is a folder?	gui	powershell · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / Where do I type?	gui	powershell · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / How can a machine keep a letter?	gui	powershell · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / Who does the work?	gui	powershell · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / Where do instructions wait?	gui	powershell · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Building blocks / Who shares the machine?	gui	powershell · 256 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Core idea / PowerShell	gui	powershell · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Core idea / What goes in?	gui	powershell · 131 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Core idea / Connect the clues	gui	powershell · 196 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Inside / Problem	gui	powershell · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Inside / Input	gui	powershell · 131 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Inside / Method	gui	powershell · 142 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Inside / Result	gui	powershell · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Inside / Check	gui	powershell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Real use / Try it in context	gui	powershell · 403 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Real use / Why might a script that cuts out the third printed column break?	gui	powershell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Real use / Predict the steps	gui	powershell · 51 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+PowerShell / Advanced / Under the surface	gui	powershell · 268 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Advanced / Choice and trade-off	gui	powershell · 145 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PowerShell / Advanced / Explain it back	gui	powershell · 139 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Linux / Kernel	kernels	kernel	Interaction and failure	D	Trace component	flow	Linux system exploration	Partial	Pending
+Linux / Kernel / Scheduling	operating-systems	scheduling	Interaction and failure	D	Trace component	flow	scheduling	Partial	Pending
+Linux / Kernel / Virtual memory	operating-systems	virtual-memory	Interaction and failure	D	Trace component	flow	paging	Partial	Pending
+Linux / Kernel / System calls	operating-systems	system-calls	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Linux / Shell	gui	shell	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
+Linux / File systems	operating-systems	file-systems	Interaction and failure	D	Trace component	flow	disk	Partial	Pending
+Linux / Parts / Operating systems	kernels	operating-systems	Role and connection	D	Trace data	flow	Linux system exploration	Partial	Pending
+Linux / Parts / WSL	kernels	wsl	Role and connection	D	Trace data	flow	Linux system exploration	Partial	Pending
+Linux / Start here / Why can two computers running Linux use different install commands?	kernels	linux · 64 chars	Check transfer	D	Review short explanation	flow	Linux system exploration	Partial	Pending
+Linux / Start here / Before we begin	kernels	linux · 168 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Start here / What counts as information?	kernels	linux · 161 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / Who gives the instructions?	kernels	linux · 221 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / How can a machine keep a letter?	kernels	linux · 216 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / Who does the work?	kernels	linux · 257 chars	Check CPU	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / Where do instructions wait?	kernels	linux · 235 chars	Check RAM	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / Who shares the machine?	kernels	linux · 256 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / What is a folder?	kernels	linux · 260 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Building blocks / Where do I type?	kernels	linux · 237 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Core idea / Linux	kernels	linux · 135 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Core idea / What goes in?	kernels	linux · 122 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Core idea / Connect the clues	kernels	linux · 247 chars	Check GNU, POSIX	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Inside / Problem	kernels	linux · 135 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Inside / Input	kernels	linux · 122 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Inside / Method	kernels	linux · 180 chars	Check GNU, POSIX	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Inside / Result	kernels	linux · 96 chars	Check APT, DNF	D	Review short explanation	flow	Linux system exploration	Partial	Pending
+Linux / Inside / Check	kernels	linux · 155 chars	Check APT	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Real use / Try it in context	kernels	linux · 400 chars	Check GNU, POSIX, APT, DNF	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Real use / Does installing Bash on Windows turn Windows into Linux?	kernels	linux · 155 chars	Check APT	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Real use / Predict the steps	kernels	linux · 64 chars	Check transfer	D	Review short explanation	flow	Linux system exploration	Partial	Pending
+Linux / Advanced / Under the surface	kernels	linux · 180 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Advanced / Choice and trade-off	kernels	linux · 155 chars	Check APT	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+Linux / Advanced / Explain it back	kernels	linux · 144 chars	Check transfer	D	Review assumptions	flow	Linux system exploration	Partial	Pending
+WSL / Parts / Operating systems	windows, linux, terminal, shell	operating-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+WSL / Parts / Linux	windows, linux, terminal, shell	linux	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+WSL / Start here / Can you use Linux while your Windows apps stay open?	windows, linux, terminal, shell	wsl · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+WSL / Start here / Before we begin	windows, linux, terminal, shell	wsl · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Start here / What counts as information?	windows, linux, terminal, shell	wsl · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / Who gives the instructions?	windows, linux, terminal, shell	wsl · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / How can a machine keep a letter?	windows, linux, terminal, shell	wsl · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / Who does the work?	windows, linux, terminal, shell	wsl · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / Where do instructions wait?	windows, linux, terminal, shell	wsl · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / Who shares the machine?	windows, linux, terminal, shell	wsl · 256 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / What is a folder?	windows, linux, terminal, shell	wsl · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Building blocks / Where do I type?	windows, linux, terminal, shell	wsl · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Core idea / WSL	windows, linux, terminal, shell	wsl · 136 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Core idea / What goes in?	windows, linux, terminal, shell	wsl · 146 chars	Check CMD, WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Core idea / Connect the clues	windows, linux, terminal, shell	wsl · 235 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Inside / Problem	windows, linux, terminal, shell	wsl · 136 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Inside / Input	windows, linux, terminal, shell	wsl · 146 chars	Check CMD, WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Inside / Method	windows, linux, terminal, shell	wsl · 185 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Inside / Result	windows, linux, terminal, shell	wsl · 181 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Inside / Check	windows, linux, terminal, shell	wsl · 208 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Real use / Try it in context	windows, linux, terminal, shell	wsl · 514 chars	Check CMD, WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Real use / Why does a Linux project in a Windows folder sometimes behave differently?	windows, linux, terminal, shell	wsl · 208 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Real use / Predict the steps	windows, linux, terminal, shell	wsl · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+WSL / Advanced / Under the surface	windows, linux, terminal, shell	wsl · 297 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Advanced / Choice and trade-off	windows, linux, terminal, shell	wsl · 208 chars	Check WSL	D	Review assumptions	flow	Design comparison	Partial	Pending
+WSL / Advanced / Explain it back	windows, linux, terminal, shell	wsl · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Package managers / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	package	Partial	Pending
+Package managers / Parts / npm	programming-languages	npm	Role and connection	D	Trace data	flow	package	Partial	Pending
+Package managers / Parts / pip	programming-languages	pip	Role and connection	D	Trace data	flow	package	Partial	Pending
+Package managers / Start here / How do we add a calendar without building one ourselves?	programming-languages	package-managers · 63 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+Package managers / Start here / Before we begin	programming-languages	package-managers · 168 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Start here / What counts as information?	programming-languages	package-managers · 161 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Building blocks / Who gives the instructions?	programming-languages	package-managers · 221 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Building blocks / What is a folder?	programming-languages	package-managers · 260 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Building blocks / Where do I type?	programming-languages	package-managers · 237 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Building blocks / Why install another tool?	programming-languages	package-managers · 221 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Building blocks / How do we describe a job?	programming-languages	package-managers · 266 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Core idea / Package managers	programming-languages	package-managers · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Core idea / What goes in?	programming-languages	package-managers · 103 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+Package managers / Core idea / Connect the clues	programming-languages	package-managers · 252 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Inside / Problem	programming-languages	package-managers · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Inside / Input	programming-languages	package-managers · 103 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+Package managers / Inside / Method	programming-languages	package-managers · 186 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Inside / Result	programming-languages	package-managers · 110 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+Package managers / Inside / Check	programming-languages	package-managers · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Real use / Try it in context	programming-languages	package-managers · 401 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Real use / Can two apps need different versions of the same calendar?	programming-languages	package-managers · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Real use / Predict the steps	programming-languages	package-managers · 63 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+Package managers / Advanced / Under the surface	programming-languages	package-managers · 268 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Advanced / Choice and trade-off	programming-languages	package-managers · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Advanced / Explain it back	programming-languages	package-managers · 133 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+Package managers / Why reuse code?	programming-languages	Chapter	Terminology review	D	Test explanation	flow	package	Partial	Pending
+Package managers / What happens during pip install numpy?	programming-languages	Chapter	Terminology review	D	Test explanation	flow	package	Partial	Pending
+Package managers / What can go wrong?	programming-languages	Chapter	Terminology review	D	Test explanation	flow	package	Partial	Pending
+Package managers / Trust and maintenance	programming-languages	Chapter	Terminology review	D	Test explanation	flow	package	Partial	Pending
+Package managers / Which tool owns the change?	programming-languages	Chapter	Terminology review	D	Test explanation	flow	package	Partial	Pending
+Package managers / Dependency resolver	programming-languages	package	Model limitations	D	Predict then compare	flow	package	Partial	Bounds tested, review open
+npm / Parts / Programming languages	javascript, package-managers	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+npm / Parts / Package managers	javascript, package-managers	package-managers	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+npm / Parts / pip	javascript, package-managers	pip	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+npm / Start here / What happens after you download a website project that lacks its tools?	javascript, package-managers	npm · 66 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+npm / Start here / Before we begin	javascript, package-managers	npm · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Start here / What counts as information?	javascript, package-managers	npm · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Building blocks / Who gives the instructions?	javascript, package-managers	npm · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Building blocks / What is a folder?	javascript, package-managers	npm · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Building blocks / Where do I type?	javascript, package-managers	npm · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Building blocks / Why install another tool?	javascript, package-managers	npm · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Building blocks / How do we describe a job?	javascript, package-managers	npm · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Core idea / npm	javascript, package-managers	npm · 147 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Core idea / What goes in?	javascript, package-managers	npm · 170 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Core idea / Connect the clues	javascript, package-managers	npm · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Inside / Problem	javascript, package-managers	npm · 147 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Inside / Input	javascript, package-managers	npm · 170 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Inside / Method	javascript, package-managers	npm · 191 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Inside / Result	javascript, package-managers	npm · 209 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Inside / Check	javascript, package-managers	npm · 176 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Real use / Try it in context	javascript, package-managers	npm · 572 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Real use / Why does npm run dev start different tools in two projects?	javascript, package-managers	npm · 176 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Real use / Predict the steps	javascript, package-managers	npm · 66 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+npm / Advanced / Under the surface	javascript, package-managers	npm · 282 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Advanced / Choice and trade-off	javascript, package-managers	npm · 176 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+npm / Advanced / Explain it back	javascript, package-managers	npm · 148 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+pip / Parts / Programming languages	python, package-managers	programming-languages	Role and connection	D	Trace data	flow	package	Partial	Pending
+pip / Parts / Package managers	python, package-managers	package-managers	Role and connection	D	Trace data	flow	package	Partial	Pending
+pip / Parts / npm	python, package-managers	npm	Role and connection	D	Trace data	flow	package	Partial	Pending
+pip / Start here / Why can Python say a package is missing just after you installed it?	python, package-managers	pip · 66 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+pip / Start here / Before we begin	python, package-managers	pip · 168 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Start here / What counts as information?	python, package-managers	pip · 161 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Building blocks / Who gives the instructions?	python, package-managers	pip · 221 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Building blocks / What is a folder?	python, package-managers	pip · 260 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Building blocks / Where do I type?	python, package-managers	pip · 237 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Building blocks / Why install another tool?	python, package-managers	pip · 221 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Building blocks / How do we describe a job?	python, package-managers	pip · 266 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Core idea / pip	python, package-managers	pip · 138 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Core idea / What goes in?	python, package-managers	pip · 142 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Core idea / Connect the clues	python, package-managers	pip · 254 chars	Check CMD	D	Review assumptions	flow	package	Partial	Pending
+pip / Inside / Problem	python, package-managers	pip · 138 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Inside / Input	python, package-managers	pip · 142 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Inside / Method	python, package-managers	pip · 185 chars	Check CMD	D	Review assumptions	flow	package	Partial	Pending
+pip / Inside / Result	python, package-managers	pip · 182 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Inside / Check	python, package-managers	pip · 155 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Real use / Try it in context	python, package-managers	pip · 511 chars	Check CMD	D	Review assumptions	flow	package	Partial	Pending
+pip / Real use / Why might pip list and python -m pip list disagree?	python, package-managers	pip · 155 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Real use / Predict the steps	python, package-managers	pip · 66 chars	Check transfer	D	Review short explanation	flow	package	Partial	Pending
+pip / Advanced / Under the surface	python, package-managers	pip · 287 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Advanced / Choice and trade-off	python, package-managers	pip · 155 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Advanced / Explain it back	python, package-managers	pip · 145 chars	Check transfer	D	Review assumptions	flow	package	Partial	Pending
+pip / Dependency resolver	python, package-managers	package	Model limitations	D	Predict then compare	flow	package	Partial	Bounds tested, review open
+Node.js / Parts / JavaScript	software-architecture	javascript	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Node.js / Parts / Docker Compose	software-architecture	docker-compose	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Node.js / Parts / Environment variables	software-architecture	environment-variables	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Node.js / Parts / Monitoring	software-architecture	monitoring	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Node.js / Start here / Can JavaScript run without opening a browser?	software-architecture	node-js · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Node.js / Start here / Before we begin	software-architecture	node-js · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Start here / What counts as information?	software-architecture	node-js · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Building blocks / Who gives the instructions?	software-architecture	node-js · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Building blocks / What is a folder?	software-architecture	node-js · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Building blocks / Where do I type?	software-architecture	node-js · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Building blocks / Why install another tool?	software-architecture	node-js · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Building blocks / How do we describe a job?	software-architecture	node-js · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Core idea / Node.js	software-architecture	node-js · 123 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Core idea / What goes in?	software-architecture	node-js · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Core idea / Connect the clues	software-architecture	node-js · 200 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Inside / Problem	software-architecture	node-js · 123 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Inside / Input	software-architecture	node-js · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Inside / Method	software-architecture	node-js · 147 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Inside / Result	software-architecture	node-js · 127 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Inside / Check	software-architecture	node-js · 143 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Real use / Try it in context	software-architecture	node-js · 404 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Real use / Why does installing a package not automatically start a website?	software-architecture	node-js · 143 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Real use / Predict the steps	software-architecture	node-js · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Node.js / Advanced / Under the surface	software-architecture	node-js · 196 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Advanced / Choice and trade-off	software-architecture	node-js · 143 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Node.js / Advanced / Explain it back	software-architecture	node-js · 122 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Docker Compose / Parts / Docker	docker	docker	Role and connection	D	Trace data	flow	Multi-container applications	Partial	Pending
+Docker Compose / Parts / Node.js	docker	node-js	Role and connection	D	Trace data	flow	Multi-container applications	Partial	Pending
+Docker Compose / Parts / Environment variables	docker	environment-variables	Role and connection	D	Trace data	flow	Multi-container applications	Partial	Pending
+Docker Compose / Parts / Monitoring	docker	monitoring	Role and connection	D	Trace data	flow	Multi-container applications	Partial	Pending
+Docker Compose / Start here / How can a website and its database start together?	docker	docker-compose · 55 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Start here / Before we begin	docker	docker-compose · 168 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Start here / What counts as information?	docker	docker-compose · 161 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Who gives the instructions?	docker	docker-compose · 221 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / How can a machine keep a letter?	docker	docker-compose · 216 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Who does the work?	docker	docker-compose · 257 chars	Check CPU	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Where do instructions wait?	docker	docker-compose · 235 chars	Check RAM	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Who shares the machine?	docker	docker-compose · 256 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / How do two machines talk?	docker	docker-compose · 249 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Who answers a request?	docker	docker-compose · 230 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / Whose computer runs the app?	docker	docker-compose · 200 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Building blocks / What travels with a program?	docker	docker-compose · 280 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Core idea / Docker Compose	docker	docker-compose · 112 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Core idea / What goes in?	docker	docker-compose · 138 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Core idea / Connect the clues	docker	docker-compose · 229 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Inside / Problem	docker	docker-compose · 112 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Inside / Input	docker	docker-compose · 138 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Inside / Method	docker	docker-compose · 171 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Inside / Result	docker	docker-compose · 99 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Inside / Check	docker	docker-compose · 116 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Real use / Try it in context	docker	docker-compose · 410 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Real use / What happens to notes kept only inside a removed container?	docker	docker-compose · 116 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Real use / Predict the steps	docker	docker-compose · 55 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Advanced / Under the surface	docker	docker-compose · 125 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Docker Compose / Advanced / Choice and trade-off	docker	docker-compose · 116 chars	Check transfer	D	Review short explanation	flow	Multi-container applications	Partial	Pending
+Docker Compose / Advanced / Explain it back	docker	docker-compose · 127 chars	Check transfer	D	Review assumptions	flow	Multi-container applications	Partial	Pending
+Environment variables / Parts / Docker	gui	docker	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Environment variables / Parts / Node.js	gui	node-js	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Environment variables / Parts / Docker Compose	gui	docker-compose	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Environment variables / Parts / Monitoring	gui	monitoring	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Environment variables / Start here / How does a program know which folder to search?	gui	environment-variables · 45 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Environment variables / Start here / Before we begin	gui	environment-variables · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Start here / What counts as information?	gui	environment-variables · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / Who gives the instructions?	gui	environment-variables · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / What is a folder?	gui	environment-variables · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / Where do I type?	gui	environment-variables · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / How can a machine keep a letter?	gui	environment-variables · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / Who does the work?	gui	environment-variables · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / Where do instructions wait?	gui	environment-variables · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Building blocks / Who shares the machine?	gui	environment-variables · 256 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Core idea / Environment variables	gui	environment-variables · 126 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Core idea / What goes in?	gui	environment-variables · 110 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Environment variables / Core idea / Connect the clues	gui	environment-variables · 220 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Inside / Problem	gui	environment-variables · 126 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Inside / Input	gui	environment-variables · 110 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Environment variables / Inside / Method	gui	environment-variables · 172 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Inside / Result	gui	environment-variables · 108 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Environment variables / Inside / Check	gui	environment-variables · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Real use / Try it in context	gui	environment-variables · 392 chars	Check PATH	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Real use / Why might a newly installed tool work only in a new terminal?	gui	environment-variables · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Real use / Predict the steps	gui	environment-variables · 45 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Environment variables / Advanced / Under the surface	gui	environment-variables · 202 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Advanced / Choice and trade-off	gui	environment-variables · 128 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Environment variables / Advanced / Explain it back	gui	environment-variables · 124 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Parts / Git	git	git	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+GitHub / Parts / Open source	git	open-source	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+GitHub / Parts / Unit testing	git	unit-testing	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+GitHub / Start here / Can two classmates improve the same project without losing each other’s work?	git	github · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+GitHub / Start here / Before we begin	git	github · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Start here / What counts as information?	git	github · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Building blocks / Who gives the instructions?	git	github · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Building blocks / What is a folder?	git	github · 260 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Building blocks / How do two machines talk?	git	github · 249 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Building blocks / Who answers a request?	git	github · 230 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Building blocks / How does a team share work?	git	github · 228 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Core idea / GitHub	git	github · 138 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Core idea / What goes in?	git	github · 155 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Core idea / Connect the clues	git	github · 220 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Inside / Problem	git	github · 138 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Inside / Input	git	github · 155 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Inside / Method	git	github · 169 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Inside / Result	git	github · 125 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Inside / Check	git	github · 176 chars	Check SSH	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Real use / Try it in context	git	github · 451 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Real use / Why might a change on your machine be missing from a pull request?	git	github · 176 chars	Check SSH	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Real use / Predict the steps	git	github · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+GitHub / Advanced / Under the surface	git	github · 204 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Advanced / Choice and trade-off	git	github · 176 chars	Check SSH	D	Review assumptions	flow	Design comparison	Partial	Pending
+GitHub / Advanced / Explain it back	git	github · 154 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Open source / Parts / Git	package-managers	git	Role and connection	D	Trace data	flow	Open-source repository exploration	Partial	Pending
+Open source / Parts / GitHub	package-managers	github	Role and connection	D	Trace data	flow	Open-source repository exploration	Partial	Pending
+Open source / Parts / Unit testing	package-managers	unit-testing	Role and connection	D	Trace data	flow	Open-source repository exploration	Partial	Pending
+Open source / Start here / Can I sell an app even if others can read its instructions?	package-managers	open-source · 62 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Start here / Before we begin	package-managers	open-source · 168 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Start here / What counts as information?	package-managers	open-source · 161 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Building blocks / Who gives the instructions?	package-managers	open-source · 221 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Building blocks / What is a folder?	package-managers	open-source · 260 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Building blocks / How do two machines talk?	package-managers	open-source · 249 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Building blocks / Who answers a request?	package-managers	open-source · 230 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Building blocks / How does a team share work?	package-managers	open-source · 228 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Core idea / Open source	package-managers	open-source · 152 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Core idea / What goes in?	package-managers	open-source · 131 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Core idea / Connect the clues	package-managers	open-source · 200 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Inside / Problem	package-managers	open-source · 152 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Inside / Input	package-managers	open-source · 131 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Inside / Method	package-managers	open-source · 135 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Inside / Result	package-managers	open-source · 86 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Inside / Check	package-managers	open-source · 110 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Real use / Try it in context	package-managers	open-source · 354 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Real use / Does publishing a repository automatically let a stranger resell a copy?	package-managers	open-source · 110 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Real use / Predict the steps	package-managers	open-source · 62 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Advanced / Under the surface	package-managers	open-source · 196 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Open source / Advanced / Choice and trade-off	package-managers	open-source · 110 chars	Check transfer	D	Review short explanation	flow	Open-source repository exploration	Partial	Pending
+Open source / Advanced / Explain it back	package-managers	open-source · 136 chars	Check transfer	D	Review assumptions	flow	Open-source repository exploration	Partial	Pending
+Unit testing / Parts / Git	package-managers	git	Role and connection	D	Trace data	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Parts / GitHub	package-managers	github	Role and connection	D	Trace data	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Parts / Open source	package-managers	open-source	Role and connection	D	Trace data	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Start here / How can you catch a broken discount rule before opening the shop?	package-managers	unit-testing · 54 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Start here / Before we begin	package-managers	unit-testing · 168 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Start here / What counts as information?	package-managers	unit-testing · 161 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Building blocks / Who gives the instructions?	package-managers	unit-testing · 221 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Building blocks / What is a folder?	package-managers	unit-testing · 260 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Building blocks / How do two machines talk?	package-managers	unit-testing · 249 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Building blocks / Who answers a request?	package-managers	unit-testing · 230 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Building blocks / How does a team share work?	package-managers	unit-testing · 228 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Core idea / Unit testing	package-managers	unit-testing · 84 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Core idea / What goes in?	package-managers	unit-testing · 131 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Core idea / Connect the clues	package-managers	unit-testing · 155 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Inside / Problem	package-managers	unit-testing · 84 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Inside / Input	package-managers	unit-testing · 131 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Inside / Method	package-managers	unit-testing · 98 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Inside / Result	package-managers	unit-testing · 115 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Inside / Check	package-managers	unit-testing · 111 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Real use / Try it in context	package-managers	unit-testing · 346 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Real use / What if the app displays the original price despite a passing test?	package-managers	unit-testing · 111 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Real use / Predict the steps	package-managers	unit-testing · 54 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Advanced / Under the surface	package-managers	unit-testing · 154 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Advanced / Choice and trade-off	package-managers	unit-testing · 111 chars	Check transfer	D	Review short explanation	flow	Comparing AI coding agents	Partial	Pending
+Unit testing / Advanced / Explain it back	package-managers	unit-testing · 142 chars	Check transfer	D	Review assumptions	flow	Comparing AI coding agents	Partial	Pending
+Monitoring / Parts / Deployment	deployment	deployment	Role and connection	D	Trace data	flow	Performance profiling	Partial	Pending
+Monitoring / Parts / Node.js	deployment	node-js	Role and connection	D	Trace data	flow	Performance profiling	Partial	Pending
+Monitoring / Parts / Docker Compose	deployment	docker-compose	Role and connection	D	Trace data	flow	Performance profiling	Partial	Pending
+Monitoring / Parts / Environment variables	deployment	environment-variables	Role and connection	D	Trace data	flow	Performance profiling	Partial	Pending
+Monitoring / Start here / How do we find out that a website is slowing down?	deployment	monitoring · 56 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Start here / Before we begin	deployment	monitoring · 168 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Start here / What counts as information?	deployment	monitoring · 161 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Who gives the instructions?	deployment	monitoring · 221 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / How do two machines talk?	deployment	monitoring · 249 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Who answers a request?	deployment	monitoring · 230 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Whose computer runs the app?	deployment	monitoring · 200 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / How can a machine keep a letter?	deployment	monitoring · 216 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Who does the work?	deployment	monitoring · 257 chars	Check CPU	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Where do instructions wait?	deployment	monitoring · 235 chars	Check RAM	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Building blocks / Who shares the machine?	deployment	monitoring · 256 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Core idea / Monitoring	deployment	monitoring · 144 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Core idea / What goes in?	deployment	monitoring · 116 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Core idea / Connect the clues	deployment	monitoring · 183 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Inside / Problem	deployment	monitoring · 144 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Inside / Input	deployment	monitoring · 116 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Inside / Method	deployment	monitoring · 124 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Inside / Result	deployment	monitoring · 105 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Inside / Check	deployment	monitoring · 87 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Real use / Try it in context	deployment	monitoring · 347 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Real use / Could every server be running while customers still cannot pay?	deployment	monitoring · 87 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Real use / Predict the steps	deployment	monitoring · 56 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Advanced / Under the surface	deployment	monitoring · 164 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Monitoring / Advanced / Choice and trade-off	deployment	monitoring · 87 chars	Check transfer	D	Review short explanation	flow	Performance profiling	Partial	Pending
+Monitoring / Advanced / Explain it back	deployment	monitoring · 127 chars	Check transfer	D	Review assumptions	flow	Performance profiling	Partial	Pending
+Playground / Running a local AI model	ai	inference	Hands-on validation	D	Reproduce exercise	flow	Running a local AI model	Partial	Pending
+Playground / Comparing local and cloud AI	generative-ai	llm	Hands-on validation	D	Reproduce exercise	flow	llm, attention	Partial	Pending
+Playground / Exploring an AI API	internet, programming-languages	api	Hands-on validation	D	Reproduce exercise	flow	Exploring an AI API	Partial	Pending
+Playground / Building a conceptual chatbot	generative-ai	assistant	Hands-on validation	D	Reproduce exercise	flow	Building a conceptual chatbot	Partial	Pending
+Playground / Exploring a RAG document assistant	llm, embeddings, vector-database	rag	Hands-on validation	D	Reproduce exercise	flow	Exploring a RAG document assistant	Partial	Pending
+Playground / Understanding a tool-using AI agent	generative-ai	ai-agents	Hands-on validation	D	Reproduce exercise	flow	Understanding a tool-using AI agent	Partial	Pending
+Playground / Comparing AI coding agents	package-managers	unit-testing	Hands-on validation	D	Reproduce exercise	flow	Comparing AI coding agents	Partial	Pending
+Playground / Python automation	programming-languages, interpreter	python	Hands-on validation	D	Reproduce exercise	flow	Python automation	Partial	Pending
+Playground / Command-line applications	gui	cli	Hands-on validation	D	Reproduce exercise	flow	Command-line applications	Partial	Pending
+Playground / Browser extensions	dns, internet	website	Hands-on validation	D	Reproduce exercise	flow	Browser extensions	Partial	Pending
+Playground / Browser automation	operating-systems	gui	Hands-on validation	D	Reproduce exercise	flow	Browser automation	Partial	Pending
+Playground / Web scraping	software-architecture	frontend	Hands-on validation	D	Reproduce exercise	flow	Web scraping	Partial	Pending
+Playground / Data analysis	database	data-science	Hands-on validation	D	Reproduce exercise	flow	Data analysis	Partial	Pending
+Playground / Interactive dashboards	software-architecture	web-application	Hands-on validation	D	Reproduce exercise	flow	Interactive dashboards	Partial	Pending
+Playground / SQL databases	database	sqlite	Hands-on validation	D	Reproduce exercise	flow	SQL databases	Partial	Pending
+Playground / Semantic search	generative-ai	embeddings	Hands-on validation	D	Reproduce exercise	vectors	Semantic search	Partial	Pending
+Playground / Search engines	files	database	Hands-on validation	D	Reproduce exercise	database	Search engines	Partial	Pending
+Playground / Docker containers	operating-systems	docker	Hands-on validation	D	Reproduce exercise	containers	Docker containers	Partial	Pending
+Playground / Multi-container applications	docker	docker-compose	Hands-on validation	D	Reproduce exercise	flow	Multi-container applications	Partial	Pending
+Playground / Self-hosting	virtual-machines	deployment	Hands-on validation	D	Reproduce exercise	flow	Self-hosting	Partial	Pending
+Playground / Linux system exploration	kernels	linux	Hands-on validation	D	Reproduce exercise	flow	Linux system exploration	Partial	Pending
+Playground / Virtual machines	operating-systems	virtual-machines	Hands-on validation	D	Reproduce exercise	flow	Virtual machines	Partial	Pending
+Playground / Client-server communication	networks	tcp	Hands-on validation	D	Reproduce exercise	flow	internet	Partial	Pending
+Playground / Network packet journeys	computer-fundamentals	networks	Hands-on validation	D	Reproduce exercise	flow	internet	Partial	Pending
+Playground / Encryption and software trust	authentication	encryption	Hands-on validation	D	Reproduce exercise	flow	Encryption and software trust	Partial	Pending
+Playground / Computer vision	ai	computer-vision	Hands-on validation	D	Reproduce exercise	flow	Computer vision	Partial	Pending
+Playground / Gesture recognition	input-output	sensors	Hands-on validation	D	Reproduce exercise	flow	Gesture recognition	Partial	Pending
+Playground / Speech recognition	ai	speech-recognition	Hands-on validation	D	Reproduce exercise	flow	Speech recognition	Partial	Pending
+Playground / Text-to-speech	generative-ai	text-to-speech	Hands-on validation	D	Reproduce exercise	flow	Text-to-speech	Partial	Pending
+Playground / Machine learning training	machine-learning	training	Hands-on validation	D	Reproduce exercise	flow	Machine learning training	Partial	Pending
+Playground / Cloud deployment	virtual-machines	cloud-computing	Hands-on validation	D	Reproduce exercise	flow	Cloud deployment	Partial	Pending
+Playground / WebSockets	internet, programming-languages	api	Hands-on validation	D	Reproduce exercise	flow	Exploring an AI API	Partial	Pending
+Playground / IoT	sensors, microcontrollers	iot	Hands-on validation	D	Reproduce exercise	flow	IoT	Partial	Pending
+Playground / Hardware and GPU performance	laptop	gpu	Hands-on validation	D	Reproduce exercise	gpu	Hardware and GPU performance	Partial	Pending
+Playground / Blockchain fundamentals	sensors	blockchain	Hands-on validation	D	Reproduce exercise	flow	Blockchain fundamentals	Partial	Pending
+Playground / Software testing and debugging	package-managers	unit-testing	Hands-on validation	D	Reproduce exercise	flow	Comparing AI coding agents	Partial	Pending
+Playground / Performance profiling	deployment	monitoring	Hands-on validation	D	Reproduce exercise	flow	Performance profiling	Partial	Pending
+Playground / Open-source repository exploration	package-managers	open-source	Hands-on validation	D	Reproduce exercise	flow	Open-source repository exploration	Partial	Pending
+Playground / Local AI with Ollama	generative-ai	llm	Hands-on validation	D	Reproduce exercise	flow	llm, attention	Partial	Pending
+Playground / AI APIs	internet, programming-languages	api	Hands-on validation	D	Reproduce exercise	flow	Exploring an AI API	Partial	Pending
+Playground / Local AI application	generative-ai	ai-agents	Hands-on validation	D	Reproduce exercise	flow	Understanding a tool-using AI agent	Partial	Pending
+Playground / Retrieval-augmented generation	llm, embeddings, vector-database	rag	Hands-on validation	D	Reproduce exercise	flow	Exploring a RAG document assistant	Partial	Pending
+Playground / AI agent	generative-ai	ai-agents	Hands-on validation	D	Reproduce exercise	flow	Understanding a tool-using AI agent	Partial	Pending
+Playground / Python automation	programming-languages, interpreter	python	Hands-on validation	D	Reproduce exercise	flow	Python automation	Partial	Pending
+Playground / CLI application	instructions	programming-languages	Hands-on validation	D	Reproduce exercise	flow	Design comparison	Partial	Pending
+Playground / Browser extension — QuickSave	software-architecture	frontend	Hands-on validation	D	Reproduce exercise	flow	Web scraping	Partial	Pending
+Playground / Pandas data analysis	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Interactive dashboard	software-architecture	frontend	Hands-on validation	D	Reproduce exercise	flow	Web scraping	Partial	Pending
+Playground / SQL and databases	files	database	Hands-on validation	D	Reproduce exercise	database	Search engines	Partial	Pending
+Playground / Docker containers	operating-systems	docker	Hands-on validation	D	Reproduce exercise	containers	Docker containers	Partial	Pending
+Playground / Self-hosting	virtual-machines	deployment	Hands-on validation	D	Reproduce exercise	flow	Self-hosting	Partial	Pending
+Playground / Linux and system automation	cpu, ram	operating-systems	Hands-on validation	D	Reproduce exercise	flow	scheduling, paging, locks, allocate, disk	Partial	Pending
+Playground / Networking	networks	internet	Hands-on validation	D	Reproduce exercise	network	internet	Partial	Pending
+Playground / Defensive cybersecurity and CTFs	networks	authentication	Hands-on validation	D	Reproduce exercise	flow	Design comparison	Partial	Pending
+Playground / Web scraper	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Computer vision	machine-learning	neural-network	Hands-on validation	D	Reproduce exercise	neural	Design comparison	Partial	Pending
+Playground / Speech AI	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Practical machine learning	machine-learning	neural-network	Hands-on validation	D	Reproduce exercise	neural	Design comparison	Partial	Pending
+Playground / Cloud computing	virtual-machines	cloud-computing	Hands-on validation	D	Reproduce exercise	flow	Cloud deployment	Partial	Pending
+Playground / Real-time apps and WebSockets	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / IoT and physical computing	sensors, microcontrollers	iot	Hands-on validation	D	Reproduce exercise	flow	IoT	Partial	Pending
+Playground / Virtual machines and operating systems	cpu, ram	operating-systems	Hands-on validation	D	Reproduce exercise	flow	scheduling, paging, locks, allocate, disk	Partial	Pending
+Playground / Open-source contributions	files, folders	git	Hands-on validation	D	Reproduce exercise	git	Design comparison	Partial	Pending
+Playground / How the internet works	networks	internet	Hands-on validation	D	Reproduce exercise	network	internet	Partial	Pending
+Playground / Personal knowledge search engine	generative-ai	vector-database	Hands-on validation	D	Reproduce exercise	vectors	Design comparison	Partial	Pending
+Playground / Hardware and GPU computing	laptop	gpu	Hands-on validation	D	Reproduce exercise	gpu	Hardware and GPU performance	Partial	Pending
+Playground / Financial dashboard	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Mini search engine	files	database	Hands-on validation	D	Reproduce exercise	database	Search engines	Partial	Pending
+Playground / Automation workflows	generative-ai	ai-agents	Hands-on validation	D	Reproduce exercise	flow	Understanding a tool-using AI agent	Partial	Pending
+Playground / Blockchain fundamentals	sensors	blockchain	Hands-on validation	D	Reproduce exercise	flow	Blockchain fundamentals	Partial	Pending
+Playground / Web performance	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Software testing	Map prerequisites	Plan	Hands-on validation	D	Reproduce exercise	Design trace	Design comparison	Open	Pending
+Playground / Deployment and production	virtual-machines	deployment	Hands-on validation	D	Reproduce exercise	flow	Self-hosting	Partial	Pending
+Playground / AI coding agents laboratory	generative-ai	ai-agents	Hands-on validation	D	Reproduce exercise	flow	Understanding a tool-using AI agent	Partial	Pending
