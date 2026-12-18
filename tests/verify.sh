@@ -18,3 +18,4 @@ for file in dist/*.js tests/*.mjs gateway.mjs; do node --check "$file"; done
 for suite in validate education zero studio basics terminal reader journey; do node "tests/$suite.mjs"; done
 node tests/depth.mjs
 node curriculum/depth.mjs
+node tests/scene-start.mjs

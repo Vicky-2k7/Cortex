@@ -56,7 +56,7 @@ export function lab(s,lesson,speak){
  let resume=saved.get(l.id);if(resume){fail=resume[2];if(boot)$('fault').value=fail;seek(resume[0]);clock.phase=resume[1];update()}
  $('view').value='Solid';$('cut').hidden=true
  }
- s.step=dt=>{clock.advance(dt);s.phase=clock.phase;s.pressed=l.id==='laptop'&&started&&!clock.i&&clock.phase<.18}
+ s.step=dt=>{if(!l)return;clock.advance(dt);s.phase=clock.phase;s.pressed=l.id==='laptop'&&started&&!clock.i&&clock.phase<.18}
  s.manual=()=>{manual=true;$('manual').checked=true;$('rotateBtn').classList.remove('active')}
  return{init,stop,toggle,seek,next:()=>seek(started?clock.i+1:0),inspect:p=>{let k=targets.indexOf(s.model.parts.indexOf(p));if(k<0)return false;seek(k);return true}}
 }

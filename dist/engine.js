@@ -142,7 +142,16 @@ export class Scene{
   this.resizeObserver=new ResizeObserver(()=>this.resize());this.resizeObserver.observe(canvas);this.resize();
   this.visible=true;this.observer=new IntersectionObserver(([e])=>{this.visible=e.isIntersecting});this.observer.observe(canvas);bindCamera(this);this.last=performance.now();this.frame=requestAnimationFrame(t=>this.tick(t));
  }
- resize(){const r=this.canvas.getBoundingClientRect();this.w=r.width||1;this.h=r.height||1;const ratio=Math.min(innerWidth<720?1.35:1.7,window.devicePixelRatio||1);this.ratio=ratio;this.canvas.width=Math.round(this.w*ratio);this.canvas.height=Math.round(this.h*ratio)}
+ resize(){
+  const {width,height}=this.canvas.getBoundingClientRect()
+  this.w=width;this.h=height
+  if(width<=2||height<=2)return
+  this.ratio=Math.min(innerWidth<720?1.35:1.7,window.devicePixelRatio||1)
+  // Assigning even the same dimensions clears the canvas.
+  const w=Math.round(width*this.ratio),h=Math.round(height*this.ratio)
+  if(this.canvas.width!==w)this.canvas.width=w
+  if(this.canvas.height!==h)this.canvas.height=h
+ }
  setModel(model){this.strength=0;this.blocked=false;this.home();this.zoom=this.reduced?1:.77;this.view="Solid";this.model=model;this.stage=0;this.expTarget=1;this.explode=this.reduced?1:.05;this.yaw=model.mode==="laptop"?-.33:-.48;this.pitch=model.mode==="laptop"?.39:.58;this.sceneAlpha=this.reduced?1:.15;this.orbit=false;this.focus=false;this.labels.replaceChildren();this.tags=model.parts.map(p=>{if(!p.label)return null;const el=document.createElement("button");el.className="component-tag";el.textContent=p.name;el.title=p.id?"Explore "+p.name:"Inspect "+p.name;el.addEventListener("click",()=>this.onSelect(p));this.labels.append(el);return el})}
  setZoom(z){this.aim=Math.max(.52,Math.min(2.6,z))}
  toggleExplosion(){this.expTarget=this.expTarget?0:1;return!!this.expTarget}
