@@ -107,7 +107,29 @@ export function demo(id,box,go,state){
  const out=text()
  return {draw:(i,row)=>{code.textContent='1   '+state.trace[0][5].replaceAll('\n','\n    ');out.textContent='TERMINAL   '+(i?'$ python demo.py':'')+(i===11?'\n'+row[5]:'')}}
  }
- if(['website','web-application','desktop-applications','mobile-apps'].includes(id)){
+ if(id==='website'){
+ const laptop=el(panel,'div');laptop.className='notebook'
+ const chrome=el(laptop,'div','●   ●   ●      /   Sample shop');chrome.className='browser-bar'
+ const face=el(laptop,'div');face.className='shop-face'
+ el(face,'small','STATIONERY   /   CATALOGUE')
+ const form=el(face,'div');form.className='search-strip'
+ el(form,'span','Notebook')
+ el(form,'button','Search',()=>go(0,true))
+ const cursor=el(face,'span','➤');cursor.className='click-pointer';cursor.setAttribute('aria-hidden','true')
+ const detail=el(face,'output')
+ return {draw:(i,row)=>{
+ laptop.classList.toggle('entering',i>2&&i<12)
+ cursor.hidden=i!==2
+ chrome.textContent=i>2&&i<12?'INSIDE   /   '+row[1]:'●   ●   ●      /   Sample shop'
+ detail.textContent=i===12?'Notebook   ·   ₹40':i===0?'Press Search to follow this example':row[4]
+ }}
+ }
+ if(id==='operating-systems'||id==='cloud-computing'||id==='neural-network'){
+ const stack=el(panel,'div');stack.className='layer-map'
+ const labels=state.trace.map((r,i)=>{const node=el(stack,'button',r[0],()=>go(i));return node})
+ return {draw:i=>labels.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)))}
+ }
+ if(['web-application','desktop-applications','mobile-apps'].includes(id)){
  const screen=el(panel,'div');screen.className='screen'
  const title=el(screen,'small'),view=el(screen,'strong')
  const run=el(screen,'button',({'website':'Search products','web-application':'Sign in','mobile-apps':'Upload photo','desktop-applications':'Open editor'})[id],()=>go(0,true))

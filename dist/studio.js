@@ -54,7 +54,7 @@ export function studio(l,open,controller,hardware){
  }
  if(record?.team&&!spec)state.trace=state.trace.slice(1)
 
- let timer,player,limit
+ let timer,player,voiceControl
  const stop=()=>{clearInterval(timer);timer=null;if(player)player.textContent='Play'}
  const intro=make(unit,'article')
  const q=spec?.q||all[0][0][0]
@@ -68,7 +68,7 @@ export function studio(l,open,controller,hardware){
  const base=closeAction(intro,'Terms and prerequisites')
  for(const [heading,body] of all[1]){make(base,'strong',heading);make(base,'p',body)}
  const links=rail(base);for(const id of needs(l.id))button(links,byId[id].name,()=>open(id))
- const visual=make(unit,'div');visual.className='stage-window'
+ const visual=make(unit,'div');visual.className='stage-window';visual.hidden=hardware
  if(l.id==='python'){
  const row=rail(visual)
  compiled.examples.forEach((x,k)=>button(row,['Print text','Multiply','Call a function'][k],()=>{state.sample=k;state.step=0;studio(l,open,controller,hardware)},k===state.sample))
@@ -86,7 +86,7 @@ export function studio(l,open,controller,hardware){
  iot:['Soil','Probe','Chip','Cloud'],networks:['Device','Address','Switch','Peer'],
  internet:['Device','Router','Network','Server'],video:['Source','CDN','Buffer','Screen']
  }[l.id]
- const route={internet:[0,1,2,3,0],api:[0,0,1,2,2,3,2,1,0,0],website:[0,1,1,2,3,0],'web-application':[0,0,0,1,2,1,1,3,1,0],'mobile-apps':[0,0,0,0,1,3,2,0],terminal:[0,3,1,2,2,2,3,3,3,3,3,1],python:[0,0,1,1,1,1,1,2,2,2,2,3],iot:[0,1,1,2,2,2,3,3,3,3,2],video:[0,1,1,2,2,2,3,2]}[l.id]
+ const route={internet:[0,1,2,3,0],api:[0,0,1,2,2,3,2,1,0,0],website:[0,1,0,0,0,0,1,2,2,3,1,0,0],'web-application':[0,0,0,1,2,1,1,3,1,0],'mobile-apps':[0,0,0,0,1,3,2,0],terminal:[0,3,1,2,2,2,3,3,3,3,3,1],python:[0,0,1,1,1,1,1,2,2,2,2,3],iot:[0,1,1,2,2,2,3,3,3,3,2],video:[0,1,1,2,2,2,3,2]}[l.id]
  let pulse,stations
  if(lanes){
  make(visual,'small','Conceptual path · highlighted by step')
@@ -94,7 +94,7 @@ export function studio(l,open,controller,hardware){
  stations=lanes.map(label=>make(signal,'b',label))
  pulse=make(signal,'i')
  }
- const track=make(visual,'div');track.className='stepway'
+ const track=make(visual,'div');track.className='stepway';track.hidden=!!visual.querySelector('.layer-map')
  const card=make(visual,'div');card.className='active-step';card.setAttribute('aria-live','polite')
  const actions=rail(visual)
  const prev=button(actions,'‹ Back one step',()=>go(state.step-1))
@@ -120,16 +120,23 @@ export function studio(l,open,controller,hardware){
  show(state.step)
  }
  function go(i,auto=false){
- stop();window.speechSynthesis?.cancel();show(i)
+ stop();voiceControl?.stop();window.speechSynthesis?.cancel();show(i)
  if(auto&&i<(demoUI.limit?.()??trace.length-1)){player.textContent='Pause';timer=setInterval(()=>show(state.step+1),l.id==='api'?1300:3900)}
  }
  const story=trace.map((r,k)=>(k===0?q+' '+opening+' ':k===trace.length-1?'Now look at the result. ':'')+r[0]+'. '+r[2])
- reader(audio,[['Guided explanation',story]],make,i=>{if(i<=(demoUI.limit?.()??trace.length-1))show(i)},stop)
+ voiceControl=reader(audio,[['Guided explanation',story]],make,i=>{if(i<=(demoUI.limit?.()??trace.length-1))show(i)},stop,()=>demoUI.limit?.()??trace.length-1)
  const article=make(unit,'article')
  if(spec)paragraph(article,spec.end)
  else{
- if(!record)paragraph(article,all[4][0][1])
+ if(!record&&!authored(l.id))paragraph(article,all[4][0][1])
  paragraph(article,all[5][0][1]);paragraph(article,l.failure)
+ }
+ if(l.id==='website'){
+ make(article,'h3','What changes with a different action?')
+ const row=rail(article)
+ button(row,'Follow a sign-in request',()=>open('web-application'))
+ button(row,'Follow a photo upload',()=>open('mobile-apps'))
+ button(row,'Compare a desktop editor',()=>open('desktop-applications'))
  }
  if(l.id==='python'){
  make(article,'h3','When does translation happen?')

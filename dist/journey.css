@@ -79,3 +79,16 @@ body:is([data-page=roadmap],[data-page=explorer]) #workspace{width:min(1160px,10
 #studio .active-step p{max-width:74ch}
 #studio .signal b:first-child{border-color:#42798e}
 @media(max-width:560px){#studio .signal b{font-size:11px;padding:6px}#studio .signal{gap:2px}}
+.notebook{position:relative;margin:12px auto 29px;width:min(82%,470px);background:#112738;border:8px solid #304558;box-shadow:0 0 0 1px #668198,0 15px 30px #0007;border-radius:10px;transition:transform .7s,border-color .7s}
+.notebook:after{content:'';position:absolute;bottom:-20px;height:12px;left:-9%;right:-9%;background:linear-gradient(#798e9c,#34485b);border-radius:3px 3px 14px 14px}
+.notebook.entering{transform:scale(1.07);border-color:#296f75}
+.browser-bar{font:12px monospace;letter-spacing:1px;padding:9px;color:#9bc4de;background:#091825}
+.shop-face{padding:19px;position:relative}
+.search-strip{display:flex;justify-content:space-between;align-items:center;margin-top:12px;border-bottom:1px solid #497487;gap:6px;flex-wrap:wrap}
+#studio .search-strip button{background:#7be3d5;color:#06272a;font-weight:700}
+.click-pointer{position:absolute;right:18%;top:50%;color:#fff;text-shadow:1px 1px 3px #02141b;font-size:25px;transform:rotate(-140deg);animation:pointer-in 1s ease-out}
+@keyframes pointer-in{from{transform:translate(-100px,30px) rotate(-140deg)}}
+.layer-map{display:grid;gap:5px;justify-items:center}
+#studio #unit .layer-map button{width:min(95%,440px);text-align:center;margin:0;transition:background .3s}
+#studio #unit .layer-map button[aria-pressed=true]{background:#184846}
+@media(max-width:520px){.notebook{width:94%}.shop-face{padding:10px}.search-strip{font-size:13px}}

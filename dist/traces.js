@@ -66,12 +66,19 @@ Transform|Network layers|Small learned calculations refine these clues. Repeatin
 Score|Output layer|The model gives possible next pieces scores. A mathematical rule called softmax can turn scores into probabilities.|Final representation|Next-token probabilities
 Choose|Decoder|A decoding rule selects a piece, perhaps “Sun”. This is an illustration, not a trace from a commercial model.|Probabilities|One token
 Continue|Generation loop|Add that token to the context and repeat until a stop rule applies. Generating plausible words does not guarantee factual accuracy.|Extended context|An answer to verify`,
- website:`Enter an address|Browser|The browser reads the address and separates the website name from the requested path.|A URL|Host and path
-Locate|DNS resolver|A domain name service looks up a network address unless the answer is already cached.|Host|IP address
-Connect|Network|For this example the browser opens a connection and checks the server certificate before sending a private request over HTTPS.|IP and host|Encrypted connection
-Request|Web server|The server receives a request for the page and routes it to the application.|Page path|Application request
-Look up|Application and database|For a shop page the application asks for a product by its identifier. It chooses which fields the visitor may see.|Product ID|Name and price
-Display|Browser|The browser turns the response into a visible page. A later click can begin another request.|Page data|Product on screen`,
+ website:`Open the shop|Laptop|A browser is a program that displays a site. Entering an address starts the work of finding that site.|Website address|Shop requested
+Find the site|Browser|DNS looks up the server’s address. For this example an encrypted HTTPS connection carries the page back. A cached page may need less work.|Site name|Shop page
+Click Search|Pointer|The laptop reports a click at a location. The browser works out which button lies there. A keyboard activation can trigger the same action.|Pointer position|Click event
+Inside the page|Browser engine|HTML describes the elements. The browser keeps a tree of these elements in memory called the DOM. CSS describes how they should look.|Page elements|Search control
+Read the query|Frontend|JavaScript code attached to the button runs. It reads the search box and removes stray spaces. This visible part of the application is its frontend.|Click event|Notebook
+Build a request|API client|The site and server agree on a request format. Here the search term is part of a GET request to a resource called products.|Notebook|GET /products?q=Notebook
+Carry the request|Network|The browser sends data over the connection. Network equipment forwards packets toward the server. The moving light represents a message, not a literal object.|Encrypted data|Delivered request
+Choose a handler|Server|A server is a program that listens for requests. It chooses the code that handles product searches. A busy site might spread requests over several servers.|Request path|Search handler
+Check the request|Backend|The backend runs away from your screen. It checks the search text and decides which products this customer may see. Browser checks alone cannot enforce these rules.|Search term|Allowed query
+Read the catalogue|Database|An index helps find matching records without scanning the entire list. A small shop could also use a file. This demonstration uses a fixed sample.|Allowed query|Notebook · ₹40
+Return the match|Network|The service returns a success code and named values in JSON, a text format programs can read. The browser waits for this reply without freezing the page.|Sample row|200 · Notebook · ₹40
+Draw the result|Frontend|The page reads the result, inserts a product entry into the document tree and asks the browser to draw the updated area.|Response|New product card
+Back at the laptop|Browser|You see the product and price. The search changed only part of the screen. An empty result, a slow reply and a broken connection should each have a different message.|Updated page|Notebook · ₹40`,
  'mobile-apps':`Install|Mobile operating system|A store distributes a signed package. Native apps use platform tools. Cross-platform apps share code. Hybrid apps can embed a web view inside a native shell.|Package|Installed application
 Open|App lifecycle|The system starts or resumes the app. The app can load a saved draft from local storage. Background work is subject to system limits.|Launch event|Visible screen
 Take a photo|Camera service|A mobile app asks for permission or lets you choose a photo through the system picker.|User choice|Selected image

@@ -1,6 +1,6 @@
 let halt=()=>{}
 export const silence=()=>halt()
-export function reader(host,sets,make,highlight=()=>{},before=()=>{}){
+export function reader(host,sets,make,highlight=()=>{},before=()=>{},limit=()=>Infinity){
  silence()
  const synth=window.speechSynthesis
  let token=0,active=false,paused=false,i=0,rows=sets[0][1]
@@ -22,18 +22,18 @@ export function reader(host,sets,make,highlight=()=>{},before=()=>{}){
  const mark=()=>Array.from(list.children).forEach((b,k)=>b.setAttribute('aria-current',k===i?'step':'false'))
  function stop(){token++;if(active){synth.cancel();if(synth.paused)synth.resume()}active=paused=false;pause.textContent='Pause';pause.disabled=true}
  function play(){
- before();stop();synth.cancel();synth.resume();highlight(i)
+ before();stop();i=Math.min(i,limit());synth.cancel();synth.resume();highlight(i)
  const run=token,u=new SpeechSynthesisUtterance(rows[i])
  u.lang='en-IN';u.voice=synth.getVoices().find(v=>v.voiceURI===voice.value)||null
  if(u.voice)u.lang=u.voice.lang
  u.volume=+volume.value;u.rate=+rate.value
  active=true;pause.disabled=false;mark()
  status.textContent='Passage '+(i+1)+' of '+rows.length
- u.onend=()=>{if(token!==run)return;active=false;if(i+1<rows.length){i++;play()}else{stop();status.textContent='Lesson finished.'}}
+ u.onend=()=>{if(token!==run)return;active=false;if(i+1<rows.length&&i<limit()){i++;play()}else{stop();status.textContent='Lesson finished.'}}
  u.onerror=()=>{if(token===run){stop();status.textContent='Voice playback unavailable. Use the transcript or choose another voice.'}}
  synth.speak(u)
  }
- function seek(n){const resume=active&&!paused;stop();i=Math.min(rows.length-1,Math.max(0,n));mark();highlight(i);status.textContent='Passage '+(i+1)+' of '+rows.length;if(resume)play()}
+ function seek(n){const resume=active&&!paused;stop();i=Math.min(limit(),rows.length-1,Math.max(0,n));mark();highlight(i);status.textContent='Passage '+(i+1)+' of '+rows.length;if(resume)play()}
  const btn=(t,f)=>make(buttons,'button',t,f)
  btn('Previous',()=>seek(i-1));btn('Play',play)
  const pause=btn('Pause',()=>{if(paused)synth.resume();else synth.pause();paused=!paused;pause.textContent=paused?'Resume':'Pause';status.textContent=paused?'Paused':'Reading passage '+(i+1)})
@@ -47,4 +47,5 @@ export function reader(host,sets,make,highlight=()=>{},before=()=>{}){
  voices();synth.addEventListener('voiceschanged',voices)
  for(const field of [voice,rate,volume])field.onchange=()=>{if(active&&!paused)play()}
  halt=()=>{stop();synth.removeEventListener('voiceschanged',voices);halt=()=>{}}
+ return {stop}
 }
