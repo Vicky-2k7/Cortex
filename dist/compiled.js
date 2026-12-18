@@ -1282,6 +1282,96 @@ export default {
    "docker-compose",
    "environment-variables",
    "cloud-computing"
+  ],
+  "rom": [
+   "motherboard",
+   "laptop",
+   "cpu",
+   "keyboard"
+  ],
+  "hdd": [
+   "ssd",
+   "laptop",
+   "cpu",
+   "motherboard"
+  ],
+  "buses": [
+   "motherboard",
+   "laptop",
+   "cpu",
+   "keyboard"
+  ],
+  "machine-code": [
+   "programming-languages",
+   "compiler",
+   "typescript",
+   "javascript"
+  ],
+  "assembly": [
+   "machine-code",
+   "programming-languages",
+   "compiler",
+   "typescript"
+  ],
+  "bytecode": [
+   "interpreter",
+   "programming-languages",
+   "compiler",
+   "typescript"
+  ],
+  "runtime": [
+   "bytecode",
+   "programming-languages",
+   "compiler",
+   "typescript"
+  ],
+  "jit": [
+   "runtime",
+   "programming-languages",
+   "compiler",
+   "typescript"
+  ],
+  "garbage-collection": [
+   "runtime",
+   "programming-languages",
+   "compiler",
+   "typescript"
+  ],
+  "packets": [
+   "networks",
+   "internet",
+   "dns",
+   "router"
+  ],
+  "bandwidth": [
+   "packets",
+   "internet",
+   "dns",
+   "router"
+  ],
+  "latency": [
+   "bandwidth",
+   "internet",
+   "dns",
+   "router"
+  ],
+  "ip-address": [
+   "packets",
+   "internet",
+   "dns",
+   "router"
+  ],
+  "routing": [
+   "ip-address",
+   "internet",
+   "dns",
+   "router"
+  ],
+  "ports": [
+   "ip-address",
+   "internet",
+   "dns",
+   "router"
   ]
  }
 }

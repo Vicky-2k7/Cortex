@@ -53,7 +53,8 @@ export function studio(l,open,controller,hardware){
  const tracing=()=>spec?.steps.length?spec.steps.map(([title,detail])=>[title,l.name,detail]):stages(l,all,state.sample)
  state.trace=tracing()
  const record=l.record
- if(record&&!spec&&!authored(l.id)&&!record.team){
+ if(record?.group==='Systems in practice')state.trace=state.trace.slice(1)
+ else if(record&&!spec&&!authored(l.id)&&!record.team){
  const verbs=record.map?.split('→').map(s=>s.trim())
  state.trace=state.trace.slice(1).map((r,i)=>[verbs?.[i]||['Observe','Work through','Result','Check the limit'][i],...r.slice(1)])
  }
@@ -69,6 +70,7 @@ export function studio(l,open,controller,hardware){
  const opening=spec?.intro||l.definition
  paragraph(intro,opening)
  if(spec)paragraph(intro,spec.more)
+ else if(record?.group==='Systems in practice')paragraph(intro,record.input)
  else if(!record?.map)paragraph(intro,all[2][2][1])
  const base=closeAction(intro,'Terms and prerequisites')
  for(const [heading,body] of all[1]){make(base,'strong',heading);make(base,'p',body)}
@@ -87,7 +89,7 @@ export function studio(l,open,controller,hardware){
  const lanes={
  api:['App','Network','Service','Data'],website:['Browser','Network','Server','Store'],
  'web-application':['Browser','Server','Identity','Data'],'mobile-apps':['Phone','Network','Service','Storage'],
- terminal:['Keys','Terminal','Shell','System'],python:['Editor','CPython','System','Output'],
+ python:['Editor','CPython','System','Output'],
  iot:['Soil','Probe','Chip','Cloud'],networks:['Device','Address','Switch','Peer'],
  internet:['Device','Router','Network','Server'],video:['Source','CDN','Buffer','Screen']
  }[l.id]
@@ -112,9 +114,9 @@ export function studio(l,open,controller,hardware){
  if(lanes){const pos=route?.[i]??Math.round(3*i/Math.max(1,trace.length-1));stations.forEach((b,k)=>b.classList.toggle('now',k===pos));pulse.style.left=(6+pos*29)+'%'}
  card.replaceChildren()
  make(card,'small','STEP '+(i+1)+' / '+trace.length+(row[1]!==l.name?'   ·   '+row[1]:''))
- make(card,'h3',row[0]);make(card,'p',row[2])
+ make(card,'h3',row[0]);make(card,'p',l.id==='terminal'?row[2].replaceAll('Projects',state.target||'Projects'):row[2])
  if(row[5]&&(![0,11].includes(i)||l.id!=='python'))make(card,'pre',row[5])
- if(authored(l.id))make(card,'small',row[3]+'  →  '+row[4])
+ if(authored(l.id)&&!spec)make(card,'small',row[3]+'  →  '+row[4])
  Array.from(track.children).forEach((b,k)=>{b.disabled=k>last();b.setAttribute('aria-current',k===i?'step':'false');b.classList.toggle('passed',k<i)})
  const b=track.children[i];track.scrollLeft=b.offsetLeft-track.clientWidth/2+b.offsetWidth/2
  prev.disabled=i===0;next.disabled=i>=last()
@@ -130,6 +132,8 @@ export function studio(l,open,controller,hardware){
  }
  const story=trace.map((r,k)=>(k===0?q+' '+opening+' ':k===trace.length-1?'Now look at the result. ':'')+r[0]+'. '+r[2])
  voiceControl=reader(audio,[['Guided explanation',story]],make,i=>{if(i<=(demoUI.limit?.()??trace.length-1))show(i)},stop,()=>demoUI.limit?.()??trace.length-1)
+ const related={threads:['processes','scheduling','cpu-cores','machine-code','cache','ram'],terminal:['shell','machine-code','system-calls','file-systems','wsl'],ram:['cache','buses','virtual-memory','ssd','bandwidth']}[l.id]
+ if(related){const d=closeAction(unit,'Follow the connections');const row=rail(d);for(const id of related)button(row,byId[id].name,()=>open(id))}
  laboratory(unit,l.id)
  for(const [name,id,path,task] of trials)if(id===l.id){const d=closeAction(unit,"Playground · "+name);make(d,"strong",path);make(d,"p",task);make(d,"p","Compare your two outcomes. Which step explains the difference? "+l.failure)}
  if(chapters[l.id]){

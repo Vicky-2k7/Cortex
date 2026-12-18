@@ -14,6 +14,8 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Instructions|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Files|1. Computer fundamentals|computer-fundamentals|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Folders|1. Computer fundamentals|computer-fundamentals|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Machine code|1. Computer fundamentals|instructions|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Assembly|1. Computer fundamentals|machine-code|Needs editorial review|ADD|3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Laptop|2. Computer hardware|computer-fundamentals|Needs editorial review||0|laptop|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Keyboard|2. Computer hardware|laptop|Short stage||0|keyboard|Keep camera|Expand Press, Contact|Guided|Route checked in browser, full interactions pending|
 |Motherboard|2. Computer hardware|laptop|Needs editorial review||0|motherboard|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
@@ -39,6 +41,9 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |High-performance computing (HPC)|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
 |CUDA|2. Computer hardware|laptop|Needs editorial review||3|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Launching a game|2. Computer hardware|laptop|Short stage||1|flow|Keep camera|Expand Storage, RAM, GPU|Guided|Route checked in browser, full interactions pending|
+|ROM|2. Computer hardware|motherboard|Needs editorial review|ROM|3|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|HDD|2. Computer hardware|ssd|Needs editorial review||3|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Buses|2. Computer hardware|motherboard|Needs editorial review||3|flow|Keep camera|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Operating systems|3. Operating systems|cpu, ram|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Kernels|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Processes|3. Operating systems|operating-systems|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
@@ -69,6 +74,10 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |TypeScript|5. Programming fundamentals|programming-languages|Short stage||0|flow|Review controls|Expand TypeScript source, Type check, JavaScript, Runtime|Guided|Route checked in browser, full interactions pending|
 |Data structures|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
 |Algorithms|5. Programming fundamentals|programming-languages|Short stage||1|flow|Review controls|Expand Problem, Input, Result, Check|Guided|Route checked in browser, full interactions pending|
+|Bytecode|5. Programming fundamentals|interpreter|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Runtime|5. Programming fundamentals|bytecode|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|JIT|5. Programming fundamentals|runtime|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Garbage collection|5. Programming fundamentals|runtime|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Package managers|6. Software development ecosystem|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |pip|6. Software development ecosystem|python, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |npm|6. Software development ecosystem|javascript, package-managers|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
@@ -84,6 +93,12 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |TCP|7. Networking & internet|networks|Short stage||1|flow|Review controls|Expand SYN, ACK|Guided|Route checked in browser, full interactions pending|
 |API|7. Networking & internet|internet, programming-languages|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Streaming a video|7. Networking & internet|internet, dns|Short stage||1|flow|Review controls|Expand DNS|Guided|Route checked in browser, full interactions pending|
+|Packets|7. Networking & internet|networks|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Bandwidth|7. Networking & internet|packets|Needs editorial review|MB|3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Latency|7. Networking & internet|bandwidth|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|IP address|7. Networking & internet|packets|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Routing|7. Networking & internet|ip-address|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
+|Ports|7. Networking & internet|ip-address|Needs editorial review||3|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Software architecture|8. Websites & applications|programming-languages|Needs editorial review||4|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Website|8. Websites & applications|dns, internet|Needs editorial review||1|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
 |Frontend|8. Websites & applications|software-architecture|Short stage||0|flow|Review controls|Expand User, Browser, API, Render|Guided|Route checked in browser, full interactions pending|
@@ -216,8 +231,6 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Robotics|14. Connected & emerging technology|sensors|Short stage||2|flow|Review controls|Expand Problem, Input, Result|Guided|Route checked in browser, full interactions pending|
 |Blockchain|14. Connected & emerging technology|sensors|Short stage||0|flow|Review controls|Expand Proposed record, Validation, Block, Agreement|Guided|Route checked in browser, full interactions pending|
 |Quantum computing|14. Connected & emerging technology|sensors|Needs editorial review||0|flow|Review controls|Check transfer question with a beginner|Guided|Route checked in browser, full interactions pending|
-|ROM|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|HDD|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |CPU generations|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |x86|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |ARM|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
@@ -226,7 +239,6 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |NPU|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |BIOS|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |UEFI|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Buses|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Integrated circuits|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Microprocessors|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Hypervisors|hardware|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
@@ -240,12 +252,6 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |PHP|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |C#|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |SQL|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Machine code|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Assembly|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Bytecode|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Runtime|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|JIT|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Garbage collection|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |OOP|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Functional programming|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Procedural programming|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
@@ -265,15 +271,9 @@ Automated review flags indicate where an editor should inspect. Repeated source 
 |Documentation|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Technical debt|software|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |ISP|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Packets|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Routing|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|IP address|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Bandwidth|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Latency|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |UDP|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |HTTP|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |HTTPS|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
-|Ports|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Sockets|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |VPN|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|
 |Proxy|web|Unmapped|Missing lesson|Pending|—|Undesigned|No controls|Author and validate|Planned|No route|

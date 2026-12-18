@@ -1,3 +1,4 @@
+import {cutaway} from './cutaway.js'
 const el=(p,t,s='',fn)=>{const b=document.createElement(t);b.textContent=s;if(fn)b.onclick=fn;p.append(b);return b}
 function range(p,label,min,max,v,fn){
  const wrap=el(p,'label',label),x=el(wrap,'input');Object.assign(x,{type:'range',min,max,value:v});x.oninput=()=>fn(+x.value);return x
@@ -95,12 +96,7 @@ export function demo(id,box,go,state){
  action('Switch test image',()=>{index=index===4?5:4;draw()})
  action('Reset model',()=>{weights=[0,0,0];epochs=0;draw()});draw();return {}
  }
- if(id==='terminal'){
- const line=pre()
- action('Run mkdir Projects',()=>go(0,true))
- const link=el(panel,'a','Practise more commands');link.href='#terminal/practice'
- return {draw:i=>line.textContent='$ mkdir Projects'.slice(0,Math.min(16,3+i*7))+(i>=8?'\nHome\n  └─ Projects/':'')+(i===11?'\n$  ·  exit 0':'')}
- }
+ if(id==='terminal'||id==='threads')return cutaway(panel,go,state,el,id==='terminal')
  if(id==='python'){
  const top=el(panel,'small','EXPLORER    /    demo.py     •     Python'),code=pre()
  action('▶ Run example',()=>go(0,true))

@@ -1,4 +1,11 @@
 Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	Experiment	Status	Verification
+Logistic regression / Building blocks / What is artificial intelligence?	ai	logistic-regression · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
+Logistic regression / Building blocks / How can a machine learn?	ai	logistic-regression · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Logistic regression / Building blocks / What stays after practice?	ai	logistic-regression · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Logistic regression / Building blocks / What kind of answer?	ai	logistic-regression · 285 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Logistic regression / Building blocks / How do numbers describe similarity?	ai	logistic-regression · 239 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Logistic regression / Core idea / Logistic regression	ai	logistic-regression · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Logistic regression / Core idea / What goes in?	ai	logistic-regression · 34 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Logistic regression / Core idea / Connect the clues	ai	logistic-regression · 172 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Logistic regression / Inside / Problem	ai	logistic-regression · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Logistic regression / Inside / Input	ai	logistic-regression · 34 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
@@ -497,33 +504,34 @@ CatBoost / Real use / Watch for this	ai	catboost · 76 chars	Check transfer	D	Re
 CatBoost / Advanced / Under the surface	ai	catboost · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 CatBoost / Advanced / Choice and trade-off	ai	catboost · 76 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 CatBoost / Advanced / Explain it back	ai	catboost · 121 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Parts / Neural network	ai	neural-network	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Deep learning / Parts / Multilayer perceptron (MLP)	ai	multilayer-perceptron	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Deep learning / Parts / CNN	ai	convolutional-neural-network	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Deep learning / Parts / RNN	ai	recurrent-neural-network	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Deep learning / Start here / How might a machine recognize a face?	ai	deep-learning · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Start here / Before we begin	ai	deep-learning · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Start here / What counts as information?	ai	deep-learning · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / Who gives the instructions?	ai	deep-learning · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / What is artificial intelligence?	ai	deep-learning · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / How can a machine learn?	ai	deep-learning · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / What stays after practice?	ai	deep-learning · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / How do clues combine?	ai	deep-learning · 313 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Building blocks / What kind of answer?	ai	deep-learning · 285 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Core idea / Deep learning	ai	deep-learning · 73 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Core idea / What goes in?	ai	deep-learning · 29 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Core idea / Connect the clues	ai	deep-learning · 258 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Inside / Problem	ai	deep-learning · 73 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Inside / Input	ai	deep-learning · 29 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Inside / Method	ai	deep-learning · 114 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Inside / Result	ai	deep-learning · 76 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Inside / Check	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Real use / Try it in context	ai	deep-learning · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Real use / Where could this example go wrong?	ai	deep-learning · 40 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Real use / Watch for this	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Advanced / Under the surface	ai	deep-learning · 234 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Deep learning / Advanced / Choice and trade-off	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Deep learning / Advanced / Explain it back	ai	deep-learning · 114 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Deep learning / Parts / Neural network	ai	neural-network	Role and connection	D	Trace data	flow	neuron	Partial	Pending
+Deep learning / Parts / Multilayer perceptron (MLP)	ai	multilayer-perceptron	Role and connection	D	Trace data	flow	neuron	Partial	Pending
+Deep learning / Parts / CNN	ai	convolutional-neural-network	Role and connection	D	Trace data	flow	neuron	Partial	Pending
+Deep learning / Parts / RNN	ai	recurrent-neural-network	Role and connection	D	Trace data	flow	neuron	Partial	Pending
+Deep learning / Start here / How might a machine recognize a face?	ai	deep-learning · 48 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Start here / Before we begin	ai	deep-learning · 168 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Start here / What counts as information?	ai	deep-learning · 161 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / Who gives the instructions?	ai	deep-learning · 221 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / What is artificial intelligence?	ai	deep-learning · 242 chars	Check AI	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / How can a machine learn?	ai	deep-learning · 266 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / What stays after practice?	ai	deep-learning · 207 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / How do clues combine?	ai	deep-learning · 313 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Building blocks / What kind of answer?	ai	deep-learning · 285 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Core idea / Deep learning	ai	deep-learning · 73 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Core idea / What goes in?	ai	deep-learning · 29 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Core idea / Connect the clues	ai	deep-learning · 258 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Inside / Problem	ai	deep-learning · 73 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Inside / Input	ai	deep-learning · 29 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Inside / Method	ai	deep-learning · 114 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Inside / Result	ai	deep-learning · 76 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Inside / Check	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Real use / Try it in context	ai	deep-learning · 221 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Real use / Where could this example go wrong?	ai	deep-learning · 40 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Real use / Watch for this	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Advanced / Under the surface	ai	deep-learning · 234 chars	Check transfer	D	Review assumptions	flow	neuron	Partial	Pending
+Deep learning / Advanced / Choice and trade-off	ai	deep-learning · 61 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / Advanced / Explain it back	ai	deep-learning · 114 chars	Check transfer	D	Review short explanation	flow	neuron	Partial	Pending
+Deep learning / A single artificial neuron	ai	neuron	Model limitations	D	Predict then compare	flow	neuron	Partial	Bounds tested, review open
 Multilayer perceptron (MLP) / Parts / Neural network	ai	neural-network	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Multilayer perceptron (MLP) / Parts / Deep learning	ai	deep-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Multilayer perceptron (MLP) / Parts / CNN	ai	convolutional-neural-network	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1491,11 +1499,3 @@ CLIP / Advanced / Choice and trade-off	generative-ai	clip · 111 chars	Check tra
 CLIP / Advanced / Explain it back	generative-ai	clip · 112 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Whisper / Parts / LLM	generative-ai	llm	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Whisper / Parts / GPT	generative-ai	gpt	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Whisper / Parts / Claude	generative-ai	claude	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Whisper / Parts / Gemini	generative-ai	gemini	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Whisper / Start here / What did someone say in a recording?	generative-ai	whisper · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Whisper / Start here / Before we begin	generative-ai	whisper · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Whisper / Start here / What counts as information?	generative-ai	whisper · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Whisper / Building blocks / Who gives the instructions?	generative-ai	whisper · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Whisper / Building blocks / What is artificial intelligence?	generative-ai	whisper · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
-Whisper / Building blocks / How can a machine learn?	generative-ai	whisper · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending

@@ -216,11 +216,24 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 |Open source|engineering|flow|Replace default with flow|5|computer, data, code, folder, net, server, project|git, github, unit-testing|
 |Unit testing|engineering|flow|Replace default with flow|5|computer, data, code, folder, net, server, project|git, github, open-source|
 |Monitoring|cloud|flow|Replace default with flow|5|computer, data, code, net, server, cloud, bit, chip, memory, os|deployment, node-js, docker-compose, environment-variables|
+|ROM|hardware|flow|Replace default with flow|5|computer, data, code, bit, chip, memory, power|motherboard|
+|HDD|hardware|flow|Replace default with flow|5|computer, data, code, bit, chip, memory, power|ssd|
+|Buses|hardware|flow|Replace default with flow|5|computer, data, code, bit, chip, memory, power|motherboard|
+|Machine code|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|instructions|
+|Assembly|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|machine-code|
+|Bytecode|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|interpreter|
+|Runtime|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|bytecode|
+|JIT|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|runtime|
+|Garbage collection|software|flow|Replace default with flow|5|computer, data, code, program, bit, chip, memory|runtime|
+|Packets|web|flow|Replace default with flow|5|computer, data, code, net, server|networks|
+|Bandwidth|web|flow|Replace default with flow|5|computer, data, code, net, server|packets|
+|Latency|web|flow|Replace default with flow|5|computer, data, code, net, server|bandwidth|
+|IP address|web|flow|Replace default with flow|5|computer, data, code, net, server|packets|
+|Routing|web|flow|Replace default with flow|5|computer, data, code, net, server|ip-address|
+|Ports|web|flow|Replace default with flow|5|computer, data, code, net, server|ip-address|
 
 ## Remaining catalogue
 
-- hardware / ROM
-- hardware / HDD
 - hardware / CPU generations
 - hardware / x86
 - hardware / ARM
@@ -229,7 +242,6 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 - hardware / NPU
 - hardware / BIOS
 - hardware / UEFI
-- hardware / Buses
 - hardware / Integrated circuits
 - hardware / Microprocessors
 - hardware / Hypervisors
@@ -243,12 +255,6 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 - software / PHP
 - software / C#
 - software / SQL
-- software / Machine code
-- software / Assembly
-- software / Bytecode
-- software / Runtime
-- software / JIT
-- software / Garbage collection
 - software / OOP
 - software / Functional programming
 - software / Procedural programming
@@ -268,15 +274,9 @@ Actions describe visual design priorities. Structural checks cannot assess compr
 - software / Documentation
 - software / Technical debt
 - web / ISP
-- web / Packets
-- web / Routing
-- web / IP address
-- web / Bandwidth
-- web / Latency
 - web / UDP
 - web / HTTP
 - web / HTTPS
-- web / Ports
 - web / Sockets
 - web / VPN
 - web / Proxy

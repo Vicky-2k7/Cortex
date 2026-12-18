@@ -1,18 +1,22 @@
 Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	Experiment	Status	Verification
-Neural network / Building blocks / What kind of answer?	machine-learning	neural-network · 285 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Core idea / Machine learning model	machine-learning	neural-network · 116 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Core idea / Why use it?	machine-learning	neural-network · 75 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Core idea / Connect the clues	machine-learning	neural-network · 173 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Inside / Input	machine-learning	neural-network · 144 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Inside / Hidden layer	machine-learning	neural-network · 199 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Inside / Next layer	machine-learning	neural-network · 177 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Inside / Output	machine-learning	neural-network · 146 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Real use / Try it in context	machine-learning	neural-network · 69 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Real use / If one clue changes, must the final label change?	machine-learning	neural-network · 64 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Real use / Watch for this	machine-learning	neural-network · 87 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Advanced / Under the surface	machine-learning	neural-network · 154 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Advanced / Choice and trade-off	machine-learning	neural-network · 113 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Advanced / Explain it back	machine-learning	neural-network · 131 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
+Neural network / Building blocks / How can a machine learn?	machine-learning	neural-network · 266 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Building blocks / What stays after practice?	machine-learning	neural-network · 207 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Building blocks / How do clues combine?	machine-learning	neural-network · 313 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Building blocks / What kind of answer?	machine-learning	neural-network · 285 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Core idea / Machine learning model	machine-learning	neural-network · 116 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Core idea / Why use it?	machine-learning	neural-network · 75 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Core idea / Connect the clues	machine-learning	neural-network · 173 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Inside / Input	machine-learning	neural-network · 144 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Inside / Hidden layer	machine-learning	neural-network · 199 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Inside / Next layer	machine-learning	neural-network · 177 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Inside / Output	machine-learning	neural-network · 146 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Real use / Try it in context	machine-learning	neural-network · 69 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Real use / If one clue changes, must the final label change?	machine-learning	neural-network · 64 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Real use / Watch for this	machine-learning	neural-network · 87 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Advanced / Under the surface	machine-learning	neural-network · 154 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Advanced / Choice and trade-off	machine-learning	neural-network · 113 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Advanced / Explain it back	machine-learning	neural-network · 131 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / A single artificial neuron	machine-learning	neuron	Model limitations	D	Predict then compare	neural	neuron	Partial	Bounds tested, review open
 Embeddings / Parts / Vector database	generative-ai	vector-database	Role and connection	D	Trace data	vectors	Semantic search	Partial	Pending
 Embeddings / Parts / RAG	generative-ai	rag	Role and connection	D	Trace data	vectors	Semantic search	Partial	Pending
 Embeddings / Parts / Neural network	generative-ai	neural-network	Role and connection	D	Trace data	vectors	Semantic search	Partial	Pending
@@ -650,10 +654,10 @@ TCP / File transfer laboratory	networks	internet	Model limitations	D	Predict the
 Website / Frontend	software-architecture	frontend	Interaction and failure	D	Trace component	flow	Web scraping	Partial	Pending
 Website / Backend	frontend, api	backend	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
 Website / Backend / API	internet, programming-languages	api	Interaction and failure	D	Trace component	flow	Exploring an AI API	Partial	Pending
-Website / Backend / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
-Website / Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
-Website / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
-Website / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Website / Backend / Database	files	database	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
+Website / Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
+Website / Database	files	database	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
+Website / Database / Index	files	index	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
 Website / Parts / DNS	dns, internet	dns	Role and connection	D	Trace data	flow	Browser extensions	Partial	Pending
 Website / Parts / TCP	dns, internet	tcp	Role and connection	D	Trace data	flow	Browser extensions	Partial	Pending
 Website / Parts / Frontend	dns, internet	frontend	Role and connection	D	Trace data	flow	Browser extensions	Partial	Pending
@@ -879,39 +883,40 @@ Transformer / Advanced / Under the surface	attention	transformer · 67 chars	Che
 Transformer / Advanced / Choice and trade-off	attention	transformer · 104 chars	Check transfer	D	Review short explanation	flow	attention	Partial	Pending
 Transformer / Advanced / Explain it back	attention	transformer · 133 chars	Check transfer	D	Review assumptions	flow	attention	Partial	Pending
 Transformer / Attention mixing desk	attention	attention	Model limitations	D	Predict then compare	flow	attention	Partial	Bounds tested, review open
-Training / Parts / Neural network	machine-learning	neural-network	Role and connection	D	Trace data	flow	Machine learning training	Partial	Pending
-Training / Parts / Transformer	machine-learning	transformer	Role and connection	D	Trace data	flow	Machine learning training	Partial	Pending
-Training / Start here / How can repeated practice improve guesses?	machine-learning	training · 45 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Start here / Before we begin	machine-learning	training · 168 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Start here / What counts as information?	machine-learning	training · 161 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / Who gives the instructions?	machine-learning	training · 221 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / What is artificial intelligence?	machine-learning	training · 242 chars	Check AI	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How can a machine learn?	machine-learning	training · 266 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / What stays after practice?	machine-learning	training · 207 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How does this help with writing?	machine-learning	training · 223 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / Why large?	machine-learning	training · 227 chars	Check LLM	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How can a machine keep a letter?	machine-learning	training · 216 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How do letters enter the model?	machine-learning	training · 219 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How do numbers describe similarity?	machine-learning	training · 239 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / Can a machine learn better clues?	machine-learning	training · 260 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How do clues combine?	machine-learning	training · 313 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How does one word get clues from others?	machine-learning	training · 273 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How does a transformer use this?	machine-learning	training · 300 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / How does practice change it?	machine-learning	training · 349 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Building blocks / What actually changes?	machine-learning	training · 241 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Core idea / Learning from examples	machine-learning	training · 106 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Core idea / Why use it?	machine-learning	training · 57 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Core idea / Connect the clues	machine-learning	training · 168 chars	Check transfer	D	Review assumptions	flow	Machine learning training	Partial	Pending
-Training / Inside / Example	machine-learning	training · 27 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Inside / Prediction	machine-learning	training · 46 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Inside / Loss	machine-learning	training · 18 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Inside / Update	machine-learning	training · 70 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Real use / Try it in context	machine-learning	training · 45 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Real use / Can someone memorize practice questions but fail a new one?	machine-learning	training · 41 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Real use / Watch for this	machine-learning	training · 55 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Advanced / Under the surface	machine-learning	training · 70 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Advanced / Choice and trade-off	machine-learning	training · 117 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
-Training / Advanced / Explain it back	machine-learning	training · 119 chars	Check transfer	D	Review short explanation	flow	Machine learning training	Partial	Pending
+Training / Parts / Neural network	machine-learning	neural-network	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Training / Parts / Transformer	machine-learning	transformer	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Training / Start here / How can repeated practice improve guesses?	machine-learning	training · 45 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Start here / Before we begin	machine-learning	training · 168 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Start here / What counts as information?	machine-learning	training · 161 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / Who gives the instructions?	machine-learning	training · 221 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / What is artificial intelligence?	machine-learning	training · 242 chars	Check AI	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How can a machine learn?	machine-learning	training · 266 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / What stays after practice?	machine-learning	training · 207 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How does this help with writing?	machine-learning	training · 223 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / Why large?	machine-learning	training · 227 chars	Check LLM	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How can a machine keep a letter?	machine-learning	training · 216 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How do letters enter the model?	machine-learning	training · 219 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How do numbers describe similarity?	machine-learning	training · 239 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / Can a machine learn better clues?	machine-learning	training · 260 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How do clues combine?	machine-learning	training · 313 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How does one word get clues from others?	machine-learning	training · 273 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How does a transformer use this?	machine-learning	training · 300 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / How does practice change it?	machine-learning	training · 349 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Building blocks / What actually changes?	machine-learning	training · 241 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Core idea / Learning from examples	machine-learning	training · 106 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Core idea / Why use it?	machine-learning	training · 57 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Core idea / Connect the clues	machine-learning	training · 168 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Training / Inside / Example	machine-learning	training · 27 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Inside / Prediction	machine-learning	training · 46 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Inside / Loss	machine-learning	training · 18 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Inside / Update	machine-learning	training · 70 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Real use / Try it in context	machine-learning	training · 45 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Real use / Can someone memorize practice questions but fail a new one?	machine-learning	training · 41 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Real use / Watch for this	machine-learning	training · 55 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Advanced / Under the surface	machine-learning	training · 70 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Advanced / Choice and trade-off	machine-learning	training · 117 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Advanced / Explain it back	machine-learning	training · 119 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Training / Learning from one example	machine-learning	learn	Model limitations	D	Predict then compare	flow	learn	Partial	Bounds tested, review open
 Inference / Parts / Neural network	ai	neural-network	Role and connection	D	Trace data	flow	Running a local AI model	Partial	Pending
 Inference / Parts / Transformer	ai	transformer	Role and connection	D	Trace data	flow	Running a local AI model	Partial	Pending
 Inference / Start here / Can a learned rule answer a question it has never seen?	ai	inference · 41 chars	Check transfer	D	Review short explanation	flow	Running a local AI model	Partial	Pending
@@ -1189,34 +1194,35 @@ Launching a game / Real use / Watch for this	laptop	game · 61 chars	Check trans
 Launching a game / Advanced / Under the surface	laptop	game · 75 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Launching a game / Advanced / Choice and trade-off	laptop	game · 90 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Launching a game / Advanced / Explain it back	laptop	game · 118 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Training	machine-learning	training	Interaction and failure	D	Trace component	flow	Machine learning training	Partial	Pending
+Machine learning / Training	machine-learning	training	Interaction and failure	D	Trace component	flow	learn	Partial	Pending
 Machine learning / Inference	ai	inference	Interaction and failure	D	Trace component	flow	Running a local AI model	Partial	Pending
-Machine learning / Parts / Artificial intelligence	ai	ai	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Machine learning / Parts / Supervised learning	ai	supervised-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Machine learning / Parts / Unsupervised learning	ai	unsupervised-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Machine learning / Parts / Semi-supervised learning	ai	semi-supervised-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Machine learning / Start here / How many loaves should we bake?	ai	machine-learning · 67 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Start here / Before we begin	ai	machine-learning · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Start here / What counts as information?	ai	machine-learning · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Building blocks / Who gives the instructions?	ai	machine-learning · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Building blocks / What is artificial intelligence?	ai	machine-learning · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Building blocks / How can a machine learn?	ai	machine-learning · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Building blocks / What stays after practice?	ai	machine-learning · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Building blocks / What kind of answer?	ai	machine-learning · 285 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Core idea / Machine learning (ML)	ai	machine-learning · 76 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Core idea / What goes in?	ai	machine-learning · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Core idea / Connect the clues	ai	machine-learning · 172 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Inside / Problem	ai	machine-learning · 76 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Inside / Input	ai	machine-learning · 50 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Inside / Method	ai	machine-learning · 110 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Inside / Result	ai	machine-learning · 79 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Inside / Check	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Real use / Try it in context	ai	machine-learning · 241 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Real use / Where could this example go wrong?	ai	machine-learning · 36 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Real use / Watch for this	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Advanced / Under the surface	ai	machine-learning · 229 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Machine learning / Advanced / Choice and trade-off	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Machine learning / Advanced / Explain it back	ai	machine-learning · 108 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Machine learning / Parts / Artificial intelligence	ai	ai	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Machine learning / Parts / Supervised learning	ai	supervised-learning	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Machine learning / Parts / Unsupervised learning	ai	unsupervised-learning	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Machine learning / Parts / Semi-supervised learning	ai	semi-supervised-learning	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Machine learning / Start here / How many loaves should we bake?	ai	machine-learning · 67 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Start here / Before we begin	ai	machine-learning · 168 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Start here / What counts as information?	ai	machine-learning · 161 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Building blocks / Who gives the instructions?	ai	machine-learning · 221 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Building blocks / What is artificial intelligence?	ai	machine-learning · 242 chars	Check AI	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Building blocks / How can a machine learn?	ai	machine-learning · 266 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Building blocks / What stays after practice?	ai	machine-learning · 207 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Building blocks / What kind of answer?	ai	machine-learning · 285 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Core idea / Machine learning (ML)	ai	machine-learning · 76 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Core idea / What goes in?	ai	machine-learning · 50 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Core idea / Connect the clues	ai	machine-learning · 172 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Inside / Problem	ai	machine-learning · 76 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Inside / Input	ai	machine-learning · 50 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Inside / Method	ai	machine-learning · 110 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Inside / Result	ai	machine-learning · 79 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Inside / Check	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Real use / Try it in context	ai	machine-learning · 241 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Real use / Where could this example go wrong?	ai	machine-learning · 36 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Real use / Watch for this	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Advanced / Under the surface	ai	machine-learning · 229 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Machine learning / Advanced / Choice and trade-off	ai	machine-learning · 95 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Advanced / Explain it back	ai	machine-learning · 108 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Machine learning / Learning from one example	ai	learn	Model limitations	D	Predict then compare	flow	learn	Partial	Bounds tested, review open
 Supervised learning / Parts / Artificial intelligence	ai	ai	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Supervised learning / Parts / Machine learning	ai	machine-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Supervised learning / Parts / Unsupervised learning	ai	unsupervised-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1457,33 +1463,34 @@ Continual learning / Real use / Watch for this	ai	continual-learning · 81 chars
 Continual learning / Advanced / Under the surface	ai	continual-learning · 229 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Continual learning / Advanced / Choice and trade-off	ai	continual-learning · 81 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Continual learning / Advanced / Explain it back	ai	continual-learning · 134 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Parts / Machine learning	ai	machine-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Linear regression / Parts / Logistic regression	ai	logistic-regression	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Linear regression / Parts / Polynomial regression	ai	polynomial-regression	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Linear regression / Parts / Decision trees	ai	decision-trees	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Linear regression / Start here / How much might a larger flat cost?	ai	linear-regression · 58 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Start here / Before we begin	ai	linear-regression · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Start here / What counts as information?	ai	linear-regression · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / Who gives the instructions?	ai	linear-regression · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / What is artificial intelligence?	ai	linear-regression · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / How can a machine learn?	ai	linear-regression · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / What stays after practice?	ai	linear-regression · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / What kind of answer?	ai	linear-regression · 285 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Building blocks / How do numbers describe similarity?	ai	linear-regression · 239 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Core idea / Linear regression	ai	linear-regression · 53 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Core idea / What goes in?	ai	linear-regression · 28 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Core idea / Connect the clues	ai	linear-regression · 177 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Inside / Problem	ai	linear-regression · 53 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Inside / Input	ai	linear-regression · 28 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Inside / Method	ai	linear-regression · 120 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Inside / Result	ai	linear-regression · 146 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Inside / Check	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Real use / Try it in context	ai	linear-regression · 296 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Real use / Where could this example go wrong?	ai	linear-regression · 61 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Real use / Watch for this	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Advanced / Under the surface	ai	linear-regression · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Linear regression / Advanced / Choice and trade-off	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Linear regression / Advanced / Explain it back	ai	linear-regression · 111 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Linear regression / Parts / Machine learning	ai	machine-learning	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Linear regression / Parts / Logistic regression	ai	logistic-regression	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Linear regression / Parts / Polynomial regression	ai	polynomial-regression	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Linear regression / Parts / Decision trees	ai	decision-trees	Role and connection	D	Trace data	flow	learn	Partial	Pending
+Linear regression / Start here / How much might a larger flat cost?	ai	linear-regression · 58 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Start here / Before we begin	ai	linear-regression · 168 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Start here / What counts as information?	ai	linear-regression · 161 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / Who gives the instructions?	ai	linear-regression · 221 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / What is artificial intelligence?	ai	linear-regression · 242 chars	Check AI	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / How can a machine learn?	ai	linear-regression · 266 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / What stays after practice?	ai	linear-regression · 207 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / What kind of answer?	ai	linear-regression · 285 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Building blocks / How do numbers describe similarity?	ai	linear-regression · 239 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Core idea / Linear regression	ai	linear-regression · 53 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Core idea / What goes in?	ai	linear-regression · 28 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Core idea / Connect the clues	ai	linear-regression · 177 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Inside / Problem	ai	linear-regression · 53 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Inside / Input	ai	linear-regression · 28 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Inside / Method	ai	linear-regression · 120 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Inside / Result	ai	linear-regression · 146 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Inside / Check	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Real use / Try it in context	ai	linear-regression · 296 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Real use / Where could this example go wrong?	ai	linear-regression · 61 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Real use / Watch for this	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Advanced / Under the surface	ai	linear-regression · 221 chars	Check transfer	D	Review assumptions	flow	learn	Partial	Pending
+Linear regression / Advanced / Choice and trade-off	ai	linear-regression · 87 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Advanced / Explain it back	ai	linear-regression · 111 chars	Check transfer	D	Review short explanation	flow	learn	Partial	Pending
+Linear regression / Learning from one example	ai	learn	Model limitations	D	Predict then compare	flow	learn	Partial	Bounds tested, review open
 Logistic regression / Parts / Machine learning	ai	machine-learning	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Logistic regression / Parts / Linear regression	ai	linear-regression	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Logistic regression / Parts / Polynomial regression	ai	polynomial-regression	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1492,10 +1499,3 @@ Logistic regression / Start here / How likely is this message to be junk?	ai	log
 Logistic regression / Start here / Before we begin	ai	logistic-regression · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Logistic regression / Start here / What counts as information?	ai	logistic-regression · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Logistic regression / Building blocks / Who gives the instructions?	ai	logistic-regression · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Building blocks / What is artificial intelligence?	ai	logistic-regression · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Building blocks / How can a machine learn?	ai	logistic-regression · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Building blocks / What stays after practice?	ai	logistic-regression · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Building blocks / What kind of answer?	ai	logistic-regression · 285 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Building blocks / How do numbers describe similarity?	ai	logistic-regression · 239 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Logistic regression / Core idea / Logistic regression	ai	logistic-regression · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Logistic regression / Core idea / What goes in?	ai	logistic-regression · 34 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending

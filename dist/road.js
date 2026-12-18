@@ -21,6 +21,7 @@ const plan=[
 ]
 export const units=plan.map(([title,s])=>({title,ids:s.split(' ').filter(k=>byId[k])}))
 for(const l of lessons)if(!units.some(u=>u.ids.includes(l.id))){
+ if(l.record?.group==='Systems in practice'){units.find(u=>u.ids.includes(l.record.base)).ids.push(l.id);continue}
  const family=l.record?.team||/language model|generative|diffusion/i.test(l.record?.group||'')
  units[family?11:10].ids.push(l.id)
 }
@@ -28,6 +29,7 @@ export const order=units.flatMap(u=>u.ids)
 export const stage=id=>units.findIndex(u=>u.ids.includes(id))
 const deps={cpu:['motherboard','instructions'],wsl:['windows','linux','terminal','shell'],api:['internet','programming-languages'],terminal:['gui','cli'],python:['programming-languages','interpreter'],git:['files','folders'],github:['git'],website:['dns','internet'],backend:['frontend','api'],rag:['llm','embeddings','vector-database'],gpt:['llm','transformer'],transformer:['attention'],iot:['sensors','microcontrollers'],training:['machine-learning'],'neural-network':['machine-learning'],docker:['operating-systems'],'docker-compose':['docker'],kubernetes:['docker'],video:['internet','dns'],'operating-systems':['cpu','ram'],linux:['kernels'],cache:['cpu'],pip:['python','package-managers'],npm:['javascript','package-managers'],monitoring:['deployment']}
 export function needs(id){
+ if(byId[id]?.record?.group==="Systems in practice")return [byId[id].record.base]
  const group=units[stage(id)],first=group.ids[0]
  if(deps[id])return deps[id].filter(x=>byId[x])
  if(id!==first)return [first]

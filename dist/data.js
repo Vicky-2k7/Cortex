@@ -62,6 +62,7 @@ import {extend} from "./extras.js";extend(lessons,domains);
 import {journeys} from "./journeys.js";journeys(lessons,domains);
 import {sequence} from "./retrieval.js";lessons.find(l=>l.id==="rag").steps=sequence;
 import {install} from "./atlas.js";import {notes} from "./guide.js";install(lessons,domains,notes)
+import {connect} from './connections.js';connect(lessons,domains,notes)
 export const byId=Object.fromEntries(lessons.map(l=>[l.id,l]));
 import {applyScripts} from "./walkthrough.js";applyScripts(byId)
 export const catalogue=domains.flatMap(d=>[...new Set(d.topics)].map(topic=>{const lesson=lessons.find(l=>l.domain===d.id&&l.name.toLowerCase()===topic.toLowerCase());return{topic,domain:d.id,id:lesson?.id||null}}));

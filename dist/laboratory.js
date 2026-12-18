@@ -1,3 +1,4 @@
+import {guides,causes} from './before.js'
 // All quantities are explicit teaching assumptions. No device telemetry.
 export function memory(rate,channels,cl){return {bandwidth:rate*8*channels/1000,ns:cl*2000/rate}}
 export function cpu(count,cpi,ghz,cores,parallel){
@@ -40,7 +41,7 @@ export const labs={
  rate+' × 8 × '+(c+1)+' = '+(rate*8*(c+1)).toLocaleString('en-US')+' MB/s\nCL'+cl+' × 2,000 ÷ '+rate+' = '+f(ns)+' ns',
  'A 64-bit data path moves 8 bytes per transfer. Multiply millions of transfers per second by bytes and channels. Divide MB/s by 1,000 for decimal GB/s. With the same rate, one channel supplies '+(rate*.008).toFixed(1)+' GB/s and two supply '+(rate*.016).toFixed(1)+' GB/s.',
  'Double data rate memory transfers twice per clock cycle. At '+rate+' MT/s the clock here is '+rate/2+' MHz. One cycle takes '+f(2000/rate)+' nanoseconds. CL counts cycles from a read command to first data when the row is open. An extra channel increases potential throughput without changing this delay.',
- 'Streaming large arrays, integrated graphics and CPU model inference can benefit from bandwidth. Dependent lookups may spend more time waiting. Refresh, contention, controller delays and row changes are excluded. Some settings are illustrative only.',[bandwidth/102.4,ns/40]]
+ 'Streaming large arrays, integrated graphics and CPU model inference can benefit from bandwidth. Dependent lookups may spend more time waiting. Refresh, contention, controller delays and row changes are excluded. Some settings are illustrative only.']
  }],
  capacity:['Memory budget','When does a large application force other data out of memory?',[
  select('Installed RAM · GiB',['4','8','16','32','64'],2),integer('System and background · GiB',1,12,4),integer('Active apps',1,12,4),integer('Working set per app · GiB',1,16,3)],
@@ -92,6 +93,7 @@ export function laboratory(host,id){
  const [title,question,inputs,compute]=labs[key],box=add(host,'details')
  box.className='mathlab';box.open=key===bindings[id][0]
  add(box,'summary',title);add(box,'p',question)
+ for(const paragraph of guides[key])add(box,'p',paragraph)
  const form=add(box,'div');form.className='parameters'
  const controls=inputs.map(([label,min,max,start,step])=>{
  const wrap=add(form,'label',label)
@@ -106,14 +108,30 @@ export function laboratory(host,id){
  const result=add(box,'output');result.setAttribute('aria-live','polite')
  const reset=add(box,'button','Reset values')
  reset.onclick=()=>{controls.forEach(({v,initial})=>v.value=initial);render()}
+ let previous,prior
  function render(){
  const args=controls.map(({v,out,list,label})=>{out.textContent=list?'':(label.startsWith('CAS')?'CL':'')+v.value;return +v.value})
  const [values,formula,...notes]=compute(...args)
  result.replaceChildren()
+ const changed=args.map((v,i)=>previous&&previous[i]!==v?i:-1).filter(i=>i>=0)
+ if(changed.length){
+ for(const i of changed){
+ const options=inputs[i][1],name=v=>Array.isArray(options)?options[v]:v
+ add(result,'p',inputs[i][0]+' · '+name(previous[i])+' → '+name(args[i])+'. '+causes[key][i])
+ }
+ add(result,'small','Previously · '+prior.join(' '))
+ }
+ previous=args;prior=values
+ if(key==='ram'){
+ for(let j=0;j<=args[1];j++){
+ const lane=add(result,'div','Channel '+(j+1)+' · '+(parseInt(inputs[0][1][args[0]].split('-')[1])*.008).toFixed(1)+' GB/s')
+ lane.className='channelRoad'
+ }
+ }
  const stats=add(result,'div');stats.className='figures'
  for(let i=0;i<values.length;i+=2){const cell=add(stats,'div');add(cell,'span',values[i]);add(cell,'strong',values[i+1])}
  add(result,'pre',formula)
- for(const note of notes)if(Array.isArray(note)){for(const n of note){const m=add(result,'meter');m.max=1;m.value=Math.min(1,n);m.setAttribute('aria-label',Math.round(n*100)+' percent of reference scale')}}else add(result,'p',note)
+ for(const note of notes)if(Array.isArray(note)){for(const [j,n] of note.entries()){const title=({gpu:['Copy share','Calculation share'],search:['Linear share of stack','Binary share of stack'],index:['Scan baseline','Guide reads relative to scan'],capacity:['Demand relative to installed memory'],cpu:['Single-core baseline','Shared time relative to baseline'],cache:['Hits','Misses'],attention:['First clue','Second clue'],llm:['Context used']})[key]?.[j]||'Relative share';add(result,'small',title+' · '+(100*n).toFixed(1)+'%');const m=add(result,'meter');m.max=1;m.value=Math.min(1,n);m.setAttribute('aria-label',title)}}else add(result,'p',note)
  add(result,'small','Illustrative model · not a measured benchmark')
  }
  for(const {v} of controls)v.oninput=render
@@ -152,3 +170,79 @@ bindings['operating-systems'].push('locks','allocate','disk')
 bindings.processes=['scheduling','locks']
 bindings['memory-management'].push('allocate')
 bindings['file-systems']=['disk']
+
+export function timeline(mode,io){
+ // Two independent jobs, each with four work units, broken by an optional wait.
+ const jobs=[0,0],wake=[0,0],lines=['','']
+ let turn=0,t=0
+ while(jobs.some(x=>x<4)){
+ const ready=[turn,1-turn].filter(i=>jobs[i]<4&&wake[i]<=t&&(mode!==0||i===0||jobs[0]===4))
+ const active=ready.slice(0,mode<2?1:2)
+ for(const i of [0,1]){
+ const share=mode===3&&active.length===2
+ lines[i]+=active.includes(i)?share?'◐':'■':wake[i]>t?'○':'·'
+ if(active.includes(i)){
+ jobs[i]+=share?.5:1
+ if(io&&jobs[i]===2)wake[i]=t+4
+ }
+ }
+ if(active.length)turn=1-active[0]
+ t++
+ }
+ return [t,lines]
+}
+labs.workers=['Two jobs on a laptop','Can a second worker finish sooner?',[
+select('Execution',['One core · one thread','One core · two threads','Two cores · two threads','One core · two SMT slots'],0),
+select('Workload',['Calculation only','Wait for input/output'],0)],(m,w)=>{
+ const [t,lines]=timeline(m,w)
+ return [['Elapsed',t+' ticks','Work','8 units'],lines.map((line,i)=>(i?'B ':'A ')+line).join('\n'),
+ '■ full turn   ◐ shared half turn   ○ waiting   · no work this turn',
+ ['One thread finishes A before starting B. A blocking wait freezes both jobs.','The core alternates ready jobs. While one waits, the other can run. Switching costs are ignored here.','Each job has its own core. Both can compute at once, but neither can skip its own wait.','Both logical slots share a core. When both compute we give each half the capacity. A waiting job frees capacity. This split illustrates contention, not a universal SMT ratio.'][m],
+ w?'The wait begins after two work units and lasts three ticks per job. Compare the gaps in each row.':'No job waits for a device. There is no idle time to recover on one core.']
+}]
+bindings.threads=['workers','scheduling','locks']
+bindings.hdd=['disk']
+for(const id of ['packets','bandwidth','latency','routing'])bindings[id]=['internet']
+labs.gpu=['Moving work to a GPU','Where does the time go?',[
+ integer('Input · GB',1,32,8),integer('Connection · GB/s',1,64,16),integer('Calculation · ms',10,500,100,10)],(size,speed,ms)=>{
+ const copy=size*1000/speed,total=copy+ms
+ return [['Copy',f(copy)+' ms','Total',f(total)+' ms'],size+' ÷ '+speed+' × 1000 + '+ms+' = '+f(total)+' ms',
+ copy>ms?'Copying takes longer. Reusing data already on the GPU may help more than faster arithmetic.':'Calculation is at least half of the time. The connection cannot speed up that work.',
+ 'Assumes the data fits, a steady link, no overlap and no return copy. Shared memory systems can behave differently.',[copy/total,ms/total]]
+}]
+labs.learn=['Learning from one example','Can a better training score make tomorrow’s prediction worse?',[
+ integer('Initial guess · seats',0,20,2),integer('Training day · people',0,20,6),integer('Correction · %',0,200,50,10),integer('Rounds',1,8,2),integer('Check day · people',0,20,4)],(x,y,r,n,test)=>{
+ const rows=[]
+ for(let i=0;i<n;i++){const z=x+(y-x)*r/100;rows.push(f(x)+' + ('+y+' − '+f(x)+') × '+r/100+' ≈ '+f(z));x=z}
+ return [['Prediction',f(x),'Check error',f(Math.abs(test-x))],rows.join('\n'),'Check error is distance from '+test+', ignoring the sign. '+(Math.abs(test-x)>Math.abs(y-x)?'The estimate fits the training day more closely than the unseen day.':'The estimate is at least as close to the check day as to the training day.'),
+ 'This is a one-number model with a squared-error update. Two days cannot establish future accuracy. Values are rounded for display.']
+}]
+labs.neuron=['A single artificial neuron','When should the lamp switch on?',[
+ select('Dark',['No','Yes'],1),select('Occupied',['No','Yes'],1),integer('Darkness weight',-2,2,1),integer('Presence weight',-2,2,1),integer('Threshold',-3,4,2)],(a,b,u,v,t)=>{
+ const score=a*u+b*v-t
+ return [['Net score',String(score),'Lamp',score>=0?'On':'Off'],a+' × '+u+' + '+b+' × '+v+' − '+t+' = '+score,
+ score>=0?'The inputs meet the threshold. Test daylight with someone present to check for a false alarm.':'The inputs fall short by '+(-score)+'. Check whether a missing signal or a weak weight caused it.',
+ 'This step rule makes one yes/no decision. Real networks often combine smooth responses across layers and learn weights from examples.']
+}]
+labs.search=['Search an ordered stack','Does halving always win?',[
+ integer('Tickets',1,63,7),integer('Target number',1,64,6)],(n,k)=>{
+ const path=[]
+ let lo=1,hi=n
+ while(lo<=hi){const m=Math.floor((lo+hi)/2);path.push(m);if(m===k)break;if(m<k)lo=m+1;else hi=m-1}
+ const linear=Math.min(n,k)
+ return [['Linear checks',String(linear),'Binary checks',String(path.length)],'Linear · 1 through '+linear+'\nBinary · '+path.join(' → '),k>n?'No tickets remain in range. The number is absent.':'Found '+k+'. '+(linear<path.length?'This target is near the front. Starting there pays off.':'Each wrong middle rules out a whole region.'),
+ 'Assumes sorted tickets and direct access by position. Sorting first or walking a linked list can outweigh saved comparisons.',[linear/n,path.length/n]]
+}]
+labs.index=['Database index','Is an extra guide always worth reading?',[
+ integer('Rows',1,1000,100),integer('Rows per page',1,50,10),integer('Choices per guide page',2,20,10)],(n,r,b)=>{
+ let pages=Math.ceil(n/r),levels=[pages]
+ while(levels.at(-1)>1)levels.push(Math.ceil(levels.at(-1)/b))
+ return [['Scan',pages+' reads','With guide',levels.length+' reads'],n+' ÷ '+r+' rounded up = '+pages+' data pages\nPages per level · '+levels.join(' → '),
+ 'Group pages in sets of up to '+b+' repeatedly until one root remains. Read one page per level from root to record. '+(pages>levels.length?'The guide skips unrelated data.':'A scan is just as cheap or cheaper for this small table.'),
+ 'Assumes a packed tree, a unique last row, no cached pages and one record per query result. Maintaining an index adds work to writes.',[1,levels.length/pages]]
+}]
+bindings.gpu=bindings.cuda=['gpu']
+bindings['machine-learning']=bindings.training=bindings['linear-regression']=['learn']
+bindings['neural-network']=bindings['deep-learning']=['neuron']
+bindings.algorithms=bindings['data-structures']=['search']
+bindings.database=bindings.sqlite=bindings.postgresql=['index','search']

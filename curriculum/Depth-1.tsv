@@ -86,13 +86,13 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Office applications	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Programming	computer-fundamentals	Candidate laptop	Depth unverified	D	Check in context	laptop	Design comparison	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Multitasking	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
-4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Gaming	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Gaming	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Video editing	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / 3D rendering	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Virtual machines	operating-systems	Candidate virtual-machines	Depth unverified	D	Check in context	flow	Virtual machines	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Data science	database	Candidate data-science	Depth unverified	D	Check in context	flow	Data analysis	Partial	Pending
-4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Machine learning	ai	Candidate machine-learning	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
-4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Deep learning	ai	Candidate deep-learning	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Machine learning	ai	Candidate machine-learning	Depth unverified	D	Check in context	flow	learn	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Deep learning	ai	Candidate deep-learning	Depth unverified	D	Check in context	flow	neuron	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / Local LLM inference	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Example: RAM / AI model training	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
@@ -107,13 +107,13 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Thermal limits	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Single-core and multicore performance	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Workload-dependent performance	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Parallel processing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Parallel processing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Compute units and shader cores	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / CUDA cores and Tensor Cores where applicable	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / VRAM	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / VRAM	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Memory bandwidth	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Graphics rendering	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Ray tracing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Ray tracing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / AI acceleration	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Numerical precision	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Gaming versus AI workloads	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -121,7 +121,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Sequential and random access	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Read and write speeds	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / IOPS	laptop	Candidate ssd	Depth unverified	D	Check in context	ssd	Design comparison	Partial	Pending
-4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Latency	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
+4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / Latency	bandwidth	Candidate latency	Depth unverified	D	Check in context	flow	internet	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / SATA	laptop	Candidate ssd	Depth unverified	D	Check in context	ssd	Design comparison	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / NVMe	laptop	Candidate ssd	Depth unverified	D	Check in context	ssd	Design comparison	Partial	Pending
 4. Explain Technical Specifications and Their Practical Significance / Apply This Standard to Every Hardware Component / PCIe generations	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -140,7 +140,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Clock frequency	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Instruction count	motherboard, instructions	Candidate cpu	Depth unverified	D	Check in context	cpu	cpu, cache	Partial	Pending
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Cycles per instruction	motherboard, instructions	Candidate cpu	Depth unverified	D	Check in context	cpu	cpu, cache	Partial	Pending
-5. Interactive Calculations and Experimental Learning / CPU Experiments / Core count	laptop	Candidate threads	Depth unverified	D	Check in context	flow	scheduling	Partial	Pending
+5. Interactive Calculations and Experimental Learning / CPU Experiments / Core count	laptop	Candidate threads	Depth unverified	D	Check in context	flow	workers, scheduling, locks	Partial	Pending
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Parallel workload distribution	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Scheduling	operating-systems	Candidate scheduling	Depth unverified	D	Check in context	flow	scheduling	Partial	Pending
 5. Interactive Calculations and Experimental Learning / CPU Experiments / Cache hits and misses	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -157,8 +157,8 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 5. Interactive Calculations and Experimental Learning / AI and LLM Experiments / Neural network weights and biases	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / Networking Experiments	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / Networking Experiments / File size	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-5. Interactive Calculations and Experimental Learning / Networking Experiments / Network bandwidth	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-5. Interactive Calculations and Experimental Learning / Networking Experiments / Latency	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
+5. Interactive Calculations and Experimental Learning / Networking Experiments / Network bandwidth	packets	Candidate bandwidth	Depth unverified	D	Check in context	flow	internet	Partial	Pending
+5. Interactive Calculations and Experimental Learning / Networking Experiments / Latency	bandwidth	Candidate latency	Depth unverified	D	Check in context	flow	internet	Partial	Pending
 5. Interactive Calculations and Experimental Learning / Networking Experiments / Packet size	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / Networking Experiments / Download speed	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 5. Interactive Calculations and Experimental Learning / Networking Experiments / Buffer size	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -194,9 +194,9 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 6. Fully Interactive Nested Hardware Exploration / Memory chips	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
 6. Fully Interactive Nested Hardware Exploration / Memory organization	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 6. Fully Interactive Nested Hardware Exploration / Memory cells	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-6. Fully Interactive Nested Hardware Exploration / GPU	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
-6. Fully Interactive Nested Hardware Exploration / Graphics processor	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
-6. Fully Interactive Nested Hardware Exploration / Compute units	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+6. Fully Interactive Nested Hardware Exploration / GPU	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
+6. Fully Interactive Nested Hardware Exploration / Graphics processor	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
+6. Fully Interactive Nested Hardware Exploration / Compute units	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 6. Fully Interactive Nested Hardware Exploration / Relevant internal processing structures	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 6. Fully Interactive Nested Hardware Exploration / Highlight it	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 6. Fully Interactive Nested Hardware Exploration / Animate the camera toward it	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -486,7 +486,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Performance and efficiency cores	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Physical cores	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Logical processors	motherboard, instructions	Candidate cpu	Depth unverified	D	Check in context	cpu	cpu, cache	Partial	Pending
-16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Threads	laptop	Candidate threads	Depth unverified	D	Check in context	flow	scheduling	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Threads	laptop	Candidate threads	Depth unverified	D	Check in context	flow	workers, scheduling, locks	Partial	Pending
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Simultaneous multithreading	computer-fundamentals	Candidate laptop	Depth unverified	D	Check in context	laptop	Design comparison	Partial	Pending
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Base and boost clock speeds	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / Processor Terminology / Instructions per cycle	motherboard, instructions	Candidate cpu	Depth unverified	D	Check in context	cpu	cpu, cache	Partial	Pending
@@ -504,16 +504,16 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / GPU generations	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / GPU model numbers	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Desktop versus laptop GPUs	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / CUDA	laptop	Candidate cuda	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / CUDA cores	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Tensor Cores	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / CUDA	laptop	Candidate cuda	Depth unverified	D	Check in context	flow	gpu	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / CUDA cores	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Tensor Cores	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / RT Cores	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / AMD ROCm	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / GPU drivers	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / VRAM	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / VRAM	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / GPU power limits and TGP	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Ray tracing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
-16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Rasterization	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Ray tracing	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
+16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / Rasterization	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / DLSS	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / FSR	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 16. Computer Hardware and Commercial Technology Terminology / GPU Terminology / XeSS	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -683,7 +683,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 19. Programming Language Internals and Software Execution / Just-in-time compilation	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Ahead-of-time compilation	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Transpilation	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-19. Programming Language Internals and Software Execution / Bytecode	programming-languages, interpreter	Candidate python	Depth unverified	D	Check in context	flow	Python automation	Partial	Pending
+19. Programming Language Internals and Software Execution / Bytecode	interpreter	Candidate bytecode	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 19. Programming Language Internals and Software Execution / Abstract syntax trees	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Intermediate representations	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Linkers	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -693,7 +693,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 19. Programming Language Internals and Software Execution / Stack memory	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Heap memory	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Pointers and references	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-19. Programming Language Internals and Software Execution / Garbage collection	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
+19. Programming Language Internals and Software Execution / Garbage collection	runtime	Candidate garbage-collection	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 19. Programming Language Internals and Software Execution / Reference counting	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Memory ownership	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 19. Programming Language Internals and Software Execution / Exception handling	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -830,12 +830,12 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 22. APIs, Integrations and Automation / Automation / Background tasks	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
-23. Databases, Data Engineering and Search Systems / Databases / SQLite	database	Candidate sqlite	Depth unverified	D	Check in context	flow	SQL databases	Partial	Pending
-23. Databases, Data Engineering and Search Systems / Databases / PostgreSQL	database	Candidate postgresql	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
+23. Databases, Data Engineering and Search Systems / Databases / SQLite	database	Candidate sqlite	Depth unverified	D	Check in context	flow	index, search	Partial	Pending
+23. Databases, Data Engineering and Search Systems / Databases / PostgreSQL	database	Candidate postgresql	Depth unverified	D	Check in context	flow	index, search	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / MySQL	database	Candidate mysql	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / MongoDB	database	Candidate mongodb	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Redis	database	Candidate redis	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
-23. Databases, Data Engineering and Search Systems / Databases / Relational databases	files	Candidate database	Depth unverified	D	Check in context	database	Search engines	Partial	Pending
+23. Databases, Data Engineering and Search Systems / Databases / Relational databases	files	Candidate database	Depth unverified	D	Check in context	database	index, search	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Document databases	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Key-value stores	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Graph databases	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -844,11 +844,11 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 23. Databases, Data Engineering and Search Systems / Databases / Primary and foreign keys	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Relationships	llm, embeddings, vector-database	Candidate rag	Depth unverified	D	Check in context	flow	Exploring a RAG document assistant	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Normalization	generative-ai	Candidate llm	Depth unverified	D	Check in context	flow	llm, attention	Partial	Pending
-23. Databases, Data Engineering and Search Systems / Databases / SQL queries	database	Candidate sqlite	Depth unverified	D	Check in context	flow	SQL databases	Partial	Pending
+23. Databases, Data Engineering and Search Systems / Databases / SQL queries	database	Candidate sqlite	Depth unverified	D	Check in context	flow	index, search	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Joins	networks	Candidate internet	Depth unverified	D	Check in context	network	internet	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Indexes	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / B-trees	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-23. Databases, Data Engineering and Search Systems / Databases / Transactions	files	Candidate database	Depth unverified	D	Check in context	database	Search engines	Partial	Pending
+23. Databases, Data Engineering and Search Systems / Databases / Transactions	files	Candidate database	Depth unverified	D	Check in context	database	index, search	Partial	Pending
 23. Databases, Data Engineering and Search Systems / Databases / ACID properties	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Concurrency control	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Databases / Database locking	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -895,12 +895,12 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 23. Databases, Data Engineering and Search Systems / Search Systems / Hybrid search	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 23. Databases, Data Engineering and Search Systems / Search Systems / Reranking	llm, embeddings, vector-database	Candidate rag	Depth unverified	D	Check in context	flow	Exploring a RAG document assistant	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
-24. Data Structures, Algorithms and Computational Thinking / Algorithms	programming-languages	Candidate algorithms	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
-24. Data Structures, Algorithms and Computational Thinking / Data structures	programming-languages	Candidate data-structures	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
+24. Data Structures, Algorithms and Computational Thinking / Algorithms	programming-languages	Candidate algorithms	Depth unverified	D	Check in context	flow	search	Partial	Pending
+24. Data Structures, Algorithms and Computational Thinking / Data structures	programming-languages	Candidate data-structures	Depth unverified	D	Check in context	flow	search	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Time complexity	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 24. Data Structures, Algorithms and Computational Thinking / Space complexity	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 24. Data Structures, Algorithms and Computational Thinking / Big O notation	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-24. Data Structures, Algorithms and Computational Thinking / Arrays	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+24. Data Structures, Algorithms and Computational Thinking / Arrays	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Strings	gui	Candidate powershell	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Linked lists	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 24. Data Structures, Algorithms and Computational Thinking / Stacks	llm, embeddings, vector-database	Candidate rag	Depth unverified	D	Check in context	flow	Exploring a RAG document assistant	Partial	Pending
@@ -914,7 +914,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 24. Data Structures, Algorithms and Computational Thinking / Graphs	ai	Candidate knowledge-graphs	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Tries	neural-network	Candidate generative-ai	Depth unverified	D	Check in context	flow	llm	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Recursion	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-24. Data Structures, Algorithms and Computational Thinking / Searching	files	Candidate database	Depth unverified	D	Check in context	database	Search engines	Partial	Pending
+24. Data Structures, Algorithms and Computational Thinking / Searching	files	Candidate database	Depth unverified	D	Check in context	database	index, search	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Sorting	networks	Candidate router	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 24. Data Structures, Algorithms and Computational Thinking / Graph traversal	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 24. Data Structures, Algorithms and Computational Thinking / Shortest-path algorithms	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1000,7 +1000,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 27. AI Agents and Agentic Systems / AI assistants	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 27. AI Agents and Agentic Systems / Agentic workflows	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 27. AI Agents and Agentic Systems / Autonomous agents	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-27. AI Agents and Agentic Systems / Planning	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
+27. AI Agents and Agentic Systems / Planning	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
 27. AI Agents and Agentic Systems / Tool calling	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 27. AI Agents and Agentic Systems / Function calling	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 27. AI Agents and Agentic Systems / Structured outputs	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1067,7 +1067,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Matrices	generative-ai	Candidate attention	Depth unverified	D	Check in context	flow	attention	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Tensors	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Dot products	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Probability	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
+29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Probability	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Statistics	programming-languages, interpreter	Candidate python	Depth unverified	D	Check in context	flow	Python automation	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Distributions	generative-ai	Candidate llm	Depth unverified	D	Check in context	flow	llm, attention	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Mathematical Foundations / Derivatives	ai	Candidate backpropagation	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
@@ -1079,15 +1079,15 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Semi-supervised learning	ai	Candidate semi-supervised-learning	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Self-supervised learning	ai	Candidate self-supervised-learning	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Reinforcement learning	ai	Candidate reinforcement-learning	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
-29. Complete AI/ML Engineering Ecosystem / Machine Learning / Regression	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
-29. Complete AI/ML Engineering Ecosystem / Machine Learning / Classification	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
-29. Complete AI/ML Engineering Ecosystem / Machine Learning / Clustering	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
+29. Complete AI/ML Engineering Ecosystem / Machine Learning / Regression	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
+29. Complete AI/ML Engineering Ecosystem / Machine Learning / Classification	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
+29. Complete AI/ML Engineering Ecosystem / Machine Learning / Clustering	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Decision trees	ai	Candidate decision-trees	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Random forests	ai	Candidate gradient-boosting	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Support vector machines	ai	Candidate support-vector-machines	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / K-nearest neighbors	ai	Candidate k-nearest-neighbors	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Model evaluation	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-29. Complete AI/ML Engineering Ecosystem / Machine Learning / Precision	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+29. Complete AI/ML Engineering Ecosystem / Machine Learning / Precision	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Recall	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / F1 score	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 29. Complete AI/ML Engineering Ecosystem / Machine Learning / Confusion matrices	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1179,7 +1179,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 31. Cloud, Self-Hosting and DevOps / Localhost	windows, linux, terminal, shell	Candidate wsl	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 31. Cloud, Self-Hosting and DevOps / Development servers	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 31. Cloud, Self-Hosting and DevOps / Public and private IP addresses	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-31. Cloud, Self-Hosting and DevOps / Ports	networks	Candidate switch	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
+31. Cloud, Self-Hosting and DevOps / Ports	ip-address	Candidate ports	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 31. Cloud, Self-Hosting and DevOps / Domain names	networks	Candidate dns	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 31. Cloud, Self-Hosting and DevOps / Hosting	virtual-machines	Candidate deployment	Depth unverified	D	Check in context	flow	Self-hosting	Partial	Pending
 31. Cloud, Self-Hosting and DevOps / Self-hosting	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1230,12 +1230,12 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 32. Networking and Internet Internals / Bluetooth	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 32. Networking and Internet Internals / IP addressing	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 32. Networking and Internet Internals / IPv4	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-32. Networking and Internet Internals / IPv6	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
+32. Networking and Internet Internals / IPv6	packets	Candidate ip-address	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 32. Networking and Internet Internals / Subnetting	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 32. Networking and Internet Internals / DHCP	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 32. Networking and Internet Internals / DNS	networks	Candidate dns	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 32. Networking and Internet Internals / ARP	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-32. Networking and Internet Internals / Routing	virtual-machines	Candidate deployment	Depth unverified	D	Check in context	flow	Self-hosting	Partial	Pending
+32. Networking and Internet Internals / Routing	ip-address	Candidate routing	Depth unverified	D	Check in context	flow	internet	Partial	Pending
 32. Networking and Internet Internals / Switching	computer-fundamentals	Candidate laptop	Depth unverified	D	Check in context	laptop	Design comparison	Partial	Pending
 32. Networking and Internet Internals / NAT	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 32. Networking and Internet Internals / Port forwarding	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1319,7 +1319,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 34. Software Testing, Debugging and Performance / Pytest	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 34. Software Testing, Debugging and Performance / Vitest	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 34. Software Testing, Debugging and Performance / Playwright	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-34. Software Testing, Debugging and Performance / Profiling	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
+34. Software Testing, Debugging and Performance / Profiling	runtime	Candidate jit	Depth unverified	D	Check in context	flow	Design comparison	Partial	Pending
 34. Software Testing, Debugging and Performance / Benchmarking	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 34. Software Testing, Debugging and Performance / Memory leaks	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 34. Software Testing, Debugging and Performance / Performance bottlenecks	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
@@ -1367,7 +1367,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 35. Additional Technology Domains / Graphics and Game Technology / Godot	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 35. Additional Technology Domains / Graphics and Game Technology / Rendering pipelines	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 35. Additional Technology Domains / Graphics and Game Technology / Shaders	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-35. Additional Technology Domains / Graphics and Game Technology / Textures	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	Hardware and GPU performance	Partial	Pending
+35. Additional Technology Domains / Graphics and Game Technology / Textures	laptop	Candidate gpu	Depth unverified	D	Check in context	gpu	gpu	Partial	Pending
 35. Additional Technology Domains / Graphics and Game Technology / Meshes	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 35. Additional Technology Domains / Graphics and Game Technology / Physics engines	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 35. Additional Technology Domains / Graphics and Game Technology / Collision detection	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending

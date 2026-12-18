@@ -6,7 +6,7 @@ A beginner may know how to search for a city without knowing why the browser nee
 
 ## Two ways to study
 
-The **learning roadmap** sequences 212 guided lessons across 14 stages. It shows prerequisites, completed lessons, the current position and the next recommendation. The **encyclopedia** looks up a term, abbreviation or phrase across the same lessons. Choosing either route opens the same lesson and completion record.
+The **learning roadmap** sequences 227 guided lessons across 14 stages. It shows prerequisites, completed lessons, the current position and the next recommendation. The **encyclopedia** looks up a term, abbreviation or phrase across the same lessons. Choosing either route opens the same lesson and completion record.
 
 | Stages | Subject areas |
 |---|---|
@@ -62,7 +62,7 @@ flowchart TD
 
 The verification pipeline uses Node 24, CPython 3.12 with SQLite, a C11 compiler and a POSIX shell. Tests check lesson reachability, prerequisite order, navigation, arithmetic, terminal behaviour, sample outputs and narration state. Browser checks complement these tests. Human comprehension remains a separate question.
 
-Of 571 catalogue entries, 359 are planned. The roadmap counts only the 212 available lessons. The next priorities are authoring missing lessons, reviewing terminology with beginners and verifying audio across devices. Progress is stored per browser. Historical audit files describe earlier snapshots.
+Of 571 catalogue entries, 344 are planned. The roadmap counts only the 227 available lessons. The next priorities are authoring missing lessons, reviewing terminology with beginners and verifying audio across devices. Progress is stored per browser. Historical audit files describe earlier snapshots.
 
 ## Licensing
 
@@ -70,6 +70,8 @@ No project license is declared. Third-party tools and documentation retain their
 
 ## Experiments and coverage
 
-Thirteen adjustable models cover memory, processors, attention, transfer time, package constraints and operating systems. The RAM lab separates bandwidth from first-data delay. Tech Playground connects 38 guided exercises to lessons, including paper traces that require no installed services.
+Nineteen adjustable models cover memory, processors, attention, transfer time, package constraints, operating systems, graphics, machine learning, search and database access. The RAM lab separates bandwidth from first-data delay. Tech Playground connects 38 guided exercises to lessons, including paper traces that require no installed services.
 
 The curriculum review in curriculum/Review.md explains how to interpret the detailed coverage tables. A successful route check leaves editorial and learner review open.
+
+Threads follows a browser launch in 13 steps and compares scheduling on one core, two cores and shared hardware slots. Terminal follows a practice folder command through the shell and filesystem. The simulation changes only lesson state. The teaching guides in dist/before.js introduce the adjustable models. The current complaint register and test boundaries are in curriculum/Complaints.md.

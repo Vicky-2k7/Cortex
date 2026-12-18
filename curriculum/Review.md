@@ -8,8 +8,8 @@ Candidate means a literal text match. Unmapped means the search needs editorial 
 
 ## Second pass
 
-- All 212 routes opened with matching headings, visible content and no horizontal document overflow at the tested desktop size. A route check leaves collapsed sections, audio, device compatibility and learner comprehension open.
-- 359 catalogue rows lack a guided route. Resolve duplicate listings against canonical topics before authoring. Review short explanations and unexplained abbreviations using REGISTER.md and the stage rows together.
+- All 227 routes opened with matching headings, visible content and no horizontal document overflow at the tested desktop size. A route check leaves collapsed sections, audio, device compatibility and learner comprehension open.
+- 344 catalogue rows lack a guided route. Resolve duplicate listings against canonical topics before authoring. Review short explanations and unexplained abbreviations using REGISTER.md and the stage rows together.
 - Cache coherence needs a controllable two-core trace. Attention needs a full multi-head matrix walkthrough. Test both with unfamiliar inputs.
 - The 38 guided tasks include paper traces. Local runtimes, physical devices, cloud services and external software setup still need practical validation. Keep simulated results separate from measurements.
 - The hardware hierarchy uses component descriptions and selected scene focus. Verify each component's visual detail before calling it a complete interactive model.

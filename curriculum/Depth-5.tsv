@@ -1,4 +1,12 @@
 Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	Experiment	Status	Verification
+Whisper / Parts / Claude	generative-ai	claude	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Whisper / Parts / Gemini	generative-ai	gemini	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
+Whisper / Start here / What did someone say in a recording?	generative-ai	whisper · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
+Whisper / Start here / Before we begin	generative-ai	whisper · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Whisper / Start here / What counts as information?	generative-ai	whisper · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Whisper / Building blocks / Who gives the instructions?	generative-ai	whisper · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Whisper / Building blocks / What is artificial intelligence?	generative-ai	whisper · 242 chars	Check AI	D	Review assumptions	flow	Design comparison	Partial	Pending
+Whisper / Building blocks / How can a machine learn?	generative-ai	whisper · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Whisper / Building blocks / What stays after practice?	generative-ai	whisper · 207 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Whisper / Building blocks / How does this help with writing?	generative-ai	whisper · 223 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Whisper / Building blocks / Why large?	generative-ai	whisper · 227 chars	Check LLM	D	Review assumptions	flow	Design comparison	Partial	Pending
@@ -742,31 +750,33 @@ AI safety and alignment / Real use / Watch for this	ai	ai-safety-and-alignment �
 AI safety and alignment / Advanced / Under the surface	ai	ai-safety-and-alignment · 114 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 AI safety and alignment / Advanced / Choice and trade-off	ai	ai-safety-and-alignment · 87 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 AI safety and alignment / Advanced / Explain it back	ai	ai-safety-and-alignment · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Parts / Database	database	database	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-PostgreSQL / Parts / MySQL	database	mysql	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-PostgreSQL / Parts / MongoDB	database	mongodb	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-PostgreSQL / Parts / Redis	database	redis	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-PostgreSQL / Start here / Can we enrol a student in a course that does not exist?	database	postgresql · 39 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Start here / Before we begin	database	postgresql · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Start here / What counts as information?	database	postgresql · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Building blocks / Who gives the instructions?	database	postgresql · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Building blocks / How can we find one item again?	database	postgresql · 252 chars	Check SQL	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Building blocks / How do two machines talk?	database	postgresql · 249 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Building blocks / Who answers a request?	database	postgresql · 230 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Core idea / PostgreSQL	database	postgresql · 35 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Core idea / What goes in?	database	postgresql · 33 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Core idea / Connect the clues	database	postgresql · 197 chars	Check SQL	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Inside / Problem	database	postgresql · 35 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Inside / Input	database	postgresql · 33 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Inside / Method	database	postgresql · 100 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Inside / Result	database	postgresql · 47 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Inside / Check	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Real use / Try it in context	database	postgresql · 182 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Real use / Where could this example go wrong?	database	postgresql · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Real use / Watch for this	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Advanced / Under the surface	database	postgresql · 215 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-PostgreSQL / Advanced / Choice and trade-off	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-PostgreSQL / Advanced / Explain it back	database	postgresql · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+PostgreSQL / Parts / Database	database	database	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+PostgreSQL / Parts / MySQL	database	mysql	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+PostgreSQL / Parts / MongoDB	database	mongodb	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+PostgreSQL / Parts / Redis	database	redis	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+PostgreSQL / Start here / Can we enrol a student in a course that does not exist?	database	postgresql · 39 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Start here / Before we begin	database	postgresql · 168 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Start here / What counts as information?	database	postgresql · 161 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Building blocks / Who gives the instructions?	database	postgresql · 221 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Building blocks / How can we find one item again?	database	postgresql · 252 chars	Check SQL	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Building blocks / How do two machines talk?	database	postgresql · 249 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Building blocks / Who answers a request?	database	postgresql · 230 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Core idea / PostgreSQL	database	postgresql · 35 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Core idea / What goes in?	database	postgresql · 33 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Core idea / Connect the clues	database	postgresql · 197 chars	Check SQL	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Inside / Problem	database	postgresql · 35 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Inside / Input	database	postgresql · 33 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Inside / Method	database	postgresql · 100 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Inside / Result	database	postgresql · 47 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Inside / Check	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Real use / Try it in context	database	postgresql · 182 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Real use / Where could this example go wrong?	database	postgresql · 48 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Real use / Watch for this	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Advanced / Under the surface	database	postgresql · 215 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Advanced / Choice and trade-off	database	postgresql · 58 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+PostgreSQL / Advanced / Explain it back	database	postgresql · 132 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+PostgreSQL / Database index	database	index	Model limitations	D	Predict then compare	flow	index, search	Partial	Bounds tested, review open
+PostgreSQL / Search an ordered stack	database	search	Model limitations	D	Predict then compare	flow	index, search	Partial	Bounds tested, review open
 MySQL / Parts / Database	database	database	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 MySQL / Parts / PostgreSQL	database	postgresql	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 MySQL / Parts / MongoDB	database	mongodb	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -842,31 +852,33 @@ Redis / Real use / Watch for this	database	redis · 68 chars	Check transfer	D	Re
 Redis / Advanced / Under the surface	database	redis · 215 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Redis / Advanced / Choice and trade-off	database	redis · 68 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Redis / Advanced / Explain it back	database	redis · 115 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-SQLite / Parts / Database	database	database	Role and connection	D	Trace data	flow	SQL databases	Partial	Pending
-SQLite / Parts / PostgreSQL	database	postgresql	Role and connection	D	Trace data	flow	SQL databases	Partial	Pending
-SQLite / Parts / MySQL	database	mysql	Role and connection	D	Trace data	flow	SQL databases	Partial	Pending
-SQLite / Parts / MongoDB	database	mongodb	Role and connection	D	Trace data	flow	SQL databases	Partial	Pending
-SQLite / Start here / Can my notes work without internet?	database	sqlite · 43 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Start here / Before we begin	database	sqlite · 168 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Start here / What counts as information?	database	sqlite · 161 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Building blocks / Who gives the instructions?	database	sqlite · 221 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Building blocks / How can we find one item again?	database	sqlite · 252 chars	Check SQL	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Building blocks / How do two machines talk?	database	sqlite · 249 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Building blocks / Who answers a request?	database	sqlite · 230 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Core idea / SQLite	database	sqlite · 44 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Core idea / What goes in?	database	sqlite · 25 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Core idea / Connect the clues	database	sqlite · 197 chars	Check SQL	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Inside / Problem	database	sqlite · 44 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Inside / Input	database	sqlite · 25 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Inside / Method	database	sqlite · 66 chars	Check SQL	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Inside / Result	database	sqlite · 43 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Inside / Check	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Real use / Try it in context	database	sqlite · 136 chars	Check SQL	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Real use / Where could this example go wrong?	database	sqlite · 47 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Real use / Watch for this	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Advanced / Under the surface	database	sqlite · 215 chars	Check transfer	D	Review assumptions	flow	SQL databases	Partial	Pending
-SQLite / Advanced / Choice and trade-off	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
-SQLite / Advanced / Explain it back	database	sqlite · 112 chars	Check transfer	D	Review short explanation	flow	SQL databases	Partial	Pending
+SQLite / Parts / Database	database	database	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+SQLite / Parts / PostgreSQL	database	postgresql	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+SQLite / Parts / MySQL	database	mysql	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+SQLite / Parts / MongoDB	database	mongodb	Role and connection	D	Trace data	flow	index, search	Partial	Pending
+SQLite / Start here / Can my notes work without internet?	database	sqlite · 43 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Start here / Before we begin	database	sqlite · 168 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Start here / What counts as information?	database	sqlite · 161 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Building blocks / Who gives the instructions?	database	sqlite · 221 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Building blocks / How can we find one item again?	database	sqlite · 252 chars	Check SQL	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Building blocks / How do two machines talk?	database	sqlite · 249 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Building blocks / Who answers a request?	database	sqlite · 230 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Core idea / SQLite	database	sqlite · 44 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Core idea / What goes in?	database	sqlite · 25 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Core idea / Connect the clues	database	sqlite · 197 chars	Check SQL	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Inside / Problem	database	sqlite · 44 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Inside / Input	database	sqlite · 25 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Inside / Method	database	sqlite · 66 chars	Check SQL	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Inside / Result	database	sqlite · 43 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Inside / Check	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Real use / Try it in context	database	sqlite · 136 chars	Check SQL	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Real use / Where could this example go wrong?	database	sqlite · 47 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Real use / Watch for this	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Advanced / Under the surface	database	sqlite · 215 chars	Check transfer	D	Review assumptions	flow	index, search	Partial	Pending
+SQLite / Advanced / Choice and trade-off	database	sqlite · 70 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Advanced / Explain it back	database	sqlite · 112 chars	Check transfer	D	Review short explanation	flow	index, search	Partial	Pending
+SQLite / Database index	database	index	Model limitations	D	Predict then compare	flow	index, search	Partial	Bounds tested, review open
+SQLite / Search an ordered stack	database	search	Model limitations	D	Predict then compare	flow	index, search	Partial	Bounds tested, review open
 Instruction sets (ISA) / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Instruction sets (ISA) / Parts / Threads	laptop	threads	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Instruction sets (ISA) / Parts / Clock speed	laptop	clock-speed	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -893,33 +905,38 @@ Instruction sets (ISA) / Real use / Watch for this	laptop	instruction-sets · 63
 Instruction sets (ISA) / Advanced / Under the surface	laptop	instruction-sets · 217 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Instruction sets (ISA) / Advanced / Choice and trade-off	laptop	instruction-sets · 63 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Instruction sets (ISA) / Advanced / Explain it back	laptop	instruction-sets · 115 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Threads / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	flow	scheduling	Partial	Pending
-Threads / Parts / Instruction sets (ISA)	laptop	instruction-sets	Role and connection	D	Trace data	flow	scheduling	Partial	Pending
-Threads / Parts / Clock speed	laptop	clock-speed	Role and connection	D	Trace data	flow	scheduling	Partial	Pending
-Threads / Parts / Processor families	laptop	processor-families	Role and connection	D	Trace data	flow	scheduling	Partial	Pending
-Threads / Start here / Can a page respond while a picture arrives?	laptop	threads · 48 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Start here / Before we begin	laptop	threads · 168 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Start here / What counts as information?	laptop	threads · 161 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Building blocks / Who gives the instructions?	laptop	threads · 221 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Building blocks / How can a machine keep a letter?	laptop	threads · 216 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Building blocks / Who does the work?	laptop	threads · 257 chars	Check CPU	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Building blocks / Where do instructions wait?	laptop	threads · 235 chars	Check RAM	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Building blocks / What moves inside a wire?	laptop	threads · 253 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Core idea / Threads	laptop	threads · 41 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Core idea / What goes in?	laptop	threads · 47 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Core idea / Connect the clues	laptop	threads · 163 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Inside / Problem	laptop	threads · 41 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Inside / Input	laptop	threads · 47 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Inside / Method	laptop	threads · 84 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Inside / Result	laptop	threads · 40 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Inside / Check	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Real use / Try it in context	laptop	threads · 173 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Real use / Where could this example go wrong?	laptop	threads · 43 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Real use / Watch for this	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Advanced / Under the surface	laptop	threads · 217 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Advanced / Choice and trade-off	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	scheduling	Partial	Pending
-Threads / Advanced / Explain it back	laptop	threads · 120 chars	Check transfer	D	Review assumptions	flow	scheduling	Partial	Pending
-Threads / Sharing one CPU	laptop	scheduling	Model limitations	D	Predict then compare	flow	scheduling	Partial	Bounds tested, review open
+Threads / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	flow	workers, scheduling, locks	Partial	Pending
+Threads / Parts / Instruction sets (ISA)	laptop	instruction-sets	Role and connection	D	Trace data	flow	workers, scheduling, locks	Partial	Pending
+Threads / Parts / Clock speed	laptop	clock-speed	Role and connection	D	Trace data	flow	workers, scheduling, locks	Partial	Pending
+Threads / Parts / Processor families	laptop	processor-families	Role and connection	D	Trace data	flow	workers, scheduling, locks	Partial	Pending
+Threads / Start here / Can a page respond while a picture arrives?	laptop	threads · 48 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Start here / Before we begin	laptop	threads · 168 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Start here / What counts as information?	laptop	threads · 161 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Building blocks / Who gives the instructions?	laptop	threads · 221 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Building blocks / How can a machine keep a letter?	laptop	threads · 216 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Building blocks / Who does the work?	laptop	threads · 257 chars	Check CPU	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Building blocks / Where do instructions wait?	laptop	threads · 235 chars	Check RAM	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Building blocks / What moves inside a wire?	laptop	threads · 253 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Core idea / Threads	laptop	threads · 41 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Core idea / What goes in?	laptop	threads · 47 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Core idea / Connect the clues	laptop	threads · 163 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Inside / Problem	laptop	threads · 41 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Inside / Input	laptop	threads · 47 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Inside / Method	laptop	threads · 84 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Inside / Result	laptop	threads · 40 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Inside / Check	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Real use / Try it in context	laptop	threads · 173 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Real use / Where could this example go wrong?	laptop	threads · 43 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Real use / Watch for this	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Advanced / Under the surface	laptop	threads · 217 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / Advanced / Choice and trade-off	laptop	threads · 68 chars	Check transfer	D	Review short explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Advanced / Explain it back	laptop	threads · 120 chars	Check transfer	D	Review assumptions	flow	workers, scheduling, locks	Partial	Pending
+Threads / When two workers lose a sale	laptop	Chapter	Terminology review	D	Test explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Two seats or one key?	laptop	Chapter	Terminology review	D	Test explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Why two slots are not two cores	laptop	Chapter	Terminology review	D	Test explanation	flow	workers, scheduling, locks	Partial	Pending
+Threads / Two jobs on a laptop	laptop	workers	Model limitations	D	Predict then compare	flow	workers, scheduling, locks	Partial	Bounds tested, review open
+Threads / Sharing one CPU	laptop	scheduling	Model limitations	D	Predict then compare	flow	workers, scheduling, locks	Partial	Bounds tested, review open
+Threads / Deadlock	laptop	locks	Model limitations	D	Predict then compare	flow	workers, scheduling, locks	Partial	Bounds tested, review open
 Clock speed / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Clock speed / Parts / Instruction sets (ISA)	laptop	instruction-sets	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Clock speed / Parts / Threads	laptop	threads	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -997,52 +1014,54 @@ Chip fabrication / Real use / Watch for this	laptop	chip-fabrication · 92 chars
 Chip fabrication / Advanced / Under the surface	laptop	chip-fabrication · 217 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Chip fabrication / Advanced / Choice and trade-off	laptop	chip-fabrication · 92 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Chip fabrication / Advanced / Explain it back	laptop	chip-fabrication · 119 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Data structures / Parts / Algorithms	programming-languages	algorithms	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Data structures / Parts / Mobile apps	programming-languages	mobile-apps	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Data structures / Parts / Distributed systems	programming-languages	distributed-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Data structures / Start here / Which print job goes first?	programming-languages	data-structures · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Start here / Before we begin	programming-languages	data-structures · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Start here / What counts as information?	programming-languages	data-structures · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Building blocks / Who gives the instructions?	programming-languages	data-structures · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Building blocks / How do we describe a job?	programming-languages	data-structures · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Core idea / Data structures	programming-languages	data-structures · 35 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Core idea / What goes in?	programming-languages	data-structures · 29 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Core idea / Connect the clues	programming-languages	data-structures · 130 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Inside / Problem	programming-languages	data-structures · 35 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Inside / Input	programming-languages	data-structures · 29 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Inside / Method	programming-languages	data-structures · 99 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Inside / Result	programming-languages	data-structures · 44 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Inside / Check	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Real use / Try it in context	programming-languages	data-structures · 174 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Real use / Where could this example go wrong?	programming-languages	data-structures · 48 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Real use / Watch for this	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Advanced / Under the surface	programming-languages	data-structures · 144 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Data structures / Advanced / Choice and trade-off	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Data structures / Advanced / Explain it back	programming-languages	data-structures · 104 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Algorithms / Parts / Data structures	programming-languages	data-structures	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Algorithms / Parts / Mobile apps	programming-languages	mobile-apps	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Algorithms / Parts / Distributed systems	programming-languages	distributed-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Algorithms / Start here / Can I find a book without checking every shelf?	programming-languages	algorithms · 43 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Start here / Before we begin	programming-languages	algorithms · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Start here / What counts as information?	programming-languages	algorithms · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Building blocks / Who gives the instructions?	programming-languages	algorithms · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Building blocks / How do we describe a job?	programming-languages	algorithms · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Core idea / Algorithms	programming-languages	algorithms · 31 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Core idea / What goes in?	programming-languages	algorithms · 30 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Core idea / Connect the clues	programming-languages	algorithms · 150 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Inside / Problem	programming-languages	algorithms · 31 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Inside / Input	programming-languages	algorithms · 30 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Inside / Method	programming-languages	algorithms · 90 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Inside / Result	programming-languages	algorithms · 40 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Inside / Check	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Real use / Try it in context	programming-languages	algorithms · 162 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Real use / Where could this example go wrong?	programming-languages	algorithms · 37 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Real use / Watch for this	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Advanced / Under the surface	programming-languages	algorithms · 131 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Algorithms / Advanced / Choice and trade-off	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Algorithms / Advanced / Explain it back	programming-languages	algorithms · 124 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+Data structures / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	search	Partial	Pending
+Data structures / Parts / Algorithms	programming-languages	algorithms	Role and connection	D	Trace data	flow	search	Partial	Pending
+Data structures / Parts / Mobile apps	programming-languages	mobile-apps	Role and connection	D	Trace data	flow	search	Partial	Pending
+Data structures / Parts / Distributed systems	programming-languages	distributed-systems	Role and connection	D	Trace data	flow	search	Partial	Pending
+Data structures / Start here / Which print job goes first?	programming-languages	data-structures · 48 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Start here / Before we begin	programming-languages	data-structures · 168 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Start here / What counts as information?	programming-languages	data-structures · 161 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Building blocks / Who gives the instructions?	programming-languages	data-structures · 221 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Building blocks / How do we describe a job?	programming-languages	data-structures · 266 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Core idea / Data structures	programming-languages	data-structures · 35 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Core idea / What goes in?	programming-languages	data-structures · 29 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Core idea / Connect the clues	programming-languages	data-structures · 130 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Inside / Problem	programming-languages	data-structures · 35 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Inside / Input	programming-languages	data-structures · 29 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Inside / Method	programming-languages	data-structures · 99 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Inside / Result	programming-languages	data-structures · 44 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Inside / Check	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Real use / Try it in context	programming-languages	data-structures · 174 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Real use / Where could this example go wrong?	programming-languages	data-structures · 48 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Real use / Watch for this	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Advanced / Under the surface	programming-languages	data-structures · 144 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Data structures / Advanced / Choice and trade-off	programming-languages	data-structures · 73 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Advanced / Explain it back	programming-languages	data-structures · 104 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Data structures / Search an ordered stack	programming-languages	search	Model limitations	D	Predict then compare	flow	search	Partial	Bounds tested, review open
+Algorithms / Parts / Programming languages	programming-languages	programming-languages	Role and connection	D	Trace data	flow	search	Partial	Pending
+Algorithms / Parts / Data structures	programming-languages	data-structures	Role and connection	D	Trace data	flow	search	Partial	Pending
+Algorithms / Parts / Mobile apps	programming-languages	mobile-apps	Role and connection	D	Trace data	flow	search	Partial	Pending
+Algorithms / Parts / Distributed systems	programming-languages	distributed-systems	Role and connection	D	Trace data	flow	search	Partial	Pending
+Algorithms / Start here / Can I find a book without checking every shelf?	programming-languages	algorithms · 43 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Start here / Before we begin	programming-languages	algorithms · 168 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Start here / What counts as information?	programming-languages	algorithms · 161 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Building blocks / Who gives the instructions?	programming-languages	algorithms · 221 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Building blocks / How do we describe a job?	programming-languages	algorithms · 266 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Core idea / Algorithms	programming-languages	algorithms · 31 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Core idea / What goes in?	programming-languages	algorithms · 30 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Core idea / Connect the clues	programming-languages	algorithms · 150 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Inside / Problem	programming-languages	algorithms · 31 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Inside / Input	programming-languages	algorithms · 30 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Inside / Method	programming-languages	algorithms · 90 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Inside / Result	programming-languages	algorithms · 40 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Inside / Check	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Real use / Try it in context	programming-languages	algorithms · 162 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Real use / Where could this example go wrong?	programming-languages	algorithms · 37 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Real use / Watch for this	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Advanced / Under the surface	programming-languages	algorithms · 131 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Advanced / Choice and trade-off	programming-languages	algorithms · 54 chars	Check transfer	D	Review short explanation	flow	search	Partial	Pending
+Algorithms / Advanced / Explain it back	programming-languages	algorithms · 124 chars	Check transfer	D	Review assumptions	flow	search	Partial	Pending
+Algorithms / Search an ordered stack	programming-languages	search	Model limitations	D	Predict then compare	flow	search	Partial	Bounds tested, review open
 Mobile apps / Parts / Programming languages	software-architecture	programming-languages	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Mobile apps / Parts / Data structures	software-architecture	data-structures	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Mobile apps / Parts / Algorithms	software-architecture	algorithms	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1255,33 +1274,34 @@ High-performance computing (HPC) / Real use / Watch for this	laptop	high-perform
 High-performance computing (HPC) / Advanced / Under the surface	laptop	high-performance-computing · 101 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 High-performance computing (HPC) / Advanced / Choice and trade-off	laptop	high-performance-computing · 75 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 High-performance computing (HPC) / Advanced / Explain it back	laptop	high-performance-computing · 121 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Parts / GPU	laptop	gpu	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-CUDA / Parts / Data structures	laptop	data-structures	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-CUDA / Parts / Algorithms	laptop	algorithms	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-CUDA / Parts / Mobile apps	laptop	mobile-apps	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-CUDA / Start here / How can a program ask a graphics chip to brighten a million dots?	laptop	cuda · 57 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Start here / Before we begin	laptop	cuda · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Start here / What counts as information?	laptop	cuda · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / Who gives the instructions?	laptop	cuda · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / How can a machine keep a letter?	laptop	cuda · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / Who does the work?	laptop	cuda · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / Where do instructions wait?	laptop	cuda · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / Why many workers?	laptop	cuda · 236 chars	Check GPU	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Building blocks / How do we describe a job?	laptop	cuda · 266 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Core idea / CUDA	laptop	cuda · 132 chars	Check NVIDIA, CUDA	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Core idea / What goes in?	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Core idea / Connect the clues	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Inside / Problem	laptop	cuda · 132 chars	Check NVIDIA, CUDA	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Inside / Input	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Inside / Method	laptop	cuda · 206 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Inside / Result	laptop	cuda · 92 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Inside / Check	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Real use / Try it in context	laptop	cuda · 355 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Real use / Would sending one addition to a graphics chip always save time?	laptop	cuda · 64 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-CUDA / Real use / Watch for this	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Advanced / Under the surface	laptop	cuda · 237 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Advanced / Choice and trade-off	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	Design comparison	Partial	Pending
-CUDA / Advanced / Explain it back	laptop	cuda · 142 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
+CUDA / Parts / GPU	laptop	gpu	Role and connection	D	Trace data	flow	gpu	Partial	Pending
+CUDA / Parts / Data structures	laptop	data-structures	Role and connection	D	Trace data	flow	gpu	Partial	Pending
+CUDA / Parts / Algorithms	laptop	algorithms	Role and connection	D	Trace data	flow	gpu	Partial	Pending
+CUDA / Parts / Mobile apps	laptop	mobile-apps	Role and connection	D	Trace data	flow	gpu	Partial	Pending
+CUDA / Start here / How can a program ask a graphics chip to brighten a million dots?	laptop	cuda · 57 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Start here / Before we begin	laptop	cuda · 168 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Start here / What counts as information?	laptop	cuda · 161 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / Who gives the instructions?	laptop	cuda · 221 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / How can a machine keep a letter?	laptop	cuda · 216 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / Who does the work?	laptop	cuda · 257 chars	Check CPU	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / Where do instructions wait?	laptop	cuda · 235 chars	Check RAM	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / Why many workers?	laptop	cuda · 236 chars	Check GPU	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Building blocks / How do we describe a job?	laptop	cuda · 266 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Core idea / CUDA	laptop	cuda · 132 chars	Check NVIDIA, CUDA	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Core idea / What goes in?	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Core idea / Connect the clues	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Inside / Problem	laptop	cuda · 132 chars	Check NVIDIA, CUDA	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Inside / Input	laptop	cuda · 55 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Inside / Method	laptop	cuda · 206 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Inside / Result	laptop	cuda · 92 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Inside / Check	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Real use / Try it in context	laptop	cuda · 355 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Real use / Would sending one addition to a graphics chip always save time?	laptop	cuda · 64 chars	Check transfer	D	Review short explanation	flow	gpu	Partial	Pending
+CUDA / Real use / Watch for this	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Advanced / Under the surface	laptop	cuda · 237 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Advanced / Choice and trade-off	laptop	cuda · 133 chars	Check CUDA	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Advanced / Explain it back	laptop	cuda · 142 chars	Check transfer	D	Review assumptions	flow	gpu	Partial	Pending
+CUDA / Moving work to a GPU	laptop	gpu	Model limitations	D	Predict then compare	flow	gpu	Partial	Bounds tested, review open
 Kubernetes / Parts / Docker	docker	docker	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Kubernetes / Parts / Data structures	docker	data-structures	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Kubernetes / Parts / Algorithms	docker	algorithms	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1479,23 +1499,3 @@ Files / Inside / Problem	computer-fundamentals	files · 107 chars	Check transfer
 Files / Inside / Input	computer-fundamentals	files · 68 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Files / Inside / Method	computer-fundamentals	files · 126 chars	Check UTF	D	Review assumptions	flow	Design comparison	Partial	Pending
 Files / Inside / Result	computer-fundamentals	files · 82 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Files / Inside / Check	computer-fundamentals	files · 107 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Files / Real use / Try it in context	computer-fundamentals	files · 278 chars	Check UTF	D	Review assumptions	flow	Design comparison	Partial	Pending
-Files / Real use / If you type S after Cat and close without saving, which version will you find?	computer-fundamentals	files · 107 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Files / Real use / Predict the steps	computer-fundamentals	files · 41 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Files / Advanced / Under the surface	computer-fundamentals	files · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Files / Advanced / Choice and trade-off	computer-fundamentals	files · 107 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Files / Advanced / Explain it back	computer-fundamentals	files · 132 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Parts / File systems	computer-fundamentals	file-systems	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Folders / Parts / Files	computer-fundamentals	files	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
-Folders / Start here / How can two assignments both be named notes.txt?	computer-fundamentals	folders · 49 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Folders / Start here / Before we begin	computer-fundamentals	folders · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Start here / What counts as information?	computer-fundamentals	folders · 161 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Building blocks / Who gives the instructions?	computer-fundamentals	folders · 221 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Building blocks / How can a machine keep a letter?	computer-fundamentals	folders · 216 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Building blocks / Who does the work?	computer-fundamentals	folders · 257 chars	Check CPU	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Building blocks / Where do instructions wait?	computer-fundamentals	folders · 235 chars	Check RAM	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Building blocks / What moves inside a wire?	computer-fundamentals	folders · 253 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Folders / Core idea / Folders	computer-fundamentals	folders · 88 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Folders / Core idea / What goes in?	computer-fundamentals	folders · 74 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
-Folders / Core idea / Connect the clues	computer-fundamentals	folders · 168 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending

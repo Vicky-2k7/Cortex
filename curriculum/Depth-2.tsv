@@ -9,7 +9,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 38. Final Curriculum Gap Analysis / What would they encounter while reading technical documentation?	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 38. Final Curriculum Gap Analysis / What prerequisites would they need to understand those terms?	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 38. Final Curriculum Gap Analysis / Topic	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-38. Final Curriculum Gap Analysis / Category	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	Design comparison	Partial	Pending
+38. Final Curriculum Gap Analysis / Category	machine-learning	Candidate neural-network	Depth unverified	D	Check in context	neural	neuron	Partial	Pending
 38. Final Curriculum Gap Analysis / Prerequisites	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 38. Final Curriculum Gap Analysis / Existing coverage	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 38. Final Curriculum Gap Analysis / Missing information	internet, programming-languages	Candidate api	Depth unverified	D	Check in context	flow	Exploring an AI API	Partial	Pending
@@ -33,7 +33,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 40. CPU / Cache / hits	cpu	Candidate cache	Depth unverified	D	Check in context	cache	cache	Partial	Pending
 40. CPU / Cache / misses	cpu	Candidate cache	Depth unverified	D	Check in context	cache	cache	Partial	Pending
 40. CPU / Cache / cache lines	cpu	Candidate cache	Depth unverified	D	Check in context	cache	cache	Partial	Pending
-40. CPU / Cache / latency	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
+40. CPU / Cache / latency	bandwidth	Candidate latency	Depth unverified	D	Check in context	flow	internet	Partial	Pending
 40. CPU / Cache / mapping	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
 40. CPU / Cache / replacement	cpu	Candidate cache	Depth unverified	D	Check in context	cache	cache	Partial	Pending
 40. CPU / Cache / write-through	cpu	Candidate cache	Depth unverified	D	Check in context	cache	cache	Partial	Pending
@@ -69,7 +69,7 @@ Hierarchy	Prerequisites	Evidence	Missing or unchecked	Depth	Improvement	Visual	E
 40. RAM / Transfer / DDR5-6400	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 40. RAM / Transfer / channels	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
 40. RAM / Transfer / CAS latency	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
-40. RAM / Transfer / bandwidth	laptop	Candidate motherboard	Depth unverified	D	Check in context	motherboard	Design comparison	Partial	Pending
+40. RAM / Transfer / bandwidth	packets	Candidate bandwidth	Depth unverified	D	Check in context	flow	internet	Partial	Pending
 40. RAM / Transfer / clock cycles	laptop	Candidate ram	Depth unverified	D	Check in context	ram	ram, capacity	Partial	Pending
 40. RAM / Transfer / workload bottlenecks	Map prerequisites	Unmapped	No exact match	D	Locate or author	Design trace	Design comparison	Open	Pending
 40. Recursive review	Map prerequisites	Scope	Child review	D	Verify acceptance	Design trace	Design comparison	Open	Pending
@@ -97,17 +97,17 @@ hardware / Instructions	computer-fundamentals	instructions	Descendants	D	Review 
 hardware / Input/output	computer-fundamentals	input-output	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / Laptop	computer-fundamentals	laptop	Descendants	D	Review prerequisites and author gaps	laptop	Design comparison	Partial	Pending
 hardware / CPU	motherboard, instructions	cpu	Descendants	D	Review prerequisites and author gaps	cpu	cpu, cache	Partial	Pending
-hardware / GPU	laptop	gpu	Descendants	D	Review prerequisites and author gaps	gpu	Hardware and GPU performance	Partial	Pending
+hardware / GPU	laptop	gpu	Descendants	D	Review prerequisites and author gaps	gpu	gpu	Partial	Pending
 hardware / RAM	laptop	ram	Descendants	D	Review prerequisites and author gaps	ram	ram, capacity	Partial	Pending
-hardware / ROM	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+hardware / ROM	motherboard	rom	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / SSD	laptop	ssd	Descendants	D	Review prerequisites and author gaps	ssd	Design comparison	Partial	Pending
-hardware / HDD	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+hardware / HDD	ssd	hdd	Descendants	D	Review prerequisites and author gaps	flow	disk	Partial	Pending
 hardware / Motherboard	laptop	motherboard	Descendants	D	Review prerequisites and author gaps	motherboard	Design comparison	Partial	Pending
 hardware / Cache	cpu	cache	Descendants	D	Review prerequisites and author gaps	cache	cache	Partial	Pending
 hardware / Registers	laptop	registers	Descendants	D	Review prerequisites and author gaps	registers	Design comparison	Partial	Pending
 hardware / ALU	laptop	alu	Descendants	D	Review prerequisites and author gaps	alu	Design comparison	Partial	Pending
 hardware / CPU cores	laptop	cpu-cores	Descendants	D	Review prerequisites and author gaps	cores	cpu	Partial	Pending
-hardware / Threads	laptop	threads	Descendants	D	Review prerequisites and author gaps	flow	scheduling	Partial	Pending
+hardware / Threads	laptop	threads	Descendants	D	Review prerequisites and author gaps	flow	workers, scheduling, locks	Partial	Pending
 hardware / Clock speed	laptop	clock-speed	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / CPU generations	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 hardware / x86	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
@@ -123,7 +123,7 @@ hardware / Cooling	laptop	cooling	Descendants	D	Review prerequisites and author 
 hardware / BIOS	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 hardware / UEFI	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 hardware / Operating systems	cpu, ram	operating-systems	Descendants	D	Review prerequisites and author gaps	flow	scheduling, paging, locks, allocate, disk	Partial	Pending
-hardware / Buses	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+hardware / Buses	motherboard	buses	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / Transistor	laptop	transistor	Descendants	D	Review prerequisites and author gaps	transistor	Design comparison	Partial	Pending
 hardware / Logic gates	computer-fundamentals	logic-gates	Descendants	D	Review prerequisites and author gaps	logic	Design comparison	Partial	Pending
 hardware / Integrated circuits	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
@@ -153,7 +153,7 @@ hardware / Processor families	laptop	processor-families	Descendants	D	Review pre
 hardware / Chip fabrication	laptop	chip-fabrication	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / Embedded systems	sensors	embedded-systems	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 hardware / High-performance computing (HPC)	laptop	high-performance-computing	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-hardware / CUDA	laptop	cuda	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+hardware / CUDA	laptop	cuda	Descendants	D	Review prerequisites and author gaps	flow	gpu	Partial	Pending
 software / Programming languages	instructions	programming-languages	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 software / C	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / C++	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
@@ -168,19 +168,19 @@ software / Swift	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites 
 software / PHP	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / C#	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / SQL	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / Machine code	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / Assembly	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+software / Machine code	instructions	machine-code	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+software / Assembly	machine-code	assembly	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 software / Compiler	programming-languages	compiler	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 software / Interpreter	programming-languages	interpreter	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-software / Bytecode	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / Runtime	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / JIT	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / Garbage collection	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+software / Bytecode	interpreter	bytecode	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+software / Runtime	bytecode	runtime	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+software / JIT	runtime	jit	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+software / Garbage collection	runtime	garbage-collection	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 software / OOP	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / Functional programming	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / Procedural programming	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-software / Algorithms	programming-languages	algorithms	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-software / Data structures	programming-languages	data-structures	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+software / Algorithms	programming-languages	algorithms	Descendants	D	Review prerequisites and author gaps	flow	search	Partial	Pending
+software / Data structures	programming-languages	data-structures	Descendants	D	Review prerequisites and author gaps	flow	search	Partial	Pending
 software / IDE	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / VS Code	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 software / Terminal	gui, cli	terminal	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
@@ -208,18 +208,18 @@ software / Shell scripting	gui	shell-scripting	Descendants	D	Review prerequisite
 software / PowerShell	gui	powershell	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 web / Internet	networks	internet	Descendants	D	Review prerequisites and author gaps	network	internet	Partial	Pending
 web / ISP	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-web / Packets	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-web / Routing	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-web / IP address	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+web / Packets	networks	packets	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
+web / Routing	ip-address	routing	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
+web / IP address	packets	ip-address	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 web / Router	networks	router	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-web / Bandwidth	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-web / Latency	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+web / Bandwidth	packets	bandwidth	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
+web / Latency	bandwidth	latency	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
 web / TCP	networks	tcp	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
 web / UDP	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 web / HTTP	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 web / HTTPS	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 web / DNS	networks	dns	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-web / Ports	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
+web / Ports	ip-address	ports	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 web / Sockets	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 web / VPN	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 web / Proxy	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
@@ -285,11 +285,11 @@ web / CLI	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and aut
 web / Network switch	networks	switch	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 web / Computer networks	computer-fundamentals	networks	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
 web / Streaming a video	internet, dns	video	Descendants	D	Review prerequisites and author gaps	flow	internet	Partial	Pending
-data / Database	files	database	Descendants	D	Review prerequisites and author gaps	database	Search engines	Partial	Pending
+data / Database	files	database	Descendants	D	Review prerequisites and author gaps	database	index, search	Partial	Pending
 data / SQL	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 data / NoSQL	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-data / PostgreSQL	database	postgresql	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-data / SQLite	database	sqlite	Descendants	D	Review prerequisites and author gaps	flow	SQL databases	Partial	Pending
+data / PostgreSQL	database	postgresql	Descendants	D	Review prerequisites and author gaps	flow	index, search	Partial	Pending
+data / SQLite	database	sqlite	Descendants	D	Review prerequisites and author gaps	flow	index, search	Partial	Pending
 data / MySQL	database	mysql	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 data / MongoDB	database	mongodb	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 data / Redis	database	redis	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
@@ -332,9 +332,9 @@ data / Pandas	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and
 data / Matplotlib	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 data / Data engineering	database	data-engineering	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / Artificial intelligence	computer-fundamentals	ai	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-ai / Machine learning	ai	machine-learning	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-ai / Deep learning	ai	deep-learning	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-ai / Training	machine-learning	training	Descendants	D	Review prerequisites and author gaps	flow	Machine learning training	Partial	Pending
+ai / Machine learning	ai	machine-learning	Descendants	D	Review prerequisites and author gaps	flow	learn	Partial	Pending
+ai / Deep learning	ai	deep-learning	Descendants	D	Review prerequisites and author gaps	flow	neuron	Partial	Pending
+ai / Training	machine-learning	training	Descendants	D	Review prerequisites and author gaps	flow	learn	Partial	Pending
 ai / Inference	ai	inference	Descendants	D	Review prerequisites and author gaps	flow	Running a local AI model	Partial	Pending
 ai / Datasets	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 ai / Features	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
@@ -345,7 +345,7 @@ ai / Reinforcement learning	ai	reinforcement-learning	Descendants	D	Review prere
 ai / Classification	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 ai / Regression	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 ai / Clustering	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
-ai / Neural network	machine-learning	neural-network	Descendants	D	Review prerequisites and author gaps	neural	Design comparison	Partial	Pending
+ai / Neural network	machine-learning	neural-network	Descendants	D	Review prerequisites and author gaps	neural	neuron	Partial	Pending
 ai / Activation functions	Map prerequisites	Catalogue only	Lesson	D	Review prerequisites and author gaps	Design trace	Design comparison	Open	Pending
 ai / Backpropagation	ai	backpropagation	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / CNN	ai	convolutional-neural-network	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
@@ -417,7 +417,7 @@ ai / Active learning	ai	active-learning	Descendants	D	Review prerequisites and a
 ai / Transfer learning	ai	transfer-learning	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / Federated learning	ai	federated-learning	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / Continual learning	ai	continual-learning	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
-ai / Linear regression	ai	linear-regression	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
+ai / Linear regression	ai	linear-regression	Descendants	D	Review prerequisites and author gaps	flow	learn	Partial	Pending
 ai / Logistic regression	ai	logistic-regression	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / Polynomial regression	ai	polynomial-regression	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
 ai / Decision trees	ai	decision-trees	Descendants	D	Review prerequisites and author gaps	flow	Design comparison	Partial	Pending
@@ -718,11 +718,11 @@ Laptop / Motherboard / RAM / Memory module / Memory chips	laptop	chips	Interacti
 Laptop / Motherboard / RAM / Memory module / Memory chips / Memory organization	laptop	banks	Interaction and failure	D	Trace component	ram	ram, capacity	Partial	Pending
 Laptop / Motherboard / RAM / Memory module / Memory chips / Memory organization / DRAM cells	laptop	cells	Interaction and failure	D	Trace component	ram	ram, capacity	Partial	Pending
 Laptop / Motherboard / SSD	laptop	ssd	Interaction and failure	D	Trace component	ssd	Design comparison	Partial	Pending
-Laptop / GPU	laptop	gpu	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-Laptop / GPU / Graphics processor	laptop	graphics	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-Laptop / GPU / Graphics processor / Compute units	laptop	compute	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-Laptop / GPU / Graphics processor / Compute units / Shader lanes	laptop	shaders	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-Laptop / GPU / Graphics processor / Compute units / Matrix units	laptop	matrices	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
+Laptop / GPU	laptop	gpu	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+Laptop / GPU / Graphics processor	laptop	graphics	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+Laptop / GPU / Graphics processor / Compute units	laptop	compute	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+Laptop / GPU / Graphics processor / Compute units / Shader lanes	laptop	shaders	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+Laptop / GPU / Graphics processor / Compute units / Matrix units	laptop	matrices	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
 Laptop / SSD	laptop	ssd	Interaction and failure	D	Trace component	ssd	Design comparison	Partial	Pending
 Laptop / Battery	laptop	battery	Interaction and failure	D	Trace component	battery	Design comparison	Partial	Pending
 Laptop / Cooling	laptop	cooling	Interaction and failure	D	Trace component	cooling	Design comparison	Partial	Pending
@@ -963,36 +963,37 @@ Keyboard / Real use / Watch for this	laptop	keyboard · 113 chars	Check transfer
 Keyboard / Advanced / Under the surface	laptop	keyboard · 162 chars	Check transfer	D	Review assumptions	keyboard	Design comparison	Partial	Pending
 Keyboard / Advanced / Choice and trade-off	laptop	keyboard · 113 chars	Check transfer	D	Review short explanation	keyboard	Design comparison	Partial	Pending
 Keyboard / Advanced / Explain it back	laptop	keyboard · 129 chars	Check transfer	D	Review assumptions	keyboard	Design comparison	Partial	Pending
-GPU / Graphics processor	laptop	graphics	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Graphics processor / Compute units	laptop	compute	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Graphics processor / Compute units / Shader lanes	laptop	shaders	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Graphics processor / Compute units / Matrix units	laptop	matrices	Interaction and failure	D	Trace component	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Parts / RAM	laptop	ram	Role and connection	D	Trace data	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Parts / Transistor	laptop	transistor	Role and connection	D	Trace data	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Start here / Why split a picture among many workers?	laptop	gpu · 36 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Start here / Before we begin	laptop	gpu · 168 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Start here / What counts as information?	laptop	gpu · 161 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / Who gives the instructions?	laptop	gpu · 221 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / How can a machine keep a letter?	laptop	gpu · 216 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / Who does the work?	laptop	gpu · 257 chars	Check CPU	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / Where do instructions wait?	laptop	gpu · 235 chars	Check RAM	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / Why many workers?	laptop	gpu · 236 chars	Check GPU	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Building blocks / How do we describe a job?	laptop	gpu · 266 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Core idea / Graphics processing unit	laptop	gpu · 111 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Core idea / Why use it?	laptop	gpu · 85 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Core idea / Connect the clues	laptop	gpu · 174 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Inside / Input	laptop	gpu · 36 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Inside / Parallel work	laptop	gpu · 60 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Inside / Output	laptop	gpu · 67 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Real use / Try it in context	laptop	gpu · 91 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Real use / Could 8 workers finish 96 squares in one round?	laptop	gpu · 83 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Real use / Watch for this	laptop	gpu · 113 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Advanced / Under the surface	laptop	gpu · 127 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Advanced / Choice and trade-off	laptop	gpu · 139 chars	Check transfer	D	Review assumptions	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Advanced / Explain it back	laptop	gpu · 116 chars	Check transfer	D	Review short explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / From triangles to pixels	laptop	Chapter	Terminology review	D	Test explanation	gpu	Hardware and GPU performance	Partial	Pending
-GPU / Memory, precision and performance	laptop	Chapter	Terminology review	D	Test explanation	gpu	Hardware and GPU performance	Partial	Pending
+GPU / Graphics processor	laptop	graphics	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+GPU / Graphics processor / Compute units	laptop	compute	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+GPU / Graphics processor / Compute units / Shader lanes	laptop	shaders	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+GPU / Graphics processor / Compute units / Matrix units	laptop	matrices	Interaction and failure	D	Trace component	gpu	gpu	Partial	Pending
+GPU / Parts / CPU	laptop	cpu	Role and connection	D	Trace data	gpu	gpu	Partial	Pending
+GPU / Parts / RAM	laptop	ram	Role and connection	D	Trace data	gpu	gpu	Partial	Pending
+GPU / Parts / Transistor	laptop	transistor	Role and connection	D	Trace data	gpu	gpu	Partial	Pending
+GPU / Start here / Why split a picture among many workers?	laptop	gpu · 36 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Start here / Before we begin	laptop	gpu · 168 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Start here / What counts as information?	laptop	gpu · 161 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / Who gives the instructions?	laptop	gpu · 221 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / How can a machine keep a letter?	laptop	gpu · 216 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / Who does the work?	laptop	gpu · 257 chars	Check CPU	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / Where do instructions wait?	laptop	gpu · 235 chars	Check RAM	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / Why many workers?	laptop	gpu · 236 chars	Check GPU	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Building blocks / How do we describe a job?	laptop	gpu · 266 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Core idea / Graphics processing unit	laptop	gpu · 111 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Core idea / Why use it?	laptop	gpu · 85 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Core idea / Connect the clues	laptop	gpu · 174 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Inside / Input	laptop	gpu · 36 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Inside / Parallel work	laptop	gpu · 60 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Inside / Output	laptop	gpu · 67 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Real use / Try it in context	laptop	gpu · 91 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Real use / Could 8 workers finish 96 squares in one round?	laptop	gpu · 83 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Real use / Watch for this	laptop	gpu · 113 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / Advanced / Under the surface	laptop	gpu · 127 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Advanced / Choice and trade-off	laptop	gpu · 139 chars	Check transfer	D	Review assumptions	gpu	gpu	Partial	Pending
+GPU / Advanced / Explain it back	laptop	gpu · 116 chars	Check transfer	D	Review short explanation	gpu	gpu	Partial	Pending
+GPU / From triangles to pixels	laptop	Chapter	Terminology review	D	Test explanation	gpu	gpu	Partial	Pending
+GPU / Memory, precision and performance	laptop	Chapter	Terminology review	D	Test explanation	gpu	gpu	Partial	Pending
+GPU / Moving work to a GPU	laptop	gpu	Model limitations	D	Predict then compare	gpu	gpu	Partial	Bounds tested, review open
 RAM / Memory module	laptop	module	Interaction and failure	D	Trace component	ram	ram, capacity	Partial	Pending
 RAM / Memory module / Memory chips	laptop	chips	Interaction and failure	D	Trace component	ram	ram, capacity	Partial	Pending
 RAM / Memory module / Memory chips / Memory organization	laptop	banks	Interaction and failure	D	Trace component	ram	ram, capacity	Partial	Pending
@@ -1435,8 +1436,8 @@ Frontend / Advanced / Under the surface	software-architecture	frontend · 140 ch
 Frontend / Advanced / Choice and trade-off	software-architecture	frontend · 94 chars	Check transfer	D	Review short explanation	flow	Web scraping	Partial	Pending
 Frontend / Advanced / Explain it back	software-architecture	frontend · 113 chars	Check transfer	D	Review short explanation	flow	Web scraping	Partial	Pending
 Backend / API	internet, programming-languages	api	Interaction and failure	D	Trace component	flow	Exploring an AI API	Partial	Pending
-Backend / Database	files	database	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
-Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
+Backend / Database	files	database	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
+Backend / Database / Index	files	index	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
 Backend / Parts / API	frontend, api	api	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Backend / Parts / Database	frontend, api	database	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
 Backend / Parts / Authentication	frontend, api	authentication	Role and connection	D	Trace data	flow	Design comparison	Partial	Pending
@@ -1461,41 +1462,40 @@ Backend / Real use / Watch for this	frontend, api	backend · 100 chars	Check tra
 Backend / Advanced / Under the surface	frontend, api	backend · 137 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
 Backend / Advanced / Choice and trade-off	frontend, api	backend · 106 chars	Check transfer	D	Review short explanation	flow	Design comparison	Partial	Pending
 Backend / Advanced / Explain it back	frontend, api	backend · 129 chars	Check transfer	D	Review assumptions	flow	Design comparison	Partial	Pending
-Database / Index	files	index	Interaction and failure	D	Trace component	database	Search engines	Partial	Pending
-Database / Parts / Backend	files	backend	Role and connection	D	Trace data	database	Search engines	Partial	Pending
-Database / Parts / API	files	api	Role and connection	D	Trace data	database	Search engines	Partial	Pending
-Database / Parts / Vector database	files	vector-database	Role and connection	D	Trace data	database	Search engines	Partial	Pending
-Database / Start here / How does a library find book 42 among thousands?	files	database · 46 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Start here / Before we begin	files	database · 168 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Start here / What counts as information?	files	database · 161 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Building blocks / Who gives the instructions?	files	database · 221 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Building blocks / How can we find one item again?	files	database · 252 chars	Check SQL	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Building blocks / How do two machines talk?	files	database · 249 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Building blocks / Who answers a request?	files	database · 230 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Core idea / Organized information store	files	database · 116 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Core idea / Why use it?	files	database · 76 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Core idea / Connect the clues	files	database · 157 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Inside / Query	files	database · 43 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Inside / Engine	files	database · 45 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Inside / Storage / index	files	database · 38 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Inside / Result	files	database · 42 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Real use / Try it in context	files	database · 68 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Real use / Why use a book number instead of the title alone?	files	database · 69 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Real use / Watch for this	files	database · 148 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Advanced / Under the surface	files	database · 156 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Database / Advanced / Choice and trade-off	files	database · 117 chars	Check transfer	D	Review short explanation	database	Search engines	Partial	Pending
-Database / Advanced / Explain it back	files	database · 125 chars	Check transfer	D	Review assumptions	database	Search engines	Partial	Pending
-Neural network / Training	machine-learning	training	Interaction and failure	D	Trace component	flow	Machine learning training	Partial	Pending
+Database / Index	files	index	Interaction and failure	D	Trace component	database	index, search	Partial	Pending
+Database / Parts / Backend	files	backend	Role and connection	D	Trace data	database	index, search	Partial	Pending
+Database / Parts / API	files	api	Role and connection	D	Trace data	database	index, search	Partial	Pending
+Database / Parts / Vector database	files	vector-database	Role and connection	D	Trace data	database	index, search	Partial	Pending
+Database / Start here / How does a library find book 42 among thousands?	files	database · 46 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Start here / Before we begin	files	database · 168 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Start here / What counts as information?	files	database · 161 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Building blocks / Who gives the instructions?	files	database · 221 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Building blocks / How can we find one item again?	files	database · 252 chars	Check SQL	D	Review assumptions	database	index, search	Partial	Pending
+Database / Building blocks / How do two machines talk?	files	database · 249 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Building blocks / Who answers a request?	files	database · 230 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Core idea / Organized information store	files	database · 116 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Core idea / Why use it?	files	database · 76 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Core idea / Connect the clues	files	database · 157 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Inside / Query	files	database · 43 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Inside / Engine	files	database · 45 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Inside / Storage / index	files	database · 38 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Inside / Result	files	database · 42 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Real use / Try it in context	files	database · 68 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Real use / Why use a book number instead of the title alone?	files	database · 69 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Real use / Watch for this	files	database · 148 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Advanced / Under the surface	files	database · 156 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Advanced / Choice and trade-off	files	database · 117 chars	Check transfer	D	Review short explanation	database	index, search	Partial	Pending
+Database / Advanced / Explain it back	files	database · 125 chars	Check transfer	D	Review assumptions	database	index, search	Partial	Pending
+Database / Database index	files	index	Model limitations	D	Predict then compare	database	index, search	Partial	Bounds tested, review open
+Database / Search an ordered stack	files	search	Model limitations	D	Predict then compare	database	index, search	Partial	Bounds tested, review open
+Neural network / Training	machine-learning	training	Interaction and failure	D	Trace component	flow	learn	Partial	Pending
 Neural network / Backpropagation	ai	backpropagation	Interaction and failure	D	Trace component	flow	Design comparison	Partial	Pending
 Neural network / Inference	ai	inference	Interaction and failure	D	Trace component	flow	Running a local AI model	Partial	Pending
-Neural network / Parts / GPU	machine-learning	gpu	Role and connection	D	Trace data	neural	Design comparison	Partial	Pending
-Neural network / Parts / Embeddings	machine-learning	embeddings	Role and connection	D	Trace data	neural	Design comparison	Partial	Pending
-Neural network / Parts / RAG	machine-learning	rag	Role and connection	D	Trace data	neural	Design comparison	Partial	Pending
-Neural network / Start here / How can many small decisions help recognize a picture?	machine-learning	neural-network · 55 chars	Check transfer	D	Review short explanation	neural	Design comparison	Partial	Pending
-Neural network / Start here / Before we begin	machine-learning	neural-network · 168 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Start here / What counts as information?	machine-learning	neural-network · 161 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Building blocks / Who gives the instructions?	machine-learning	neural-network · 221 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Building blocks / What is artificial intelligence?	machine-learning	neural-network · 242 chars	Check AI	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Building blocks / How can a machine learn?	machine-learning	neural-network · 266 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Building blocks / What stays after practice?	machine-learning	neural-network · 207 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
-Neural network / Building blocks / How do clues combine?	machine-learning	neural-network · 313 chars	Check transfer	D	Review assumptions	neural	Design comparison	Partial	Pending
+Neural network / Parts / GPU	machine-learning	gpu	Role and connection	D	Trace data	neural	neuron	Partial	Pending
+Neural network / Parts / Embeddings	machine-learning	embeddings	Role and connection	D	Trace data	neural	neuron	Partial	Pending
+Neural network / Parts / RAG	machine-learning	rag	Role and connection	D	Trace data	neural	neuron	Partial	Pending
+Neural network / Start here / How can many small decisions help recognize a picture?	machine-learning	neural-network · 55 chars	Check transfer	D	Review short explanation	neural	neuron	Partial	Pending
+Neural network / Start here / Before we begin	machine-learning	neural-network · 168 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Start here / What counts as information?	machine-learning	neural-network · 161 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Building blocks / Who gives the instructions?	machine-learning	neural-network · 221 chars	Check transfer	D	Review assumptions	neural	neuron	Partial	Pending
+Neural network / Building blocks / What is artificial intelligence?	machine-learning	neural-network · 242 chars	Check AI	D	Review assumptions	neural	neuron	Partial	Pending

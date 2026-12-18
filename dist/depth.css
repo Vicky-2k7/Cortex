@@ -32,3 +32,21 @@
 #journeyBox p{margin:10px 0}
 #journeyBox button{margin:4px}
 @media(max-width:640px){#studio #unit .mathlab{padding:12px}.figures{grid-template-columns:1fr 1fr;gap:6px}.figures>div{padding:8px}.figures strong{font-size:19px}#atmosphere{opacity:.11}}
+.channelRoad{position:relative;margin:8px 0;background:#122938;color:#a7fafa;padding:9px;overflow:hidden}
+.channelRoad:after{content:"";position:absolute;bottom:0;left:0;width:15%;height:3px;background:#52edcd;animation:carry 1.3s linear 4}
+@keyframes carry{to{transform:translateX(670%)}}
+@media(prefers-reduced-motion:reduce){.channelRoad:after{animation:none}}
+.machineView{perspective:850px;padding:30px 8% 62px;overflow:hidden;background:radial-gradient(ellipse,#254456,#06111c);border-radius:16px}
+.deskPC{position:relative;max-width:420px;margin:auto;transform-style:preserve-3d;transform:rotateY(-9deg) rotateX(-6deg);transition:transform .75s ease}
+.deskPC[data-focus="1"]{transform:translateZ(73px) rotateY(4deg)}
+.deskPC[data-focus="2"]{transform:translateZ(107px) rotateX(4deg)}
+.screenPC{background:linear-gradient(130deg,#113955,#071423);border:7px solid #080e17;outline:2px solid #95abba;border-radius:10px;min-height:145px;padding:14px;display:grid;gap:15px;font:14px/1.4 system-ui;overflow-wrap:anywhere}
+.screenPC>div{display:flex;gap:6px;flex-wrap:wrap}
+.screenPC span{background:#17374d;border:1px solid #385c74;padding:6px;border-radius:6px}
+.screenPC .hotTile{background:#094544;color:#acfef7;border-color:#60d8cb}
+.keyDeck{height:106px;position:absolute;top:100%;width:100%;transform-origin:top;transform:rotateX(66deg);border:10px solid #8096a9;border-bottom-width:30px;background:repeating-linear-gradient(0deg,transparent 0 13px,#869fac 13px 16px),repeating-linear-gradient(90deg,#141f2a 0 19px,#869fac 19px 22px);border-radius:5px;box-shadow:0 5px #4e6476}
+.prototype form input{max-width:100%;padding:10px;background:#091621;color:#acfef7;border:1px solid #557e99}
+@media(prefers-reduced-motion:reduce){.deskPC{transition:none}}
+#studio .prototype form input{min-width:0;flex-basis:160px}
+#studio .mathlab pre{overflow-wrap:anywhere}
+@media(max-width:550px){.machineView{padding:20px 5% 56px}.deskPC[data-focus="1"],.deskPC[data-focus="2"]{transform:translateZ(30px)}.screenPC{font-size:12px;padding:8px}}
