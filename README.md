@@ -4,6 +4,12 @@
 
 A beginner may know how to search for a city without knowing why the browser needs a server. Cortex follows familiar actions through the systems that make them possible. It pairs each change on screen with an explanation of the decision, data or physical component behind it.
 
+## Project scope and development
+
+The project explains computing concepts through authored lessons, adjustable examples and simulated events. The curriculum TSV files track editorial coverage. A simulated result illustrates the assumptions of a lesson and should not be used as a hardware benchmark.
+
+AI-assisted development included the browser interface and custom JavaScript projection engine. The engine in `dist/engine.js` translates scene geometry into screen coordinates. It is separate from the algorithms and systems concepts taught in the lessons.
+
 ## Two ways to study
 
 The **learning roadmap** sequences 227 guided lessons across 14 stages. It shows prerequisites, completed lessons, the current position and the next recommendation. The **encyclopedia** looks up a term, abbreviation or phrase across the same lessons. Choosing either route opens the same lesson and completion record.
